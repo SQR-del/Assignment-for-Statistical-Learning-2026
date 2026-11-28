@@ -342,26 +342,24 @@ T CD4+ 原型比较：
 
 ```
 data_analysis/
-├─ README.md                 # 本文件（唯一结论文档）
-├─ run_all.py                # 全流程复现入口
+├─ README.md                 # 本文件（结论与代码索引）
+├─ PROBLEM3_4_REPORT.md      # 问题三 + 问题四合并报告
+├─ run_all.py                # 统一入口
 ├─ eda/
 │  ├─ 01_overview.py         # 标签分布、覆盖、响应强度、跨细胞相关、top 基因
 │  ├─ 02_de_train_analysis.py# 方差分解、秩、模块、药物相似性、锚点、指标几何
 │  └─ outputs/
 │     ├─ overview/           # 01 的 5 张图
 │     └─ detrain/            # 02 的 10 张图 + csv/json
-└─ limma/
-   ├─ _common.py             # 共用路径/常量/logCPM/效应/指标
-   ├─ 00_explore.py          # 单细胞表与元数据检查
-   ├─ 01_pseudobulk.py       # donor/plate/norm/half 四种 pseudobulk（合并）
-   ├─ 02_cell_stats.py       # cell-level 充分统计量
-   ├─ 03_cell_limma.py       # cell-level Limma 近似（负结果对照）
-   ├─ 04_method_comparison.py# donor/plate/归一化/ hybrid 原型（合并）
-   ├─ 05_noise.py            # donor 标签、split-half 噪声、噪声下限
-   ├─ 06_calibration.py      # P1 预测幅度校准 + bootstrap CI
-   ├─ 07_error_decomp.py     # 方向/幅度/噪声分解
-   ├─ 08_figures.py          # 本部分报告图
-   └─ outputs/               # parquet/csv/json/npz + figures/
+├─ limma/
+│  ├─ problem3.py            # pseudobulk/norm/split/summary/floor/decomp/leakage
+│  ├─ problem3_limma.R       # core（真实标签）+ null（DMSO 伪药物）
+│  ├─ README.md
+│  └─ outputs/               # 小 csv/json/png；大 bin/npz/parquet 已忽略
+└─ target_expression/
+   ├─ problem4.py            # targets/baseline/response/assoc/permutation/pairwise/axl/robustness/figures
+   ├─ README.md
+   └─ outputs/               # 小 csv/json/png；大 npz/parquet 已忽略
 ```
 
 ### 5.2 依赖
@@ -381,40 +379,41 @@ python data_analysis/run_all.py
 ```text
 eda/01_overview.py
 eda/02_de_train_analysis.py
-limma/00_explore.py
-limma/01_pseudobulk.py --variant all
-limma/02_cell_stats.py
-limma/03_cell_limma.py
-limma/04_method_comparison.py
-limma/05_noise.py
-limma/06_calibration.py      # 需要 results/predictions/*.npz
-limma/07_error_decomp.py     # 需要 results/predictions/*.npz
-limma/08_figures.py
+limma/problem3.py norm       # 问题四基线；--skip-heavy 可跳过
+limma/problem3.py summary    # 需要 R 产出的 DMSO null
+limma/problem3.py floor
+limma/problem3.py decomp     # 需要 results/predictions/*.npz
+limma/problem3.py leakage
+target_expression/problem4.py all
 ```
+
+问题三的 R 步骤（`problem3_limma.R core/null`）需要本机 R + limma/edgeR；
+`run_all.py` 在缺少 DMSO-null 输出时会打印命令并跳过对应 Python 汇总。
 
 说明：
 
-- `01_pseudobulk.py --variant all` 会重新聚合 4.16 亿行单细胞计数，耗时较长；
+- `problem3.py pseudobulk` 会重新聚合 4.16 亿行单细胞计数，耗时较长；
   只想跑 EDA 时可直接执行前两个脚本。
-- `06_calibration.py` / `07_error_decomp.py` / `08_figures.py` 读取模型侧保存的
-  逐折预测 `results/predictions/P1__*.npz`（含 `rows`、`y_test` 与各模型预测）。
-  若该目录不存在，`run_all.py` 会跳过这三步并给出提示；请先用项目根目录的
-  建模流程生成 P1 预测。其余数据结论（EDA、复现、噪声）不依赖它。
-- 图表在 `eda/outputs/`、`limma/outputs/figures/`；中间表在
-  `limma/outputs/`。
+- `problem3.py norm` 生成问题四的 DMSO 基线 `normpseudobulk_long.parquet`；
+  `--skip-heavy` 会跳过它。
+- `problem3.py decomp` / `leakage` 读取模型侧保存的逐折预测
+  `results/predictions/P1__*.npz`（含 `rows`、`y_test` 与各模型预测）。
+  若该目录不存在，脚本会打印提示并跳过；其余结论不依赖它。
+- 图表在 `eda/outputs/`、`limma/outputs/figures/`、
+  `limma/outputs/dmso_null/figures/`、`target_expression/outputs/figures/`。
 
-### 5.4 本次代码整理做了什么
+### 5.4 本次代码整理做了什么（问题三/四）
 
-- 合并 `01/01b/01c/01d` 四个几乎相同的 pseudobulk 脚本为
-  `01_pseudobulk.py --variant donor|plate|norm|half|all`。
-- 合并 `02_prototype / 05_prototype_plate / 05c_variant_sweep / 05d_hybrid_test`
-  为 `04_method_comparison.py --analysis prototype|sweep|hybrid|all`。
-- 抽出 `_common.py`，消除重复的 `logcpm / signed_from_effect / effects / mrrmse`
-  实现，并统一 `data/` 与 `outputs/` 路径。
-- 把 `06→05`、`07→06`、`08→07`、`09→08` 顺序编号，删除脚本日志、
-  `__pycache__`、`duck_tmp` 等非结果文件。
-- 所有结果文件（图表、csv、json、parquet、npz）随脚本迁入
-  `data_analysis/*/outputs/`，脚本不再依赖已删除的旧目录。
+- 问题三：把 `09_build_pseudobulk.py`、`09_dmso_null_summary.py`、
+  `10_floor_by_strength.py`、`11_error_decomp_exact.py`、`12_leakage_check.py`
+  以及 `01_pseudobulk.py` 的 `norm` 变体合并为 `limma/problem3.py`；
+  `run_limma_core.R`、`run_dmso_null.R` 合并为 `limma/problem3_limma.R`。
+- 问题四：把 `te_common.py`、`assoc.py`、`01_targets.py … 09_figures.py`
+  合并为 `target_expression/problem4.py`（单文件、10 个子命令）。
+- 删除 `limma/00_explore.py … 08_figures.py`、`_common.py` 等不再作为
+  复现入口的旧脚本；其历史输出仍保留在 `limma/outputs/`。
+- 所有结果文件（图表、csv、json、parquet、npz）继续写入
+  `data_analysis/*/outputs/`；大文件由 `.gitignore` 排除，脚本可重建。
 
 ### 5.5 局限
 

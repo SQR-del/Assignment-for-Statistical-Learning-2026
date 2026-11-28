@@ -1,0 +1,147 @@
+sm_name,target_symbols,matched_symbols,n_targets,matched,moa,source,confidence
+5-(9-Isopropyl-8-methyl-2-morpholino-9H-purin-6-yl)pyrimidin-2-amine,,,0,0,unannotated,curated,low
+ABT-199 (GDC-0199),BCL2,BCL2,1,1,BCL2 inhibitor,curated,high
+ABT737,BCL2;BCL2L1,BCL2;BCL2L1,2,2,BCL2/BCL-xL inhibitor,curated,high
+AMD-070 (hydrochloride),CXCR4,CXCR4,1,1,CXCR4 antagonist,curated,high
+AT 7867,AKT1;AKT2;AKT3;PRKACA,AKT1;AKT2;AKT3;PRKACA,4,4,AKT/PKA inhibitor,curated,high
+AT13387,HSP90AA1;HSP90AB1,HSP90AA1;HSP90AB1,2,2,HSP90 inhibitor,curated,high
+AVL-292,BTK,BTK,1,1,BTK inhibitor,curated,high
+AZ628,BRAF;RAF1,BRAF;RAF1,2,2,RAF inhibitor,curated,high
+AZD-8330,MAP2K1;MAP2K2,MAP2K1;MAP2K2,2,2,MEK inhibitor,curated,high
+AZD3514,AR,,1,0,androgen receptor downregulator,curated,high
+AZD4547,FGFR1;FGFR2;FGFR3,FGFR1,3,1,FGFR inhibitor,curated,high
+Alogliptin,DPP4,DPP4,1,1,DPP4 inhibitor,curated,high
+Alvocidib,CDK1;CDK2;CDK4;CDK6;CDK7;CDK9,CDK1;CDK2;CDK4;CDK6;CDK7;CDK9,6,6,CDK inhibitor,curated,high
+Amiodarone,KCNH2,KCNH2,1,1,ion-channel blocker,curated,medium
+Atorvastatin,HMGCR,HMGCR,1,1,HMGCR inhibitor,curated,high
+Azacitidine,DNMT1,DNMT1,1,1,DNMT inhibitor,curated,high
+BAY 61-3606,SYK,SYK,1,1,SYK inhibitor,curated,high
+BAY 87-2243,,,0,0,"HIF-1/complex-I context, target unresolved",curated,low
+BI-D1870,RPS6KA1;RPS6KA3,RPS6KA1;RPS6KA3,2,2,RSK inhibitor,curated,high
+BMS-265246,CDK1;CDK2,CDK1;CDK2,2,2,CDK1/2 inhibitor,curated,medium
+BMS-387032,CDK2;CDK7;CDK9,CDK2;CDK7;CDK9,3,3,CDK inhibitor,curated,high
+BMS-536924,IGF1R;INSR,IGF1R;INSR,2,2,IGF1R/IR inhibitor,curated,high
+BMS-777607,MET;AXL;TYRO3,AXL,3,1,MET/AXL/TYRO3 inhibitor,curated,high
+BX 912,PDPK1,PDPK1,1,1,PDK1 inhibitor,curated,high
+Belinostat,HDAC1;HDAC2;HDAC3;HDAC6,HDAC1;HDAC2;HDAC3;HDAC6,4,4,HDAC inhibitor,curated,high
+Bosutinib,ABL1;SRC,ABL1;SRC,2,2,ABL/SRC inhibitor,curated,high
+Buspirone,HTR1A,,1,0,5-HT1A agonist,curated,high
+CC-401,MAPK8;MAPK9,MAPK8;MAPK9,2,2,JNK inhibitor,curated,high
+CEP-18770 (Delanzomib),PSMB5,PSMB5,1,1,proteasome inhibitor,curated,high
+CEP-37440,PTK2;ALK,PTK2;ALK,2,2,FAK/ALK inhibitor,curated,medium
+CGM-097,,,0,0,unannotated,curated,low
+CGP 60474,CDK1;CDK2;CDK4,CDK1;CDK2;CDK4,3,3,CDK inhibitor,curated,medium
+CHIR-99021,GSK3B;GSK3A,GSK3B;GSK3A,2,2,GSK3 inhibitor,curated,high
+Cabozantinib,MET;AXL;RET,AXL,3,1,MET/AXL/RET inhibitor,curated,high
+Canertinib,EGFR;ERBB2,ERBB2,2,1,pan-ERBB inhibitor,curated,high
+Ceritinib,ALK;IGF1R;INSR,ALK;IGF1R;INSR,3,3,ALK inhibitor,curated,high
+Chlorpheniramine,HRH1,HRH1,1,1,H1 antihistamine,curated,high
+Clemastine,HRH1,HRH1,1,1,H1 antihistamine,curated,high
+Clomipramine,SLC6A4;SLC6A2,SLC6A4,2,1,serotonin/noradrenaline reuptake inhibitor,curated,high
+Clotrimazole,CYP51A1,CYP51A1,1,1,CYP51 inhibitor,curated,medium
+Colchicine,TUBB;TUBA1A,TUBB;TUBA1A,2,2,microtubule inhibitor,curated,high
+Colforsin,ADCY1,ADCY1,1,1,adenylyl cyclase activator,curated,medium
+Crizotinib,ALK;MET;ROS1,ALK,3,1,ALK/MET/ROS1 inhibitor,curated,high
+Dabrafenib,BRAF;RAF1,BRAF;RAF1,2,2,BRAF inhibitor,curated,high
+Dactolisib,PIK3CA;PIK3CB;PIK3CD;MTOR,PIK3CA;PIK3CB;PIK3CD;MTOR,4,4,PI3K/mTOR inhibitor,curated,high
+Dasatinib,ABL1;SRC;KIT;PDGFRB,ABL1;SRC;KIT;PDGFRB,4,4,multi-kinase (ABL/SRC) inhibitor,curated,high
+Decitabine,DNMT1,DNMT1,1,1,DNMT inhibitor,curated,high
+Defactinib,PTK2,PTK2,1,1,FAK inhibitor,curated,high
+Desloratadine,HRH1,HRH1,1,1,H1 antihistamine,curated,high
+Disulfiram,ALDH1A1;DBH,ALDH1A1,2,1,ALDH/DBH inhibitor,curated,medium
+Dovitinib,FLT3;KDR;FGFR1;PDGFRA,FLT3;FGFR1;PDGFRA,4,3,multi-kinase inhibitor,curated,high
+Doxorubicin,TOP2A;TOP2B,TOP2A;TOP2B,2,2,topoisomerase II inhibitor,curated,high
+FK 866,NAMPT,NAMPT,1,1,NAMPT inhibitor,curated,high
+Flutamide,AR,,1,0,androgen receptor antagonist,curated,high
+Foretinib,MET;AXL;KDR,AXL,3,1,MET/AXL/VEGFR inhibitor,curated,high
+GLPG0634,JAK1,JAK1,1,1,JAK1 inhibitor,curated,high
+GO-6976,PRKCA;PRKCB,PRKCA;PRKCB,2,2,PKC inhibitor,curated,high
+GSK-1070916,AURKB;AURKC,AURKB;AURKC,2,2,Aurora-B/C inhibitor,curated,high
+GSK256066,PDE4B,PDE4B,1,1,PDE4 inhibitor,curated,high
+GW843682X,PLK1;PLK3,PLK1;PLK3,2,2,PLK inhibitor,curated,high
+Ganetespib (STA-9090),HSP90AA1;HSP90AB1,HSP90AA1;HSP90AB1,2,2,HSP90 inhibitor,curated,high
+HMN-214,PLK1,PLK1,1,1,PLK1 inhibitor,curated,medium
+HYDROXYUREA,RRM1;RRM2,RRM1;RRM2,2,2,ribonucleotide reductase inhibitor,curated,high
+I-BET151,BRD2;BRD3;BRD4,BRD2;BRD3;BRD4,3,3,BET bromodomain inhibitor,curated,high
+IKK Inhibitor VII,IKBKE;TBK1,IKBKE;TBK1,2,2,IKKepsilon/TBK1 inhibitor,curated,medium
+IMD-0354,IKBKB,IKBKB,1,1,IKKbeta inhibitor,curated,high
+IN1451,,,0,0,unannotated,curated,low
+Idelalisib,PIK3CD;PIK3CG,PIK3CD;PIK3CG,2,2,PI3Kdelta inhibitor,curated,high
+Imatinib,ABL1;KIT;PDGFRA;PDGFRB,ABL1;KIT;PDGFRA;PDGFRB,4,4,ABL/KIT/PDGFR inhibitor,curated,high
+Isoniazid,,,0,0,"anti-mycobacterial (KatG), no human target",curated,low
+Ixabepilone,TUBB,TUBB,1,1,microtubule stabilizer,curated,high
+K-02288,ACVR1;ACVR1B;BMPR1A,ACVR1;ACVR1B;BMPR1A,3,3,ALK2/3/6 inhibitor,curated,high
+Ketoconazole,CYP51A1;CYP3A4,CYP51A1,2,1,CYP inhibitor,curated,high
+LDN 193189,ACVR1;ACVR1B;BMPR1A,ACVR1;ACVR1B;BMPR1A,3,3,ALK2/3/6 inhibitor,curated,high
+LY2090314,GSK3A;GSK3B,GSK3A;GSK3B,2,2,GSK3 inhibitor,curated,high
+Lamivudine,,,0,0,"antiviral (viral RT), no human target",curated,low
+Lapatinib,EGFR;ERBB2,ERBB2,2,1,EGFR/ERBB2 inhibitor,curated,high
+Linagliptin,DPP4,DPP4,1,1,DPP4 inhibitor,curated,high
+MGCD-265,MET;AXL;KDR,AXL,3,1,MET/AXL/VEGFR inhibitor,curated,high
+MK-5108,AURKA,AURKA,1,1,Aurora-A inhibitor,curated,high
+MLN 2238,PSMB5,PSMB5,1,1,proteasome inhibitor,curated,high
+Masitinib,KIT;PDGFRA,KIT;PDGFRA,2,2,KIT/PDGFR inhibitor,curated,high
+Methotrexate,DHFR,DHFR,1,1,DHFR inhibitor,curated,high
+Midostaurin,FLT3;PRKCA;PRKCB,FLT3;PRKCA;PRKCB,3,3,FLT3/PKC inhibitor,curated,high
+Mometasone Furoate,NR3C1,NR3C1,1,1,glucocorticoid receptor agonist,curated,high
+Mubritinib (TAK 165),ERBB2,ERBB2,1,1,ERBB2 inhibitor,curated,high
+Navitoclax,BCL2;BCL2L1,BCL2;BCL2L1,2,2,BCL2/BCL-xL inhibitor,curated,high
+Nefazodone,HTR2A;SLC6A4,SLC6A4,2,1,5-HT2A antagonist / SRI,curated,high
+Nilotinib,ABL1;KIT;PDGFRA,ABL1;KIT;PDGFRA,3,3,ABL/KIT/PDGFR inhibitor,curated,high
+O-Demethylated Adapalene,RARA;RARB,RARA;RARB,2,2,retinoic acid receptor agonist,curated,medium
+OSI-930,KIT;KDR,KIT,2,1,KIT/VEGFR inhibitor,curated,high
+Oprozomib (ONX 0912),PSMB5,PSMB5,1,1,proteasome inhibitor,curated,high
+Oxybenzone,,,0,0,"UV filter, no defined human target",curated,low
+PD-0325901,MAP2K1;MAP2K2,MAP2K1;MAP2K2,2,2,MEK inhibitor,curated,high
+PF-03814735,AURKA;AURKB,AURKA;AURKB,2,2,Aurora inhibitor,curated,high
+PF-04691502,PIK3CA;PIK3CB;MTOR,PIK3CA;PIK3CB;MTOR,3,3,PI3K/mTOR inhibitor,curated,high
+PRT-062607,SYK,SYK,1,1,SYK inhibitor,curated,high
+Palbociclib,CDK4;CDK6,CDK4;CDK6,2,2,CDK4/6 inhibitor,curated,high
+Penfluridol,DRD2,,1,0,dopamine receptor antagonist,curated,medium
+Perhexiline,CPT1A,CPT1A,1,1,CPT1 inhibitor,curated,high
+Phenylbutazone,PTGS1;PTGS2,PTGS1;PTGS2,2,2,COX inhibitor,curated,high
+Pitavastatin Calcium,HMGCR,HMGCR,1,1,HMGCR inhibitor,curated,high
+Pomalidomide,CRBN,CRBN,1,1,cereblon modulator,curated,high
+Porcn Inhibitor III,PORCN,PORCN,1,1,Porcupine inhibitor,curated,high
+Prednisolone,NR3C1,NR3C1,1,1,glucocorticoid receptor agonist,curated,high
+Proscillaridin A;Proscillaridin-A,ATP1A1,ATP1A1,1,1,Na+/K+-ATPase inhibitor,curated,high
+Protriptyline,SLC6A2;SLC6A4,SLC6A4,2,1,noradrenaline reuptake inhibitor,curated,high
+Quizartinib,FLT3,FLT3,1,1,FLT3 inhibitor,curated,high
+R428,AXL,AXL,1,1,AXL inhibitor,curated,high
+RG7090,GRM5,,1,0,mGluR5 antagonist,curated,high
+RG7112,MDM2,MDM2,1,1,MDM2 inhibitor,curated,high
+RN-486,,,0,0,unannotated,curated,low
+RVX-208,BRD4,BRD4,1,1,BET bromodomain inhibitor,curated,medium
+Raloxifene,ESR1,ESR1,1,1,estrogen receptor modulator,curated,high
+Resminostat,HDAC1;HDAC2;HDAC3;HDAC6,HDAC1;HDAC2;HDAC3;HDAC6,4,4,HDAC inhibitor,curated,high
+Ricolinostat,HDAC6,HDAC6,1,1,HDAC6 inhibitor,curated,high
+Riociguat,GUCY1A1;GUCY1B1,GUCY1A1;GUCY1B1,2,2,soluble guanylate cyclase stimulator,curated,high
+Ruxolitinib,JAK1;JAK2,JAK1;JAK2,2,2,JAK1/2 inhibitor,curated,high
+SB525334,TGFBR1,TGFBR1,1,1,ALK5/TGFbetaR inhibitor,curated,high
+SCH-58261,ADORA2A,,1,0,adenosine A2A antagonist,curated,high
+SLx-2119,ROCK2,ROCK2,1,1,ROCK2 inhibitor,curated,high
+STK219801,,,0,0,unannotated,curated,low
+Saracatinib,SRC;ABL1,SRC;ABL1,2,2,SRC/ABL inhibitor,curated,high
+Scriptaid,HDAC1;HDAC2;HDAC3;HDAC6,HDAC1;HDAC2;HDAC3;HDAC6,4,4,HDAC inhibitor,curated,high
+Selumetinib,MAP2K1;MAP2K2,MAP2K1;MAP2K2,2,2,MEK inhibitor,curated,high
+Sgc-cbp30,CREBBP;EP300,CREBBP;EP300,2,2,CBP/p300 bromodomain inhibitor,curated,high
+Sunitinib,KDR;FLT3;KIT;PDGFRA,FLT3;KIT;PDGFRA,4,3,multi-kinase inhibitor,curated,high
+TGX 221,PIK3CB;PIK3CD,PIK3CB;PIK3CD,2,2,PI3Kbeta/delta inhibitor,curated,high
+TIE2 Kinase Inhibitor,TEK,,1,0,TIE2 inhibitor,curated,medium
+TL_HRAS26,HRAS,HRAS,1,1,RAS inhibitor,curated,low
+TPCA-1,IKBKB,IKBKB,1,1,IKKbeta inhibitor,curated,high
+TR-14035,ITGA4;ITGB7,ITGA4;ITGB7,2,2,alpha4beta7 integrin antagonist,curated,high
+Tacalcitol,VDR,VDR,1,1,vitamin D receptor agonist,curated,high
+Tamatinib,SYK,SYK,1,1,SYK inhibitor,curated,high
+Tipifarnib,FNTA;FNTB,FNTA;FNTB,2,2,farnesyltransferase inhibitor,curated,high
+Tivantinib,MET,,1,0,MET inhibitor,curated,high
+Tivozanib,KDR;FLT1;FLT4,FLT1;FLT4,3,2,VEGFR inhibitor,curated,high
+Topotecan,TOP1,TOP1,1,1,topoisomerase I inhibitor,curated,high
+Tosedostat,LAP3;ANPEP,LAP3;ANPEP,2,2,aminopeptidase inhibitor,curated,medium
+Trametinib,MAP2K1;MAP2K2,MAP2K1;MAP2K2,2,2,MEK inhibitor,curated,high
+UNII-BXU45ZH6LI,,,0,0,unannotated,curated,low
+Vandetanib,EGFR;KDR;RET,,3,0,EGFR/VEGFR/RET inhibitor,curated,high
+Vanoxerine,SLC6A3,,1,0,dopamine transporter inhibitor,curated,high
+Vardenafil,PDE5A,PDE5A,1,1,PDE5 inhibitor,curated,high
+Vorinostat,HDAC1;HDAC2;HDAC3;HDAC6,HDAC1;HDAC2;HDAC3;HDAC6,4,4,HDAC inhibitor,curated,high
+YK 4-279,EWSR1;FLI1,EWSR1;FLI1,2,2,EWS-FLI1 inhibitor,curated,medium

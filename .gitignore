@@ -7,9 +7,17 @@ results/submission*.csv
 results/predictions/
 results/_inner_comp.npz
 
-# --- raw-DE analysis artifacts ---
+# --- raw-DE analysis artifacts (large; regenerate with problem3.py / problem3_limma.R) ---
 data_analysis/limma/outputs/*.npz
 data_analysis/limma/outputs/duck_tmp/
+data_analysis/limma/outputs/dmso_null/*.bin
+data_analysis/limma/outputs/dmso_null/*.parquet
+data_analysis/limma/outputs/dmso_null/cells/
+data_analysis/limma/outputs/dmso_null/duck_tmp/
+
+# --- problem-4 large binaries (small CSV/JSON/PNG are tracked) ---
+data_analysis/target_expression/outputs/*.npz
+data_analysis/target_expression/outputs/*.parquet
 
 # --- reproduction outputs (large, regenerate with repro/*.py) ---
 results/repro/

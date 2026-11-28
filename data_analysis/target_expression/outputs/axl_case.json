@@ -1,0 +1,83 @@
+{
+  "anchors": [
+    "Alvocidib",
+    "CHIR-99021",
+    "Crizotinib",
+    "Dactolisib",
+    "Foretinib",
+    "Idelalisib",
+    "LDN 193189",
+    "Linagliptin",
+    "MLN 2238",
+    "O-Demethylated Adapalene",
+    "Oprozomib (ONX 0912)",
+    "Palbociclib",
+    "Penfluridol",
+    "Porcn Inhibitor III",
+    "R428"
+  ],
+  "common6": [
+    "CHIR-99021",
+    "Crizotinib",
+    "Dactolisib",
+    "Foretinib",
+    "Idelalisib",
+    "LDN 193189",
+    "Linagliptin",
+    "MLN 2238",
+    "O-Demethylated Adapalene",
+    "Palbociclib",
+    "Penfluridol",
+    "Porcn Inhibitor III",
+    "R428"
+  ],
+  "axl_drugs": [
+    "Foretinib",
+    "R428"
+  ],
+  "axl_expression": {
+    "T cells CD4+": 4.423,
+    "T regulatory cells": 3.495,
+    "T cells CD8+": 2.761,
+    "NK cells": 3.604,
+    "B cells": 3.538,
+    "Myeloid cells": 10.506
+  },
+  "axl_mean_myeloid_spec": 1.7330490350723267,
+  "other_mean_myeloid_spec": 1.7772806882858276,
+  "diff": -0.04423165321350098,
+  "perm_p": 0.25558722063896805,
+  "axl_ranks": [
+    8.0,
+    2.0
+  ],
+  "axl_ratio": 2.8206658363342285,
+  "other_ratio": 1.591697335243225,
+  "ratio_diff": 1.2289685010910034,
+  "ratio_perm_p": 0.02614869256537173,
+  "axl_ratio_ranks": [
+    1.0,
+    3.0
+  ],
+  "top_myeloid_anchor": {
+    "MLN 2238": 7.013999938964844,
+    "R428": 2.2780001163482666,
+    "Dactolisib": 2.240999937057495,
+    "Porcn Inhibitor III": 1.4559999704360962,
+    "Penfluridol": 1.2519999742507935
+  },
+  "top_ratio_anchor": {
+    "Foretinib": 3.321000099182129,
+    "Dactolisib": 3.25600004196167,
+    "R428": 2.319999933242798,
+    "Crizotinib": 2.075000047683716,
+    "MLN 2238": 1.9459999799728394
+  },
+  "six_cell_pooled_rho_spec": 0.29877666961854654,
+  "six_cell_pooled_rho_strength": 0.2605110438911293,
+  "six_cell_perm_p": 0.396867710763079,
+  "six_cell_matched_p": 0.4968343885371543,
+  "six_cell_loo_min": 0.2794109474854127,
+  "six_cell_loo_max": 0.34270708986172405,
+  "n_drugs": 13
+}
