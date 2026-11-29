@@ -5,6 +5,10 @@
 > 并把两轮用过的所有模型放在一张表里，用通俗语言讲清每个模型在做什么、参数是什么。
 > 协议固定为 **P1（无泄漏）**，指标为官方的 **mean row-wise RMSE（mrrmse，越小越好）**，另附 MSE / R² / Pearson。
 
+> **口径更新（2026-12）**：本报告的 P1/mrrmse 表是历史诊断；统一官方模型口径已改为 main 的
+> 34 折 `objective = mean(V1w/1.1625, A/0.9402)`，见 `REPORT.md §0.1` 与
+> `results/benchmark_teammate_summary.md`。
+
 ---
 
 ## 0. 结论先行

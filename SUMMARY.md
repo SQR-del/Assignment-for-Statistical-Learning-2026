@@ -80,30 +80,37 @@
 ## 三、模型检测
 
 ### 3.1 评估指标
-- **官方指标 `mrrmse`（mean row-wise RMSE）**：先对每个样本算跨基因 RMSE，再对样本平均（每样本等权）。
-- 辅助：MSE / RMSE、R²、per-sample Pearson、Spearman、top-1000 基因 R²。
-- **关键发现**：**R² 与 mrrmse 排序不一致**（多次出现）。
+- **官方模型口径（main，34 折）**：A（4 个 T/NK，含 CD8+）+ V1（30 折），
+  `objective = mean(V1w / 1.1625, A / 0.9402)`，越低越好（KRR v1 = 1.000）。
+- 辅助：`mrrmse`（mean row-wise RMSE）、MSE / RMSE、R²、per-sample Pearson、Spearman、top-1000 基因 R²。
+- **关键发现**：**R² 与 mrrmse/objective 排序不一致**（多次出现）。
 
 ### 3.2 正确性 / 无泄漏验证（`sanity_checks.py`，全部 PASS）
 - 训练/测试互斥、P1 测试集构造正确；`dsig` 不含目标细胞；
 - **打乱标签负对照**：Ridge R²=−0.86（无信号）；完美预测 → R²=1；`drug_mean == dsig`。
 
-### 3.3 主结果（P1，修正后，官方 mrrmse，越小越好）
-| 模型 | mrrmse | MSE | R² |
-|---|---|---|---|
-| **learned-weight 融合** | **0.940** | 1.95 | 0.13 |
-| hybrid (ids+dsig) | 0.937–0.948 | 1.94–2.02 | 0.08–0.12 |
-| ids+dsig+**baseline** | 0.942 | 1.98 | 0.10 |
-| **embedding (秩25, 多种子中位)** | 0.939–0.949 | **1.80** | **0.17** |
-| mlp_wide | 1.034 | 2.29 | −0.08 |
-| **tuned ensemble** | 1.003 | 2.17 | −0.01 |
-| global_mean | ~1.07 | 2.34 | −0.03 |
+### 3.3 主结果（main 34 折 objective，越低越好）
+| 模型 | objective | A | V1w |
+|---|---:|---:|---:|
+| **smiles_cnn** | **0.9355** | 0.9122 | 1.0471 |
+| **embedding** | **0.9429** | 0.9126 | 1.0637 |
+| **hybrid** | **0.9578** | 0.9360 | 1.0696 |
+| krr_rbf_sig | 0.9959 | 0.9675 | 1.1191 |
+| krr_rbf | 1.0067 | 1.0079 | 1.0943 |
+| pca_rf | 1.0269 | 0.9986 | 1.1527 |
+| drug_mean | 1.0662 | 1.0812 | 1.1421 |
+| mlp_full | 1.1099 | 1.0156 | 1.3248 |
+| ensemble | 3.4196 | 3.8059 | 3.2449 |
+| krr_linear_sig | 8.3542 | 9.6650 | 7.4734 |
 
-- **embedding / hybrid 明显优于线性/树/普通 MLP**；`ensemble` 稳健但 mrrmse 稍差。
+- **smiles_cnn / embedding / hybrid 最好**；`ensemble` 因 CD8+ 的 linear-KRR 数值爆炸而变差；
+  完整 26 模型表见 `results/benchmark_teammate_summary.md`。
 - **P2（零锚点）所有模型 R²≈0** → **锚点药的少量观测是迁移的必需条件**。
+- 旧 P1 的 `mrrmse/MSE/R²` 表（本文件后续章节）仅作历史诊断。
 
-### 3.4 分细胞类型（P1）
-- **NK 最易、T CD8+ 最难**（embedding 在 NK R²≈0.5、CD8+ ≈0）。与跨细胞类型响应相关性一致（NK↔CD4+ 最高）。
+### 3.4 分细胞类型（main A 折）
+- 新口径下 **A 的 CD8+ 折普遍最好**（如 embedding 0.776），NK/Treg 较难；
+  旧 P1 的“NK 易、CD8+ 难”是不同折/指标，不能混用。
 
 ### 3.5 特征消融
 - `dsig` 是**主导特征**（单用 NK R²≈0.42）；`csig` 提供增量；**化学指纹单独几乎无用**；去掉 `dsig` 性能崩塌。
@@ -116,6 +123,8 @@
 ---
 
 ## 四、参数调试
+
+> 以下调参基于旧 P1 口径；main 34 折口径下需重新调参（尤其 `ensemble` 的 CD8+ 分量）。
 
 ### 4.1 调参协议
 - **外层**：P1 的 4 折（留出目标细胞类型）。

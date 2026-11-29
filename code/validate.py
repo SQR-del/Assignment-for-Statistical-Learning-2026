@@ -1,11 +1,12 @@
 """Benchmark driver + sanity checks.
 
-The default evaluation is now the teammate-compatible metric from the group
-repository's `main` branch: 34 folds (A + V1), with A15 / V1w and the
+The default evaluation is the teammate-compatible metric from the group
+repository's `main` branch: 34 folds (A + V1), with A / V1w and the
 pre-declared objective
 
-    objective = mean(V1w / 1.1625, A15 / 0.9894)   (lower is better, KRR v1 = 1)
+    objective = mean(V1w / 1.1625, A / 0.9402)   (lower is better, KRR v1 = 1)
 
+A includes all four T/NK cell types (incl. CD8+); A15 is kept as a diagnostic.
 It writes `results/benchmark_teammate_raw.csv` and
 `results/benchmark_teammate_summary.csv`.
 
@@ -143,7 +144,7 @@ def run_teammate(method_names):
         print("unknown methods:", missing)
     callables = {n: (lambda ctx, fn=specs[n][0]: fn(ctx)) for n in names}
     R, S = TM.evaluate_methods(callables, names, out_dir=C.RESULTS_DIR)
-    print("\n=== teammate metric (lower is better; objective = mean(V1w/1.1625, A15/0.9894)) ===")
+    print("\n=== teammate metric (lower is better; objective = mean(V1w/1.1625, A/0.9402)) ===")
     print(S.round(4).to_string())
     return R, S
 
@@ -191,7 +192,7 @@ def sanity():
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--metric", choices=["teammate", "p1p2"], default="teammate",
-                    help="teammate (default): A15/V1w objective; p1p2: legacy benchmark")
+                    help="teammate (default): A/V1w objective; p1p2: legacy benchmark")
     ap.add_argument("--protocols", nargs="+", default=["P1", "P2"])
     ap.add_argument("--methods", nargs="+", default=None)
     ap.add_argument("--sanity", action="store_true")

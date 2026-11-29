@@ -12,9 +12,10 @@ where `ctx` is a fold context dict containing (see `Bench.contexts`):
 `run.py` in each folder calls  main(predict, __file__, params)  which evaluates on
 the fixed leak-free protocols and writes scores.json + rows.csv here.
 
-The default evaluation is now the teammate-compatible metric from `main`:
-34 folds (A + V1), with A15 / V1w and the pre-declared objective
-    objective = mean(V1w / 1.1625, A15 / 0.9894)      (lower is better, KRR v1 = 1)
+The default evaluation is the teammate-compatible metric from `main`:
+34 folds (A + V1), with A / V1w and the pre-declared objective
+    objective = mean(V1w / 1.1625, A / 0.9402)      (lower is better, KRR v1 = 1)
+A includes all four T/NK cell types (incl. CD8+); A15 is a diagnostic.
 The old P1/P2 benchmark remains available with `--metric p1p2`.
 
     python run.py                 # teammate metric -> scores.json, rows.csv
@@ -146,7 +147,7 @@ def export(predict, params, name):
 def main(predict, file, params=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--metric", choices=["teammate", "p1p2"], default="teammate",
-                    help="teammate (default): A15/V1w objective; p1p2: legacy benchmark")
+                    help="teammate (default): A/V1w objective; p1p2: legacy benchmark")
     ap.add_argument("--protocols", nargs="+", default=["P1", "P2"])
     ap.add_argument("--export", action="store_true")
     args = ap.parse_args()

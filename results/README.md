@@ -7,7 +7,8 @@
 
 | 路径 | 内容 |
 |---|---|
-| `benchmark_teammate_raw.csv` / `benchmark_teammate_summary.csv` | `code/validate.py` 的默认（队友 A15/V1w）基准结果（逐折 / 汇总） |
+| `benchmark_teammate_raw.csv` / `benchmark_teammate_summary.csv` | `code/validate.py` 的默认 **main 口径**（A 含 CD8+，`objective = mean(V1w/1.1625, A/0.9402)`）基准：26 个模型逐折 / 汇总；`benchmark_teammate_summary.md` 为报告用表 |
+| `benchmark_teammate_raw_incremental.csv` | 34 折长跑的增量明细（可恢复；最终会合并进 `benchmark_teammate_raw.csv`） |
 | `benchmark_raw.csv` / `benchmark_summary.csv` | 旧 P1/P2 基准结果（`--metric p1p2`） |
 | `metrics_raw.csv`（+ 时间戳副本） | 早期 `run_benchmark` 的逐折指标 |
 | `metrics_summary.md` | 由上表生成的 markdown 汇总 |

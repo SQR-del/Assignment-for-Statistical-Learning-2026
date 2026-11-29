@@ -1,14 +1,15 @@
 """Teammate-compatible model evaluation: A/A15 + V1/V1w + objective.
 
-This mirrors the metric used on the group repository's ``main`` branch
-(``methods/harness.py`` and ``code/validate.py`` there):
+Mirrors the current metric on the group repository's ``main`` branch
+(``3_validation/harness.py``):
 
-    A   : for each T/NK cell type, hide all its non-anchor rows except controls,
-          predict its official test compounds; A15 = A without CD8+.
+    A   : for each T/NK cell type (all four, incl. CD8+), hide all its
+          non-anchor rows except controls, predict its official test compounds.
+          A15 = A without CD8+ (diagnostic only).
     V1  : B / Myeloid leave-one-anchor-out (30 folds).
     V1w : only the anchors that are weak in the sources (row RMS of the source
           mean below the 90th percentile of the official test compounds).
-    objective = mean(V1w / 1.1625, A15 / 0.9894)
+    objective = mean(V1w / 1.1625, A / 0.9402)
                 (KRR v1 = 1.000; LOWER IS BETTER)
 
 Unlike ``common.build_views`` on the old P1/P2 protocols, this module keeps the
@@ -44,7 +45,7 @@ TNK_NAMES = ("NK cells", "T cells CD4+", "T cells CD8+", "T regulatory cells")
 WEAK_SOURCES = ("NK cells", "T cells CD4+", "T regulatory cells")
 FEATURE_SOURCES = tuple(C.FULL_CELLS)
 SPARSE_NAMES = ("B cells", "Myeloid cells")
-REF_KRR1 = dict(V1w=1.1625, A15=0.9894)
+REF_KRR1 = dict(V1w=1.1625, A=0.9402)
 
 
 def load_assets():
@@ -216,9 +217,34 @@ def summarize(R):
              A15=a.drop("T cells CD8+").mean() if "T cells CD8+" in a.index else a.mean(),
              V1=b.groupby("target").err.mean().mean(),
              V1w=b[b.weak].groupby("target").err.mean().mean())
-    s["objective"] = (s["V1w"] / REF_KRR1["V1w"] + s["A15"] / REF_KRR1["A15"]) / 2
+    s["objective"] = (s["V1w"] / REF_KRR1["V1w"] + s["A"] / REF_KRR1["A"]) / 2
     s.update({f"A_{k}": v for k, v in a.items()})
     return {k: round(float(v), 4) for k, v in s.items()}
+
+
+def summarize_many(R):
+    """``R`` has a ``model`` column; returns a DataFrame indexed by model."""
+    ok = R[R["err"].notna()] if "err" in R else R
+    S = pd.DataFrame({m: summarize(g) for m, g in ok.groupby("model")}).T
+    return S.sort_values("objective")
+
+
+def rescore_raw(paths, out_dir=None):
+    """Recompute the objective from one or more per-row error CSVs (model column)."""
+    frames = []
+    for p in paths:
+        if os.path.exists(p):
+            frames.append(pd.read_csv(p))
+    if not frames:
+        raise SystemExit("no raw CSV found: %s" % paths)
+    R = pd.concat(frames, ignore_index=True)
+    R = R.drop_duplicates(["model", "proto", "name", "row"], keep="last")
+    S = summarize_many(R)
+    if out_dir:
+        os.makedirs(out_dir, exist_ok=True)
+        R.to_csv(os.path.join(out_dir, "benchmark_teammate_raw.csv"), index=False)
+        S.to_csv(os.path.join(out_dir, "benchmark_teammate_summary.csv"))
+    return R, S
 
 
 def _preserve_legacy(out_dir):
@@ -276,36 +302,61 @@ def evaluate(predict, params, out_dir):
 def evaluate_methods(specs, names, out_dir=None):
     """Evaluate several methods on the same 34 folds.
 
+    Supports resumable runs: after every fold the per-row errors are appended to
+    ``benchmark_teammate_raw_incremental.csv`` and already-finished
+    (model, fold, row) keys are skipped on the next launch.  This matters for
+    the multi-hour neural-net runs.
+
     ``specs[name]`` is a callable ``predict(ctx) -> array`` (params already bound).
     Returns (rows DataFrame, summary DataFrame indexed by method).
     """
     assets = load_assets()
     folds = make_folds(assets)
-    recs = []
+    inc = os.path.join(out_dir, "benchmark_teammate_raw_incremental.csv") if out_dir else None
+    cols = ["model", "proto", "name", "row", "err", "seconds"]
+    if inc and os.path.exists(inc):
+        done = pd.read_csv(inc)
+        for c in cols:
+            if c not in done:
+                done[c] = np.nan
+        done = done[cols]
+    else:
+        done = pd.DataFrame(columns=cols)
+    done_keys = set(zip(done.model, done.proto, done.name, done.row))
     t0 = time.time()
     for k, fold in enumerate(folds):
         ctx = build_context(assets, fold)
+        test_rows = [int(i) for i in fold.test_idx]
         for name in names:
+            if all((name, fold.protocol, fold.name, i) in done_keys for i in test_rows):
+                print(f"  skip (done) {name} {fold.name[:40]}", flush=True)
+                continue
             t1 = time.time()
             try:
                 yp = np.asarray(specs[name](ctx), np.float32)
                 yp = np.clip(yp, ctx["lo"], ctx["hi"])
                 truth = ctx["view"]["y_test"]
                 assert yp.shape == truth.shape
-                recs += [dict(model=name, proto=fold.protocol, name=fold.name,
-                              row=int(i), err=float(e),
-                              seconds=round(time.time() - t1, 2))
-                         for i, e in zip(fold.test_idx, C.rms(yp - truth))]
+                new = [dict(model=name, proto=fold.protocol, name=fold.name,
+                            row=int(i), err=float(e), seconds=round(time.time() - t1, 2))
+                       for i, e in zip(fold.test_idx, C.rms(yp - truth))]
             except Exception as exc:
-                recs.append(dict(model=name, proto=fold.protocol, name=fold.name,
-                                 row=np.nan, err=np.nan, seconds=round(time.time() - t1, 2),
-                                 error=repr(exc)))
+                new = [dict(model=name, proto=fold.protocol, name=fold.name,
+                            row=np.nan, err=np.nan, seconds=round(time.time() - t1, 2),
+                            error=repr(exc))]
                 print(f"  {name} FAILED on {fold.name}: {exc!r}", flush=True)
+            done = pd.concat([done, pd.DataFrame(new)], ignore_index=True)
+            done = done.drop_duplicates(["model", "proto", "name", "row"], keep="last")
+            for r in new:
+                done_keys.add((r["model"], r["proto"], r["name"], r["row"]))
+        if inc:
+            os.makedirs(out_dir, exist_ok=True)
+            done.to_csv(inc, index=False)
         print(f"  fold {k + 1}/{len(folds)} {fold.protocol} {fold.name[:40]} "
               f"[t={time.time() - t0:.0f}s]", flush=True)
 
-    R = pd.DataFrame(recs)
-    ok = R[R.get("error").isna()] if "error" in R else R
+    R = done
+    ok = R[R.get("err").notna()] if "err" in R else R
     S = pd.DataFrame({m: summarize(g) for m, g in ok.groupby("model")}).T
     S = S.sort_values("objective")
     if out_dir is not None:

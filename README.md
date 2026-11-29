@@ -59,35 +59,43 @@ python code/predict.py                            # 生成 results/submission.cs
   Kaggle 任务（B / Myeloid）。
 - **P2（压力测试）**：目标细胞零锚点，测试其全部药——检验“无锚点能否迁移”。
 - **官方指标 `mrrmse`**（mean row-wise RMSE，越小越好）；同时报告 MSE / R² / Pearson。
-- **模型选模指标（队友口径，默认）**：34 折 = **A**（依次留出 4 个 T/NK 细胞，只保留其 15 个锚点 + 2 个对照；A15 去掉缺锚点的 CD8+）+ **V1**（B/Myeloid 逐个留出 15 个锚点；V1w 只看在来源细胞中响应较弱的锚点）。
-  `objective = mean(V1w / 1.1625, A15 / 0.9894)`，KRR v1 = 1.000，**越低越好**。
-  实现见 `code/teammate_metric.py`；旧 P1/P2 协议保留，用 `--metric p1p2` 调用。
-  该口径与队友 `main` 分支一致，且本仓库的 `drug_mean` 基线复现出 A15=1.101、V1w=1.142、objective=1.048，与队友的“同化合物均值”基线一致。
+- **模型选模指标（main 口径，默认）**：34 折 = **A**（依次留出 4 个 T/NK 细胞，只保留其 15 个锚点 + 2 个对照；**含 CD8+**）+ **V1**（B/Myeloid 逐个留出 15 个锚点；V1w 只看在来源细胞中响应较弱的锚点）。
+  `objective = mean(V1w / 1.1625, A / 0.9402)`，KRR v1 = 1.000，**越低越好**。
+  实现见 `code/teammate_metric.py`；完整 26 模型表见 `results/benchmark_teammate_summary.md`。
+  旧 P1/P2 协议保留，用 `--metric p1p2` 调用。
 
-> 注意：下文“主要结论”表仍是旧 P1 口径；新口径下部分旧模型会明显变差（例如 ensemble 的 linear-KRR 分量在 A 折上数值不稳定），需要按新 objective 重新调参。
+> 2026-12 口径变更：`main` 已把 objective 从 `A15/0.9894` 改为 `A/0.9402`（A 含 CD8+）。本文所有模型分数以此为准；P1/P2/R² 表仅作诊断。
 
-## 主要结论（P1，官方 mrrmse）
+## 主要结论（main 34 折 objective，越低越好）
 
-| 模型 | mrrmse | 备注 |
-|---|---|---|
-| **round-2 融合**（最终提交配方） | **~0.90** | `0.50·embedding + 0.30·SMILES-CNN + 0.20·hybrid` |
-| embedding（类别 embedding + 逐样本 RMSE，秩 25，多种子中位） | 0.899–0.949 | 最强单模型 |
-| hybrid（ids + dsig） | 0.937–0.948 | 兼顾身份与跨细胞迁移 |
-| learned-weight 融合 | 0.940 | 参考折学习权重 |
-| 线性/核/近邻稳健集成 | 1.003 | 稳健但 mrrmse 稍差 |
-| mlp（全输出） | 1.03 | 明显弱于 embedding |
-| CP 张量 / 目标自编码器 | 1.28 / 0.96 | 无效或不如线性低秩 |
-| 全局均值 | ~1.08 | 基线 |
+| 模型 | objective | A | V1w | 备注 |
+|---|---:|---:|---:|---|
+| **smiles_cnn** | **0.9355** | 0.9122 | 1.0471 | 全输出 SMILES CNN |
+| **embedding** | **0.9429** | 0.9126 | 1.0637 | 类别 embedding + 低秩输出 |
+| **hybrid** | **0.9578** | 0.9360 | 1.0696 | embedding + dsig |
+| krr_rbf_sig | 0.9959 | 0.9675 | 1.1191 | 高维签名 RBF 核岭 |
+| krr_rbf | 1.0067 | 1.0079 | 1.0943 | 紧凑特征 RBF 核岭 |
+| pca_rf | 1.0269 | 0.9986 | 1.1527 | 目标 PCA + RF（可用树代表） |
+| knn | 1.0339 | 1.0318 | 1.1281 | |
+| pca_xgb | 1.0494 | 1.0143 | 1.1856 | 目标 PCA + XGB |
+| drug_mean (=dsig) | 1.0662 | 1.0812 | 1.1421 | 基线 |
+| mlp_sklearn | 1.0813 | 1.0699 | 1.1911 | |
+| mlp_full | 1.1099 | 1.0156 | 1.3248 | 全输出 torch MLP |
+| global_mean | 1.1109 | 1.1063 | 1.2149 | 基线 |
+| ensemble | 3.4196 | 3.8059 | 3.2449 | linear-KRR 在 CD8+ 数值爆炸 |
+| krr_linear_sig | 8.3542 | 9.6650 | 7.4734 | 同上，新口径暴露 |
 
-- **`dsig`（跨细胞药物签名）是主导可迁移特征**；化学指纹单独几乎无用。
+> `bayesridge`（单输出）、`extra_trees` / `random_forest` / `xgb_multi`（18,211 输出树不可行）未计分；树模型以 `pca_rf` / `pca_xgb` 为代表。
+
+- **`dsig` 仍是主导可迁移特征**；化学指纹单独几乎无用。
 - **P2（零锚点）所有模型 R²≈0** → 目标细胞的少量观测是迁移的必需条件。
-- **R²/MSE 与 mrrmse 排序不一致**：本项目选模、选参一律以官方 `mrrmse` 为准。
+- **R²/MSE 与 objective 排序不一致**：本项目选模、选参一律以 `objective` 为准。
 
 ## 复现入口
 
 ```bash
 python data_analysis/run_all.py    # 数据研究全流程（EDA + Limma + 噪声/误差分解）
-python code/validate.py            # 队友指标（A15/V1w/objective），经典模型 + 若干 torch 模型
+python code/validate.py            # main 指标（A/V1w/objective，A 含 CD8+），经典模型 + torch 模型
 python code/validate.py --metric p1p2   # 旧 P1/P2 基准
 python code/predict.py             # 最终提交（多随机种子融合）
 python methods/<族>/run.py         # 单方法族验证（默认队友指标）/ --export 生成提交

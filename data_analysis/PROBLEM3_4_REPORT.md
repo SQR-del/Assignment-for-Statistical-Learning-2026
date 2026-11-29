@@ -5,6 +5,10 @@
 > 本报告合并问题三（实验噪声对预测精度的上限）与问题四（细胞类型特异响应能否由靶点表达解释），
 > 并给出统一的、已精简的复现代码。所有数字均由 `data_analysis/` 下的脚本生成。
 
+> **模型评分口径（2026-12）**：本报告的噪声 floor 以 MRRMSE 为单位；模型排序统一采用 main 的
+> 34 折 `objective = mean(V1w/1.1625, A/0.9402)`（A 含 CD8+），见 `REPORT.md §0.1` 与
+> `results/benchmark_teammate_summary.md`。噪声 floor 与 objective 都基于逐行 RMSE，口径兼容。
+
 ---
 
 ## 0. 摘要

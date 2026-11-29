@@ -4,41 +4,41 @@
 
 - `run.py`：调用该方法的预测函数入口（`predict(ctx, **params)`），参数可作为关键字传入；
 - `README.md`：做法说明与关键参数；
-- `scores.json`：**默认口径 = 队友指标**（`A` / `A15` / `V1` / `V1w` / `objective` + 参数；旧 P1/P2 结果自动保留为 `scores_p1p2.json`）；
+- `scores.json`：**默认口径 = main 指标**（`A` / `A15` / `V1` / `V1w` / `objective` + 参数；A15 仅诊断；旧 P1/P2 结果自动保留为 `scores_p1p2.json`）；
 - `rows.csv`：逐折的误差明细（`proto,name,row,err`，由 `run.py` 生成）。
 
-## 默认评估：队友指标（A15 / V1w / objective）
+## 默认评估：main 指标（A / V1w / objective）
 
-从本版起，所有方法默认使用队友 `main` 分支的评估口径（`code/teammate_metric.py`）：
+所有方法默认使用 `main` 分支的评估口径（`code/teammate_metric.py`）：
 
-- **A**：依次留出 4 个 T/NK 细胞，只保留其 15 个锚点 + 2 个对照，预测该细胞的官方测试化合物；
-  **A15** = 去掉缺 2 个锚点的 CD8+。
+- **A**：依次留出 4 个 T/NK 细胞（**含 CD8+**），只保留其 15 个锚点 + 2 个对照，
+  预测该细胞的官方测试化合物；**A15**（去掉 CD8+）仅作诊断。
 - **V1**：B / Myeloid 逐个留出 15 个锚点（30 折）；
   **V1w** = 只统计在来源细胞中响应较弱的锚点（来源均值行 RMS < 官方测试化合物的 90 分位）。
-- **objective = mean(V1w / 1.1625, A15 / 0.9894)**，KRR v1 = 1.000，**越低越好**。
+- **objective = mean(V1w / 1.1625, A / 0.9402)**，KRR v1 = 1.000，**越低越好**。
 
 共 34 折。预测统一裁剪到训练折可见范围。运行方式：
 
 ```bash
-python 07_embedding/run.py                    # 默认队友指标（34 折）
-python 12_ensemble/run.py                     # 默认队友指标
+python 07_embedding/run.py                    # 默认 main 指标（34 折）
+python 12_ensemble/run.py                     # 默认 main 指标
 python 01_linear/run.py --metric p1p2         # 旧 P1/P2 口径
 python 09_smiles_cnn/run.py --export          # 全量训练，生成提交文件
 ```
 
-> 校准：`drug_mean` 在队友口径下得到 A15=1.101、V1w=1.142、objective=1.048，
-> 与队友 `main` 的“同化合物均值”基线（1.101 / 1.142 / 1.048）一致。
+> 校准：`drug_mean` 在 main 口径下得到 A=1.0812、V1w=1.1421、objective=1.0662。
 
-本版已重跑的三个代表（其余方法运行 `run.py` 即可得到同口径分数）：
+本版已重算的代表（完整 26 模型表见 `results/benchmark_teammate_summary.md`）：
 
-| 方法 | A15 | V1w | objective ↓ |
+| 方法 | A | V1w | objective ↓ |
 |---|---:|---:|---:|
-| 00 `drug_mean`（=dsig） | 1.101 | 1.142 | **1.048** |
-| 01 `ridge`（α=10） | 1.206 | 1.645 | 1.317 |
-| 12 `ensemble`（α=100, k=10, PLS=10） | 1.569 | 3.245 | 2.188 |
+| 00 `drug_mean`（=dsig） | 1.0812 | 1.1421 | **1.0662** |
+| 01 `ridge`（α=10） | 1.1545 | 1.6445 | 1.3212 |
+| 12 `ensemble`（α=100, k=10, PLS=10） | 3.8059 | 3.2449 | 3.4196 |
 
-> `12_ensemble` 的 linear-KRR 分量在 A CD8+ 折上仍会数值爆炸（A_CD8≈10.5），
-> 新口径把它暴露出来；要用它选模，需要先把该分量正则化/标准化，不能直接沿用 P1 配置。
+> `12_ensemble` 的 linear-KRR 分量在 A 的 CD8+ 折上数值爆炸（A_CD8≈10.52），
+> 新口径把它暴露出来；要用它选模，需要先正则化/标准化该分量。
+> `02–06` 的 `scores.json` 仍是旧 P1 结果（没有 34 折 `rows.csv`），不作为 main 口径分数使用。
 
 ## 旧 P1 总表（历史对照，官方 mrrmse）
 

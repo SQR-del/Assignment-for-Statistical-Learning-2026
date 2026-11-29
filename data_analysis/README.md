@@ -11,6 +11,10 @@
 
 > 范围：本目录只回答“数据本身是什么样、能支撑什么建模结论”。模型训练与
 > Kaggle 提交见项目根目录 `README.md`、`SUMMARY.md`、`code/`、`methods/`。
+>
+> **模型评分口径（2026-12）**：统一采用 main 的 34 折
+> `objective = mean(V1w/1.1625, A/0.9402)`（A 含 CD8+），见 `REPORT.md §0.1` 与
+> `results/benchmark_teammate_summary.md`。本目录的噪声 floor 以 MRRMSE 为单位，口径兼容。
 
 ---
 
