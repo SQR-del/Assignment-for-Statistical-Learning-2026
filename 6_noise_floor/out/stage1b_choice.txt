@@ -1,0 +1,1 @@
+开发集选择结果（按 22_calib_eval.py 文件头规则）：bc_shape 最大|偏差| 0.119 < bc_gauss 0.132，选 bc_shape。确认集只评估这一次。

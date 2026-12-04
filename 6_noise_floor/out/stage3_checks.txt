@@ -1,0 +1,25 @@
+== (a) 最强 10 行：均值 vs 几何中位数（重抽样标签当作分布样本）==
+         cell_type                      sm_name  label_rms  ED_mean  ED_gmed  rootED2  half_pair  gmed/mean  mean/root  half/root
+      T cells CD4+ Proscillaridin A;Proscillari     3.6794   0.7230   0.7230   0.7235     0.5138        1.0     0.9994     0.7101
+          NK cells Proscillaridin A;Proscillari     6.0686   0.8895   0.8895   0.8916     0.6321        1.0     0.9977     0.7089
+T regulatory cells                       IN1451     3.1084   0.6726   0.6726   0.6733     0.4781        1.0     0.9990     0.7100
+          NK cells                  Resminostat     1.6881   0.6883   0.6883   0.6892     0.4893        1.0     0.9987     0.7099
+          NK cells                   Vorinostat     1.5799   0.6965   0.6964   0.6979     0.4950        1.0     0.9980     0.7092
+          NK cells                   BMS-387032     1.5374   0.6669   0.6669   0.6679     0.4739        1.0     0.9984     0.7095
+          NK cells                    Scriptaid     1.7968   0.6716   0.6716   0.6728     0.4774        1.0     0.9982     0.7096
+          NK cells        Ganetespib (STA-9090)     5.9795   0.7444   0.7444   0.7449     0.5290        1.0     0.9994     0.7101
+      T cells CD4+                   Vorinostat     2.6774   0.7069   0.7069   0.7072     0.5024        1.0     0.9996     0.7104
+      T cells CD4+                      CGM-097     2.3791   0.6323   0.6323   0.6339     0.4494        1.0     0.9976     0.7089
+E D(y,几何中位数)/E D(y,均值)：1.0000–1.0000；E D(y,均值)/sqrt(E D^2)：0.9976–0.9996；半距离/sqrt(E D^2)：0.7089–0.7104（0.7071 为理论值）
+
+== (b) 细胞抽样占自身噪声：各伪药比值的平均 vs sum(cells)/sum(own) ==
+                    mean_of_ratios  ratio_of_sums
+cell_type                                        
+B cells                      0.813          0.805
+Myeloid cells                0.715          0.707
+NK cells                     0.782          0.766
+T cells CD4+                 0.853          0.852
+T cells CD8+                 0.557          0.454
+T regulatory cells           0.631          0.536
+平均（原） floor_ext：全部 0.564，弱 0.548，中 0.547，强 0.598；全零 MSE < floor_ext 的行 90/451
+比值之和（新） floor_ext：全部 0.590，弱 0.575，中 0.574，强 0.622；全零 MSE < floor_ext 的行 125/451

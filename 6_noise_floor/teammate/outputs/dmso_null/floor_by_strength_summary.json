@@ -1,0 +1,61 @@
+{
+  "B cells": {
+    "df_total_median": 178.355487490469,
+    "null_floor": 0.647418563173102,
+    "null_ci": [
+      0.5809883964460595,
+      0.7827398584178812
+    ],
+    "weak_floor_mean": 0.7281980696451181,
+    "weak_floor_range": [
+      0.7082634415539037,
+      0.7637866974946131
+    ],
+    "strong_floor_mean": 1.3662892424662298,
+    "strong_floor_range": [
+      0.7746491049315833,
+      2.199149240522221
+    ],
+    "weak_mean_abs_label": 0.4698741391718366,
+    "strong_mean_abs_label": 3.0929054157626537,
+    "factor2_weak_ratio": 1.01,
+    "large_model_null": 0.6538927488048331,
+    "large_model_weak_floor": 0.7354800503415693
+  },
+  "Myeloid cells": {
+    "df_total_median": 170.962542333524,
+    "null_floor": 0.6116827003148306,
+    "null_ci": [
+      0.5309838956068217,
+      0.7786153432316962
+    ],
+    "weak_floor_mean": 0.7321223065973144,
+    "weak_floor_range": [
+      0.6830886924226972,
+      0.8332646219789521
+    ],
+    "strong_floor_mean": 1.4706249259225643,
+    "strong_floor_range": [
+      1.0118153141731516,
+      2.208166822757262
+    ],
+    "weak_mean_abs_label": 0.5540368178935822,
+    "strong_mean_abs_label": 3.3240619959759052,
+    "factor2_weak_ratio": 0.96,
+    "large_model_null": 0.5872153923022374,
+    "large_model_weak_floor": 0.7028374143334217
+  },
+  "test_weighted": {
+    "rows": {
+      "B cells": 128,
+      "Myeloid cells": 127
+    },
+    "large_model_null_weighted": 0.6206848104682462,
+    "large_model_weak_floor_weighted": 0.7192227375061389,
+    "range": [
+      0.6206848104682462,
+      0.7192227375061389
+    ],
+    "note": "lower = zero-effect row under the large model; upper = weak-anchor non-central floor"
+  }
+}

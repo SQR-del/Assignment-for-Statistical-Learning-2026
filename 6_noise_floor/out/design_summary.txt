@@ -1,0 +1,73 @@
+== 1. 板与孔 ==
+板数 6 | 孔数 576 | 行 ABCDEFGH | 列 [np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9), np.int64(10), np.int64(11), np.int64(12)]
+每块板的孔数: {'plate_0': 96, 'plate_1': 96, 'plate_2': 96, 'plate_3': 96, 'plate_4': 96, 'plate_5': 96}
+供体与板: {'donor_0': ['plate_0', 'plate_2'], 'donor_1': ['plate_3', 'plate_5'], 'donor_2': ['plate_1', 'plate_4']}
+每块板的 library 数: {'plate_0': 8, 'plate_1': 8, 'plate_2': 8, 'plate_3': 8, 'plate_4': 8, 'plate_5': 8} | 每个 library 的孔数中位数: 12
+孔按组计数（全部板）: {'drug': 387, 'PC': 96, 'DMSO': 48, 'anchor': 45}
+
+== 2. 每块板上 DMSO 和阳性对照的位置 ==
+DMSO 每块板的孔数: {'plate_0': 8, 'plate_1': 8, 'plate_2': 8, 'plate_3': 8, 'plate_4': 8, 'plate_5': 8}
+DMSO 所在列: [np.int64(3)] | 所在行: ABCDEFGH
+PC 每块板的孔数: {'plate_0': 16, 'plate_1': 16, 'plate_2': 16, 'plate_3': 16, 'plate_4': 16, 'plate_5': 16}
+PC 所在列: [np.int64(1), np.int64(2)] | 所在行: ABCDEFGH
+板 0 布局（D=DMSO, P=阳性对照, a=锚点, .=其他药）:
+   A PPD.a.....a.
+   B PPD........a
+   C PPD.........
+   D PPD.........
+   E PPD.........
+   F PPD...a..a..
+   G PPD.........
+   H PPD.........
+
+== 3. 每种药的孔怎样分布 ==
+每种药的孔数: {3: 144} | 供体数: {3: 144}
+每种药跨几行: {1: 144} | 跨几列: {1: 144}
+同一种药的 3 个孔所在板的组合（前 8 种）: {'plate_1,plate_2,plate_3': 72, 'plate_0,plate_4,plate_5': 72}
+各板放的药的个数: {'plate_0': 72, 'plate_1': 72, 'plate_2': 72, 'plate_3': 72, 'plate_4': 72, 'plate_5': 72}
+两两板之间共有的药数:
+   plate_0 [72, 0, 0, 0, 72, 72]
+   plate_1 [0, 72, 72, 72, 0, 0]
+   plate_2 [0, 72, 72, 72, 0, 0]
+   plate_3 [0, 72, 72, 72, 0, 0]
+   plate_4 [72, 0, 0, 0, 72, 72]
+   plate_5 [72, 0, 0, 0, 72, 72]
+
+== 4. 每个细胞类型的样本（孔 x 细胞类型）==
+group               DMSO  PC  anchor  drug
+cell_type                                 
+B cells               48  96      41     0
+Myeloid cells         48  96      41     0
+NK cells              48  96      43   384
+T cells CD4+          48  96      44   385
+T cells CD8+          48  60      37   362
+T regulatory cells    48  69      41   379
+每个细胞类型缺了多少孔（该孔没有这类细胞）: {'B cells': 391, 'Myeloid cells': 391, 'NK cells': 5, 'T cells CD4+': 3, 'T cells CD8+': 69, 'T regulatory cells': 39}
+每种药在每个细胞类型中的孔数（计数）:
+                    1  2    3
+cell_type                    
+B cells             1  2   12
+Myeloid cells       2  0   13
+NK cells            1  3  140
+T cells CD4+        0  3  141
+T cells CD8+        7  7  126
+T regulatory cells  2  8  134
+
+== 5. DMSO 孔按供体 x 板 x 行 ==
+donor_id  plate_name
+donor_0   plate_0       8
+          plate_2       8
+donor_1   plate_3       8
+          plate_5       8
+donor_2   plate_1       8
+          plate_4       8
+DMSO 按行: {'A': 6, 'B': 6, 'C': 6, 'D': 6, 'E': 6, 'F': 6, 'G': 6, 'H': 6}
+每块板每行的 DMSO 孔数:
+row         A  B  C  D  E  F  G  H
+plate_name                        
+plate_0     1  1  1  1  1  1  1  1
+plate_1     1  1  1  1  1  1  1  1
+plate_2     1  1  1  1  1  1  1  1
+plate_3     1  1  1  1  1  1  1  1
+plate_4     1  1  1  1  1  1  1  1
+plate_5     1  1  1  1  1  1  1  1

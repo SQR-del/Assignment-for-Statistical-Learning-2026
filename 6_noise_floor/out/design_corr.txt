@@ -1,0 +1,40 @@
+NK cells             样本 571, 设计列 159 | 对比方差/sigma^2 中位数 0.410（只有药和 DMSO 时为 0.354）
+                    size   mean    min    max  observed_weak_mean
+rel                                                              
+other               4536  0.017  0.009  0.017               0.013
+same_row_other_set   648  0.151  0.094  0.153               0.120
+same_row_same_set    576  0.184  0.115  0.186               0.196
+same_set_other_row  4536  0.050  0.022  0.051               0.073
+  单个药的对比方差中，可由同一行其余药的平均对比线性解释的比例（中位数）: 0.130
+T cells CD4+         样本 573, 设计列 159 | 对比方差/sigma^2 中位数 0.410（只有药和 DMSO 时为 0.354）
+                    size   mean    min    max  observed_weak_mean
+rel                                                              
+other               4536  0.017  0.012  0.017               0.031
+same_row_other_set   648  0.152  0.128  0.153               0.125
+same_row_same_set    576  0.185  0.157  0.186               0.195
+same_set_other_row  4536  0.051  0.039  0.051               0.063
+  单个药的对比方差中，可由同一行其余药的平均对比线性解释的比例（中位数）: 0.131
+T cells CD8+         样本 507, 设计列 155 | 对比方差/sigma^2 中位数 0.430（只有药和 DMSO 时为 0.354）
+                    size   mean    min    max  observed_weak_mean
+rel                                                              
+other               4286  0.005  0.001  0.007               0.011
+same_row_other_set   613  0.169  0.067  0.182               0.131
+same_row_same_set    544  0.210  0.111  0.228               0.194
+same_set_other_row  4287  0.046  0.015  0.053               0.062
+  单个药的对比方差中，可由同一行其余药的平均对比线性解释的比例（中位数）: 0.156
+T regulatory cells   样本 537, 设计列 159 | 对比方差/sigma^2 中位数 0.425（只有药和 DMSO 时为 0.354）
+                    size   mean    min    max  observed_weak_mean
+rel                                                              
+other               4536  0.007  0.002  0.010               0.018
+same_row_other_set   648  0.165  0.084  0.174               0.147
+same_row_same_set    576  0.207  0.127  0.219               0.181
+same_set_other_row  4536  0.049  0.022  0.056               0.052
+  单个药的对比方差中，可由同一行其余药的平均对比线性解释的比例（中位数）: 0.150
+B cells              样本 185, 设计列 30 | 对比方差/sigma^2 中位数 0.410（只有药和 DMSO 时为 0.354）
+                    size   mean    min    max
+rel                                          
+other                 47  0.015  0.009  0.017
+same_row_other_set     3  0.153  0.153  0.153
+same_row_same_set      9  0.164  0.114  0.186
+same_set_other_row    46  0.046  0.031  0.051
+  单个药的对比方差中，可由同一行其余药的平均对比线性解释的比例（中位数）: 0.034

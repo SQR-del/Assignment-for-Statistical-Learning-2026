@@ -1,0 +1,29 @@
+cell_type,group,n,cells_med,lib_med
+B cells,DMSO,48,91.0,447932.5
+B cells,PC_Beli,48,79.0,441722.5
+B cells,PC_Dabr,48,79.5,358940.0
+B cells,anchor,41,66.0,328262.0
+Myeloid cells,DMSO,48,106.0,1761684.0
+Myeloid cells,PC_Beli,48,53.0,949248.5
+Myeloid cells,PC_Dabr,48,129.0,2045644.5
+Myeloid cells,anchor,41,64.0,1104051.0
+NK cells,DMSO,48,112.0,405345.5
+NK cells,PC_Beli,48,67.5,280728.0
+NK cells,PC_Dabr,48,90.5,309708.0
+NK cells,anchor,43,97.0,366134.0
+NK cells,drug,384,99.0,338966.0
+T cells CD4+,DMSO,48,217.0,1123984.0
+T cells CD4+,PC_Beli,48,248.0,1460356.5
+T cells CD4+,PC_Dabr,48,193.5,969657.5
+T cells CD4+,anchor,44,221.5,1196364.5
+T cells CD4+,drug,385,211.0,1098779.0
+T cells CD8+,DMSO,48,25.5,109419.5
+T cells CD8+,PC_Beli,12,125.5,771930.0
+T cells CD8+,PC_Dabr,48,24.0,111610.5
+T cells CD8+,anchor,37,25.0,110934.0
+T cells CD8+,drug,362,23.0,104575.0
+T regulatory cells,DMSO,48,16.0,92456.0
+T regulatory cells,PC_Beli,21,2.0,9341.0
+T regulatory cells,PC_Dabr,48,12.5,69939.5
+T regulatory cells,anchor,41,15.0,80125.0
+T regulatory cells,drug,379,14.0,75192.0

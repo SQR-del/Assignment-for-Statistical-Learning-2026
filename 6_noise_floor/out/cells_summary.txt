@@ -1,0 +1,94 @@
+== 0. library 与板、行 ==
+每个 library 跨几块板: {1: 48} | 跨几行: {1: 48} | 孔数: {12: 48}
+library 数: 48 | 板 x 行 组合数: 48
+
+== 1. 每个样本的细胞数（中位数 [10%, 90%]），按细胞类型 x 组 ==
+group                         DMSO         PC_Beli         PC_Dabr          anchor            drug
+cell_type                                                                                         
+B cells               91 [59, 132]    79 [46, 136]    79 [50, 116]     66 [2, 125]             NaN
+Myeloid cells        106 [75, 154]     53 [29, 75]   129 [74, 181]     64 [2, 120]             NaN
+NK cells             112 [74, 173]    67 [23, 136]    90 [57, 161]     97 [2, 140]    99 [59, 162]
+T cells CD4+        217 [165, 287]  248 [180, 328]  193 [137, 254]  221 [125, 331]  211 [149, 289]
+T cells CD8+           25 [10, 47]    125 [2, 228]     24 [12, 45]     25 [10, 37]      23 [9, 47]
+T regulatory cells     16 [10, 27]        2 [1, 7]      12 [5, 19]      15 [5, 20]      14 [5, 24]
+
+每个样本的总计数（千），中位数:
+group                 DMSO  PC_Beli  PC_Dabr  anchor    drug
+cell_type                                                   
+B cells              448.0    442.0    359.0   328.0     NaN
+Myeloid cells       1762.0    949.0   2046.0  1104.0     NaN
+NK cells             405.0    281.0    310.0   366.0   339.0
+T cells CD4+        1124.0   1460.0    970.0  1196.0  1099.0
+T cells CD8+         109.0    772.0    112.0   111.0   105.0
+T regulatory cells    92.0      9.0     70.0    80.0    75.0
+
+每个细胞的计数（总计数 / 细胞数），中位数:
+group                  DMSO  PC_Beli  PC_Dabr   anchor    drug
+cell_type                                                     
+B cells              4879.0   5218.0   4613.0   4740.0     NaN
+Myeloid cells       17373.0  17725.0  17348.0  17301.0     NaN
+NK cells             3564.0   3838.0   3383.0   3594.0  3392.0
+T cells CD4+         5232.0   5781.0   5210.0   5333.0  5178.0
+T cells CD8+         4674.0   5862.0   4626.0   4948.0  4614.0
+T regulatory cells   5665.0   6029.0   5494.0   5397.0  5300.0
+
+== 2. 细胞很少的样本 ==
+细胞数 <= 1 的样本数: {'B cells': {'PC_Beli': 0, 'PC_Dabr': 0, 'anchor': 4, 'drug': 0}, 'Myeloid cells': {'PC_Beli': 0, 'PC_Dabr': 0, 'anchor': 3, 'drug': 0}, 'NK cells': {'PC_Beli': 0, 'PC_Dabr': 0, 'anchor': 2, 'drug': 2}, 'T cells CD4+': {'PC_Beli': 0, 'PC_Dabr': 0, 'anchor': 2, 'drug': 0}, 'T cells CD8+': {'PC_Beli': 1, 'PC_Dabr': 1, 'anchor': 0, 'drug': 6}, 'T regulatory cells': {'PC_Beli': 9, 'PC_Dabr': 0, 'anchor': 2, 'drug': 12}}
+细胞数 <= 5 的样本数: {'B cells': {'DMSO': 0, 'PC_Beli': 0, 'PC_Dabr': 0, 'anchor': 5, 'drug': 0}, 'Myeloid cells': {'DMSO': 0, 'PC_Beli': 0, 'PC_Dabr': 0, 'anchor': 5, 'drug': 0}, 'NK cells': {'DMSO': 0, 'PC_Beli': 0, 'PC_Dabr': 0, 'anchor': 7, 'drug': 7}, 'T cells CD4+': {'DMSO': 0, 'PC_Beli': 0, 'PC_Dabr': 0, 'anchor': 4, 'drug': 4}, 'T cells CD8+': {'DMSO': 1, 'PC_Beli': 4, 'PC_Dabr': 2, 'anchor': 1, 'drug': 23}, 'T regulatory cells': {'DMSO': 1, 'PC_Beli': 16, 'PC_Dabr': 5, 'anchor': 5, 'drug': 42}}
+细胞数 <= 10 的样本数: {'B cells': {'DMSO': 0, 'PC_Beli': 0, 'PC_Dabr': 0, 'anchor': 5, 'drug': 0}, 'Myeloid cells': {'DMSO': 0, 'PC_Beli': 0, 'PC_Dabr': 0, 'anchor': 5, 'drug': 0}, 'NK cells': {'DMSO': 0, 'PC_Beli': 0, 'PC_Dabr': 0, 'anchor': 7, 'drug': 8}, 'T cells CD4+': {'DMSO': 0, 'PC_Beli': 0, 'PC_Dabr': 0, 'anchor': 4, 'drug': 5}, 'T cells CD8+': {'DMSO': 5, 'PC_Beli': 4, 'PC_Dabr': 4, 'anchor': 4, 'drug': 45}, 'T regulatory cells': {'DMSO': 8, 'PC_Beli': 20, 'PC_Dabr': 15, 'anchor': 10, 'drug': 121}}
+
+== 3. DMSO 孔的细胞数：按供体、板、行 ==
+按供体（中位数）:
+donor_id            donor_0  donor_1  donor_2
+cell_type                                    
+B cells               120.0     86.0     68.0
+Myeloid cells          98.5     95.5    145.5
+NK cells               87.0    114.5    152.0
+T cells CD4+          202.5    229.0    218.0
+T cells CD8+           16.0     27.0     29.5
+T regulatory cells     13.0     15.0     19.5
+按行（中位数，跨 6 块板）:
+row                     A      B      C      D      E      F      G      H
+cell_type                                                                 
+B cells             106.0   96.5   94.0   75.0   81.0   76.5   85.0   96.5
+Myeloid cells       120.0   98.5  104.0   90.0  112.0   96.5  113.5  115.5
+NK cells            133.5  120.0  120.5  118.0   93.5   89.5  114.0  119.0
+T cells CD4+        282.0  232.5  218.5  201.0  201.5  198.0  205.5  242.0
+T cells CD8+         28.0   29.5   19.5   23.5   25.0   12.5   26.0   25.5
+T regulatory cells   21.5   16.5   17.0   14.5   12.5   13.5   15.0   19.0
+普通药按列（细胞数中位数）:
+col                    4      5      6      7      8      9      10     11     12
+cell_type                                                                        
+B cells               1.0   67.0   73.0    1.0   79.0   92.0   46.0   65.5   73.0
+Myeloid cells         1.0   50.0   98.0    2.0   21.0  120.0   67.5   85.0   52.0
+NK cells            107.0  101.5   96.0   89.0  108.0   92.5   97.0  100.0   98.5
+T cells CD4+        224.0  208.0  207.5  196.0  226.0  224.0  204.0  232.0  197.5
+T cells CD8+         27.5   21.0   22.5   22.0   25.0   22.5   25.5   22.5   24.0
+T regulatory cells   16.0   10.0   14.0   12.0   15.0   13.0   15.0   18.5   14.0
+普通药按行（细胞数中位数）:
+row                     A      B      C      D      E      F      G      H
+cell_type                                                                 
+B cells              73.5   70.0   92.0    NaN   65.0   46.0   65.0   73.0
+Myeloid cells       107.0   58.0  120.0    NaN   72.0   33.0   21.0   52.0
+NK cells            111.0  105.0   98.5  104.0  104.5   84.0   89.0   93.0
+T cells CD4+        243.5  222.0  213.0  210.0  205.0  205.0  189.5  230.0
+T cells CD8+         23.0   28.0   25.0   23.0   24.5   21.0   22.0   23.0
+T regulatory cells   17.0   15.0   14.5   14.0   15.0   11.0   13.0   13.0
+
+== 4. 药物强弱与细胞数 ==
+B cells              药数  15 | 细胞数比(药/DMSO) 中位数 0.79, 弱的一半 0.84 | 细胞数比 与 行RMS 的 Spearman -0.68 | 细胞数比<0.5 的药 3
+Myeloid cells        药数  15 | 细胞数比(药/DMSO) 中位数 0.53, 弱的一半 0.71 | 细胞数比 与 行RMS 的 Spearman -0.80 | 细胞数比<0.5 的药 7
+NK cells             药数 144 | 细胞数比(药/DMSO) 中位数 0.88, 弱的一半 0.95 | 细胞数比 与 行RMS 的 Spearman -0.43 | 细胞数比<0.5 的药 13
+T cells CD4+         药数 144 | 细胞数比(药/DMSO) 中位数 0.97, 弱的一半 0.98 | 细胞数比 与 行RMS 的 Spearman 0.01 | 细胞数比<0.5 的药 5
+T cells CD8+         药数 140 | 细胞数比(药/DMSO) 中位数 1.00, 弱的一半 1.00 | 细胞数比 与 行RMS 的 Spearman -0.14 | 细胞数比<0.5 的药 11
+T regulatory cells   药数 144 | 细胞数比(药/DMSO) 中位数 0.85, 弱的一半 0.92 | 细胞数比 与 行RMS 的 Spearman -0.45 | 细胞数比<0.5 的药 19
+
+行 RMS 分位（官方训练标签，不含对照）:
+                    count   mean    std    min    10%    25%    50%    75%    90%     max
+cell_type                                                                                
+B cells              15.0  2.721  3.873  0.584  0.610  0.655  0.894  1.474  9.634  11.237
+Myeloid cells        15.0  2.984  3.432  0.614  0.634  0.778  1.134  3.578  6.814  12.814
+NK cells            144.0  1.326  2.163  0.550  0.572  0.600  0.689  0.836  1.750  14.222
+T cells CD4+        144.0  1.161  1.404  0.517  0.540  0.573  0.675  0.882  2.482  10.273
+T cells CD8+        140.0  0.809  0.731  0.470  0.492  0.518  0.565  0.749  1.147   4.625
+T regulatory cells  144.0  1.039  1.044  0.465  0.493  0.522  0.640  1.007  2.065   8.793

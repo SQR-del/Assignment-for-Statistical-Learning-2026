@@ -1,0 +1,55 @@
+NK cells             表达基因 7852 | 两组板同一行的 DMSO 伪药相关 中位数 -1.000
+T cells CD4+         表达基因 7052 | 两组板同一行的 DMSO 伪药相关 中位数 -1.000
+T cells CD8+         表达基因 7311 | 两组板同一行的 DMSO 伪药相关 中位数 -1.000
+T regulatory cells   表达基因 7174 | 两组板同一行的 DMSO 伪药相关 中位数 -1.000
+B cells              表达基因 7357 | 两组板同一行的 DMSO 伪药相关 中位数 -1.000
+Myeloid cells        表达基因 7723 | 两组板同一行的 DMSO 伪药相关 中位数 -1.000
+
+== 弱药官方标签 与 DMSO 伪药 的相关，按位置关系 ==
+same_pos = 药和这 3 个 DMSO 孔在同样的 3 个 library 中；same_row_other_set = 同一行但另一组板；same_set_other_row = 同一组板另一行。
+                                       size   mean  median
+cell_type          rel                                    
+B cells            other                105  0.001   0.002
+                   same_pos              15  0.007   0.017
+                   same_row_other_set    15 -0.007  -0.017
+                   same_set_other_row   105 -0.001  -0.002
+Myeloid cells      other                105  0.007   0.008
+                   same_pos              15  0.052   0.018
+                   same_row_other_set    15 -0.052  -0.018
+                   same_set_other_row   105 -0.007  -0.008
+NK cells           other                504  0.002   0.002
+                   same_pos              72  0.015   0.018
+                   same_row_other_set    72 -0.015  -0.018
+                   same_set_other_row   504 -0.002  -0.002
+T cells CD4+       other                504  0.006   0.006
+                   same_pos              72  0.042   0.036
+                   same_row_other_set    72 -0.042  -0.036
+                   same_set_other_row   504 -0.006  -0.006
+T cells CD8+       other                490 -0.001  -0.001
+                   same_pos              70  0.001   0.006
+                   same_row_other_set    70 -0.001  -0.006
+                   same_set_other_row   490  0.001   0.001
+T regulatory cells other                504 -0.000   0.001
+                   same_pos              72  0.001   0.001
+                   same_row_other_set    72 -0.001  -0.001
+                   same_set_other_row   504  0.000  -0.001
+
+同一位置的药数（细胞类型: 平均相关 > 0 的比例）:
+  B cells              15 种药, 相关 > 0 的比例 0.60, 相关 > 0.1 的比例 0.00
+  Myeloid cells        15 种药, 相关 > 0 的比例 0.73, 相关 > 0.1 的比例 0.33
+  NK cells             72 种药, 相关 > 0 的比例 0.79, 相关 > 0.1 的比例 0.01
+  T cells CD4+         72 种药, 相关 > 0 的比例 0.81, 相关 > 0.1 的比例 0.14
+  T cells CD8+         70 种药, 相关 > 0 的比例 0.56, 相关 > 0.1 的比例 0.00
+  T regulatory cells   72 种药, 相关 > 0 的比例 0.51, 相关 > 0.1 的比例 0.00
+
+== 补充：弱药两两相关，同组不同行再拆成同列 / 不同列 ==
+                             size   mean  median
+cell_type          same_col                     
+NK cells           False      993  0.073   0.068
+                   True       118  0.072   0.069
+T cells CD4+       False     1010  0.063   0.065
+                   True       117  0.068   0.067
+T cells CD8+       False      942  0.062   0.061
+                   True       114  0.062   0.061
+T regulatory cells False      994  0.052   0.049
+                   True       125  0.053   0.056

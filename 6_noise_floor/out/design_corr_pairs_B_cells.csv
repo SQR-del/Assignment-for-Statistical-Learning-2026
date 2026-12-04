@@ -1,0 +1,106 @@
+cell_type,a,b,rel,r_design
+B cells,Alvocidib,CHIR-99021,other,0.014225960101323622
+B cells,Alvocidib,Crizotinib,other,0.014225960101323622
+B cells,Alvocidib,Dactolisib,same_row_same_set,0.15648556111456008
+B cells,Alvocidib,Foretinib,same_set_other_row,0.042677880303970905
+B cells,Alvocidib,Idelalisib,same_set_other_row,0.04267788030397092
+B cells,Alvocidib,LDN 193189,other,0.014225960101323622
+B cells,Alvocidib,Linagliptin,same_set_other_row,0.042677880303970905
+B cells,Alvocidib,MLN 2238,other,0.01193266811036379
+B cells,Alvocidib,O-Demethylated Adapalene,same_set_other_row,0.042677880303970905
+B cells,Alvocidib,Oprozomib (ONX 0912),same_set_other_row,0.032606489367444424
+B cells,Alvocidib,Palbociclib,same_set_other_row,0.0426778803039709
+B cells,Alvocidib,Penfluridol,same_set_other_row,0.04267788030397092
+B cells,Alvocidib,Porcn Inhibitor III,same_set_other_row,0.0426778803039709
+B cells,Alvocidib,R428,other,0.014225960101323628
+B cells,CHIR-99021,Crizotinib,same_set_other_row,0.05084745762711863
+B cells,CHIR-99021,Dactolisib,other,0.016949152542372857
+B cells,CHIR-99021,Foretinib,other,0.016949152542372857
+B cells,CHIR-99021,Idelalisib,other,0.016949152542372857
+B cells,CHIR-99021,LDN 193189,same_row_same_set,0.1864406779661016
+B cells,CHIR-99021,Linagliptin,other,0.016949152542372857
+B cells,CHIR-99021,MLN 2238,same_set_other_row,0.0426506071856436
+B cells,CHIR-99021,O-Demethylated Adapalene,other,0.016949152542372857
+B cells,CHIR-99021,Oprozomib (ONX 0912),other,0.010359509108209451
+B cells,CHIR-99021,Palbociclib,other,0.016949152542372854
+B cells,CHIR-99021,Penfluridol,other,0.016949152542372857
+B cells,CHIR-99021,Porcn Inhibitor III,other,0.016949152542372854
+B cells,CHIR-99021,R428,same_set_other_row,0.05084745762711864
+B cells,Crizotinib,Dactolisib,other,0.016949152542372822
+B cells,Crizotinib,Foretinib,same_row_other_set,0.15254237288135586
+B cells,Crizotinib,Idelalisib,other,0.016949152542372857
+B cells,Crizotinib,LDN 193189,same_set_other_row,0.05084745762711859
+B cells,Crizotinib,Linagliptin,same_row_other_set,0.15254237288135586
+B cells,Crizotinib,MLN 2238,same_set_other_row,0.0426506071856436
+B cells,Crizotinib,O-Demethylated Adapalene,same_row_other_set,0.15254237288135586
+B cells,Crizotinib,Oprozomib (ONX 0912),other,0.010359509108209451
+B cells,Crizotinib,Palbociclib,other,0.016949152542372854
+B cells,Crizotinib,Penfluridol,other,0.016949152542372857
+B cells,Crizotinib,Porcn Inhibitor III,other,0.01694915254237282
+B cells,Crizotinib,R428,same_set_other_row,0.050847457627118606
+B cells,Dactolisib,Foretinib,same_set_other_row,0.050847457627118606
+B cells,Dactolisib,Idelalisib,same_set_other_row,0.05084745762711864
+B cells,Dactolisib,LDN 193189,other,0.016949152542372822
+B cells,Dactolisib,Linagliptin,same_set_other_row,0.050847457627118606
+B cells,Dactolisib,MLN 2238,other,0.01421686906188118
+B cells,Dactolisib,O-Demethylated Adapalene,same_set_other_row,0.050847457627118606
+B cells,Dactolisib,Oprozomib (ONX 0912),same_set_other_row,0.031078527324628385
+B cells,Dactolisib,Palbociclib,same_set_other_row,0.0508474576271186
+B cells,Dactolisib,Penfluridol,same_set_other_row,0.05084745762711864
+B cells,Dactolisib,Porcn Inhibitor III,same_set_other_row,0.0508474576271186
+B cells,Dactolisib,R428,other,0.01694915254237283
+B cells,Foretinib,Idelalisib,same_set_other_row,0.05084745762711864
+B cells,Foretinib,LDN 193189,other,0.016949152542372822
+B cells,Foretinib,Linagliptin,same_row_same_set,0.18644067796610167
+B cells,Foretinib,MLN 2238,other,0.01421686906188118
+B cells,Foretinib,O-Demethylated Adapalene,same_row_same_set,0.18644067796610167
+B cells,Foretinib,Oprozomib (ONX 0912),same_set_other_row,0.031078527324628385
+B cells,Foretinib,Palbociclib,same_set_other_row,0.050847457627118633
+B cells,Foretinib,Penfluridol,same_set_other_row,0.05084745762711864
+B cells,Foretinib,Porcn Inhibitor III,same_set_other_row,0.0508474576271186
+B cells,Foretinib,R428,other,0.01694915254237283
+B cells,Idelalisib,LDN 193189,other,0.01694915254237284
+B cells,Idelalisib,Linagliptin,same_set_other_row,0.05084745762711864
+B cells,Idelalisib,MLN 2238,other,0.014216869061881196
+B cells,Idelalisib,O-Demethylated Adapalene,same_set_other_row,0.05084745762711864
+B cells,Idelalisib,Oprozomib (ONX 0912),same_row_same_set,0.11395460019030403
+B cells,Idelalisib,Palbociclib,same_set_other_row,0.050847457627118633
+B cells,Idelalisib,Penfluridol,same_row_same_set,0.18644067796610161
+B cells,Idelalisib,Porcn Inhibitor III,same_set_other_row,0.050847457627118633
+B cells,Idelalisib,R428,other,0.016949152542372847
+B cells,LDN 193189,Linagliptin,other,0.016949152542372857
+B cells,LDN 193189,MLN 2238,same_set_other_row,0.0426506071856436
+B cells,LDN 193189,O-Demethylated Adapalene,other,0.016949152542372857
+B cells,LDN 193189,Oprozomib (ONX 0912),other,0.010359509108209451
+B cells,LDN 193189,Palbociclib,other,0.016949152542372854
+B cells,LDN 193189,Penfluridol,other,0.016949152542372857
+B cells,LDN 193189,Porcn Inhibitor III,other,0.016949152542372854
+B cells,LDN 193189,R428,same_set_other_row,0.05084745762711864
+B cells,Linagliptin,MLN 2238,other,0.01421686906188118
+B cells,Linagliptin,O-Demethylated Adapalene,same_row_same_set,0.18644067796610167
+B cells,Linagliptin,Oprozomib (ONX 0912),same_set_other_row,0.031078527324628385
+B cells,Linagliptin,Palbociclib,same_set_other_row,0.050847457627118633
+B cells,Linagliptin,Penfluridol,same_set_other_row,0.05084745762711864
+B cells,Linagliptin,Porcn Inhibitor III,same_set_other_row,0.0508474576271186
+B cells,Linagliptin,R428,other,0.01694915254237283
+B cells,MLN 2238,O-Demethylated Adapalene,other,0.01421686906188121
+B cells,MLN 2238,Oprozomib (ONX 0912),other,0.008689507287670003
+B cells,MLN 2238,Palbociclib,other,0.014216869061881209
+B cells,MLN 2238,Penfluridol,other,0.01421686906188121
+B cells,MLN 2238,Porcn Inhibitor III,other,0.014216869061881209
+B cells,MLN 2238,R428,same_row_same_set,0.15638555968069326
+B cells,O-Demethylated Adapalene,Oprozomib (ONX 0912),same_set_other_row,0.031078527324628385
+B cells,O-Demethylated Adapalene,Palbociclib,same_set_other_row,0.050847457627118633
+B cells,O-Demethylated Adapalene,Penfluridol,same_set_other_row,0.05084745762711864
+B cells,O-Demethylated Adapalene,Porcn Inhibitor III,same_set_other_row,0.0508474576271186
+B cells,O-Demethylated Adapalene,R428,other,0.01694915254237283
+B cells,Oprozomib (ONX 0912),Palbociclib,same_set_other_row,0.031078527324628367
+B cells,Oprozomib (ONX 0912),Penfluridol,same_row_same_set,0.11395460019030403
+B cells,Oprozomib (ONX 0912),Porcn Inhibitor III,same_set_other_row,0.031078527324628367
+B cells,Oprozomib (ONX 0912),R428,other,0.010359509108209439
+B cells,Palbociclib,Penfluridol,same_set_other_row,0.050847457627118633
+B cells,Palbociclib,Porcn Inhibitor III,same_set_other_row,0.05084745762711859
+B cells,Palbociclib,R428,other,0.016949152542372822
+B cells,Penfluridol,Porcn Inhibitor III,same_set_other_row,0.050847457627118633
+B cells,Penfluridol,R428,other,0.016949152542372847
+B cells,Porcn Inhibitor III,R428,other,0.016949152542372857

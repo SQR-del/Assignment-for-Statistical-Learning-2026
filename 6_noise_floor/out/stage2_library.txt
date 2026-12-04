@@ -1,0 +1,24 @@
+NK_cells  弱药 70 种、2415 对  lambda = 0.025
+                   other same_row same_row_set same_set
+observed           0.024    0.147        0.200    0.060
+pred_lambda0       0.017    0.153        0.186    0.051
+pred_lambda_hat    0.018    0.142        0.194    0.049
+n_pairs         1063.000  161.000      138.000 1053.000
+T_cells_CD4_  弱药 71 种、2485 对  lambda = 0.060
+                   other same_row same_row_set same_set
+observed           0.039    0.132        0.211    0.071
+pred_lambda0       0.017    0.153        0.186    0.051
+pred_lambda_hat    0.020    0.128        0.203    0.047
+n_pairs         1099.000  159.000      134.000 1093.000
+T_cells_CD8_  弱药 68 种、2278 对  lambda = 0.030
+                   other same_row same_row_set same_set
+observed           0.009    0.149        0.209    0.062
+pred_lambda0       0.005    0.178        0.221    0.049
+pred_lambda_hat    0.007    0.166        0.229    0.047
+n_pairs         1003.000  137.000      125.000 1013.000
+T_regulatory_cells  弱药 67 种、2211 对  lambda = 0.000
+                  other same_row same_row_set same_set
+observed          0.019    0.164        0.207    0.059
+pred_lambda0      0.007    0.170        0.213    0.050
+pred_lambda_hat   0.007    0.170        0.213    0.050
+n_pairs         964.000  152.000      130.000  965.000

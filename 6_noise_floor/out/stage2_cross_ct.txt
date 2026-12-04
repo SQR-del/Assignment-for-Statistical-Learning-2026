@@ -1,0 +1,55 @@
+== 深度趋势：伪药 t 中由 50 个表达量分档均值解释的方差（R2），及趋势斜率与孔深度的相关 ==
+NK_cells             R2 平均 0.095 最大 0.315 | corr(斜率, dlog 文库) +0.58  corr(斜率, dlog 细胞数) +0.44
+T_cells_CD4_         R2 平均 0.024 最大 0.106 | corr(斜率, dlog 文库) +0.76  corr(斜率, dlog 细胞数) +0.83
+T_cells_CD8_         R2 平均 0.255 最大 0.642 | corr(斜率, dlog 文库) +0.87  corr(斜率, dlog 细胞数) +0.87
+T_regulatory_cells   R2 平均 0.172 最大 0.457 | corr(斜率, dlog 文库) +0.88  corr(斜率, dlog 细胞数) +0.89
+B_cells              R2 平均 0.059 最大 0.242 | corr(斜率, dlog 文库) +0.76  corr(斜率, dlog 细胞数) +0.81
+Myeloid_cells        R2 平均 0.066 最大 0.199 | corr(斜率, dlog 文库) +0.71  corr(斜率, dlog 细胞数) +0.68
+
+== DMSO 伪药 t 的跨细胞类型相关，去趋势后（主结果）；same 为 16 对，其余为对应关系的全部对 ==
+rel                                     same  same_row  same_set  other  same-other
+ct1                ct2                                                             
+B_cells            Myeloid_cells       0.047    -0.013    -0.004 -0.000       0.047
+NK_cells           B_cells             0.033    -0.018    -0.002 -0.000       0.033
+                   Myeloid_cells       0.034    -0.012    -0.003 -0.000       0.035
+                   T_cells_CD4_        0.051    -0.018    -0.002 -0.003       0.053
+                   T_cells_CD8_        0.015    -0.007    -0.002  0.000       0.015
+                   T_regulatory_cells  0.015    -0.007    -0.002  0.000       0.015
+T_cells_CD4_       B_cells             0.055    -0.021    -0.000 -0.004       0.059
+                   Myeloid_cells       0.043    -0.013    -0.002 -0.002       0.045
+                   T_cells_CD8_        0.030    -0.013     0.001 -0.004       0.033
+                   T_regulatory_cells  0.027    -0.008    -0.004  0.001       0.025
+T_cells_CD8_       B_cells             0.017    -0.007     0.000 -0.001       0.019
+                   Myeloid_cells       0.019    -0.008     0.000 -0.002       0.021
+                   T_regulatory_cells  0.009    -0.003    -0.002  0.001       0.008
+T_regulatory_cells B_cells             0.019    -0.010    -0.002  0.001       0.019
+                   Myeloid_cells       0.020    -0.003    -0.001 -0.001       0.022
+
+== DMSO 伪药 t 的跨细胞类型相关，未去趋势（对照；被深度趋势主导，CD8+ 会出现不同孔比同孔更相关的假象）；same 为 16 对，其余为对应关系的全部对 ==
+rel                                     same  same_row  same_set  other  same-other
+ct1                ct2                                                             
+B_cells            Myeloid_cells       0.072     0.005    -0.009  0.000       0.072
+NK_cells           B_cells             0.057     0.003    -0.010  0.008       0.049
+                   Myeloid_cells       0.069    -0.020     0.003 -0.008       0.077
+                   T_cells_CD4_        0.071    -0.018     0.003 -0.007       0.078
+                   T_cells_CD8_       -0.025     0.064    -0.079  0.078      -0.103
+                   T_regulatory_cells  0.076    -0.016     0.008 -0.012       0.088
+T_cells_CD4_       B_cells             0.073    -0.012    -0.003 -0.003       0.077
+                   Myeloid_cells       0.056    -0.009    -0.003 -0.003       0.059
+                   T_cells_CD8_        0.031    -0.005    -0.010  0.008       0.023
+                   T_regulatory_cells  0.058     0.001    -0.006 -0.002       0.060
+T_cells_CD8_       B_cells             0.061    -0.013     0.005 -0.008       0.069
+                   Myeloid_cells       0.019     0.005    -0.016  0.014       0.005
+                   T_regulatory_cells -0.001     0.008    -0.028  0.031      -0.031
+T_regulatory_cells B_cells             0.065     0.007    -0.008  0.002       0.062
+                   Myeloid_cells       0.063    -0.006    -0.004 -0.004       0.066
+
+== 参照：同一细胞类型内两个不同伪药的相关（去趋势后）==
+rel                 other  same_row  same_set
+ct                                           
+B_cells            -0.027    -0.248    -0.076
+Myeloid_cells      -0.027    -0.247    -0.079
+NK_cells           -0.027    -0.267    -0.075
+T_cells_CD4_       -0.032    -0.255    -0.073
+T_cells_CD8_       -0.019    -0.291    -0.080
+T_regulatory_cells -0.005    -0.322    -0.088

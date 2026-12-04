@@ -1,0 +1,138 @@
+run,ci,cell_type,pseudo,set
+B_cells,3,B cells,False,dev
+B_cells,6,B cells,False,conf
+B_cells,10,B cells,False,dev
+B_cells,15,B cells,False,conf
+B_cells__pseudo_A_A,17,B cells,True,dev
+B_cells__pseudo_A_B,17,B cells,True,conf
+B_cells__pseudo_A_C,17,B cells,True,dev
+B_cells__pseudo_A_D,17,B cells,True,conf
+B_cells__pseudo_A_E,17,B cells,True,dev
+B_cells__pseudo_A_F,17,B cells,True,conf
+B_cells__pseudo_A_G,17,B cells,True,dev
+B_cells__pseudo_A_H,17,B cells,True,conf
+B_cells__pseudo_B_A,17,B cells,True,dev
+B_cells__pseudo_B_B,17,B cells,True,conf
+B_cells__pseudo_B_C,17,B cells,True,dev
+B_cells__pseudo_B_D,17,B cells,True,conf
+B_cells__pseudo_B_E,17,B cells,True,dev
+B_cells__pseudo_B_F,17,B cells,True,conf
+B_cells__pseudo_B_G,17,B cells,True,dev
+B_cells__pseudo_B_H,17,B cells,True,conf
+Myeloid_cells,3,Myeloid cells,False,dev
+Myeloid_cells,6,Myeloid cells,False,conf
+Myeloid_cells,10,Myeloid cells,False,dev
+Myeloid_cells,15,Myeloid cells,False,conf
+Myeloid_cells__pseudo_A_A,17,Myeloid cells,True,dev
+Myeloid_cells__pseudo_A_B,17,Myeloid cells,True,conf
+Myeloid_cells__pseudo_A_C,17,Myeloid cells,True,dev
+Myeloid_cells__pseudo_A_D,17,Myeloid cells,True,conf
+Myeloid_cells__pseudo_A_E,17,Myeloid cells,True,dev
+Myeloid_cells__pseudo_A_F,17,Myeloid cells,True,conf
+Myeloid_cells__pseudo_A_G,17,Myeloid cells,True,dev
+Myeloid_cells__pseudo_A_H,17,Myeloid cells,True,conf
+Myeloid_cells__pseudo_B_A,17,Myeloid cells,True,dev
+Myeloid_cells__pseudo_B_B,17,Myeloid cells,True,conf
+Myeloid_cells__pseudo_B_C,17,Myeloid cells,True,dev
+Myeloid_cells__pseudo_B_D,17,Myeloid cells,True,conf
+Myeloid_cells__pseudo_B_E,17,Myeloid cells,True,dev
+Myeloid_cells__pseudo_B_F,17,Myeloid cells,True,conf
+Myeloid_cells__pseudo_B_G,17,Myeloid cells,True,dev
+Myeloid_cells__pseudo_B_H,17,Myeloid cells,True,conf
+NK_cells,22,NK cells,False,dev
+NK_cells,34,NK cells,False,conf
+NK_cells,96,NK cells,False,dev
+NK_cells,105,NK cells,False,conf
+NK_cells,106,NK cells,False,dev
+NK_cells,111,NK cells,False,conf
+NK_cells,116,NK cells,False,dev
+NK_cells,145,NK cells,False,conf
+NK_cells__pseudo_A_A,108,NK cells,True,dev
+NK_cells__pseudo_A_B,108,NK cells,True,conf
+NK_cells__pseudo_A_C,108,NK cells,True,dev
+NK_cells__pseudo_A_D,108,NK cells,True,conf
+NK_cells__pseudo_A_E,108,NK cells,True,dev
+NK_cells__pseudo_A_F,108,NK cells,True,conf
+NK_cells__pseudo_A_G,108,NK cells,True,dev
+NK_cells__pseudo_A_H,108,NK cells,True,conf
+NK_cells__pseudo_B_A,108,NK cells,True,dev
+NK_cells__pseudo_B_B,108,NK cells,True,conf
+NK_cells__pseudo_B_C,108,NK cells,True,dev
+NK_cells__pseudo_B_D,108,NK cells,True,conf
+NK_cells__pseudo_B_E,108,NK cells,True,dev
+NK_cells__pseudo_B_F,108,NK cells,True,conf
+NK_cells__pseudo_B_G,108,NK cells,True,dev
+NK_cells__pseudo_B_H,108,NK cells,True,conf
+T_cells_CD4_,9,T cells CD4+,False,dev
+T_cells_CD4_,26,T cells CD4+,False,conf
+T_cells_CD4_,34,T cells CD4+,False,dev
+T_cells_CD4_,72,T cells CD4+,False,conf
+T_cells_CD4_,105,T cells CD4+,False,dev
+T_cells_CD4_,106,T cells CD4+,False,conf
+T_cells_CD4_,145,T cells CD4+,False,dev
+T_cells_CD4___pseudo_A_A,108,T cells CD4+,True,dev
+T_cells_CD4___pseudo_A_B,108,T cells CD4+,True,conf
+T_cells_CD4___pseudo_A_C,108,T cells CD4+,True,dev
+T_cells_CD4___pseudo_A_D,108,T cells CD4+,True,conf
+T_cells_CD4___pseudo_A_E,108,T cells CD4+,True,dev
+T_cells_CD4___pseudo_A_F,108,T cells CD4+,True,conf
+T_cells_CD4___pseudo_A_G,108,T cells CD4+,True,dev
+T_cells_CD4___pseudo_A_H,108,T cells CD4+,True,conf
+T_cells_CD4___pseudo_B_A,108,T cells CD4+,True,dev
+T_cells_CD4___pseudo_B_B,108,T cells CD4+,True,conf
+T_cells_CD4___pseudo_B_C,108,T cells CD4+,True,dev
+T_cells_CD4___pseudo_B_D,108,T cells CD4+,True,conf
+T_cells_CD4___pseudo_B_E,108,T cells CD4+,True,dev
+T_cells_CD4___pseudo_B_F,108,T cells CD4+,True,conf
+T_cells_CD4___pseudo_B_G,108,T cells CD4+,True,dev
+T_cells_CD4___pseudo_B_H,108,T cells CD4+,True,conf
+T_cells_CD8_,25,T cells CD8+,False,dev
+T_cells_CD8_,33,T cells CD8+,False,conf
+T_cells_CD8_,43,T cells CD8+,False,dev
+T_cells_CD8_,68,T cells CD8+,False,conf
+T_cells_CD8_,83,T cells CD8+,False,dev
+T_cells_CD8_,86,T cells CD8+,False,conf
+T_cells_CD8_,90,T cells CD8+,False,dev
+T_cells_CD8_,94,T cells CD8+,False,conf
+T_cells_CD8_,114,T cells CD8+,False,dev
+T_cells_CD8___pseudo_A_A,105,T cells CD8+,True,dev
+T_cells_CD8___pseudo_A_B,105,T cells CD8+,True,conf
+T_cells_CD8___pseudo_A_C,105,T cells CD8+,True,dev
+T_cells_CD8___pseudo_A_D,105,T cells CD8+,True,conf
+T_cells_CD8___pseudo_A_E,105,T cells CD8+,True,dev
+T_cells_CD8___pseudo_A_F,105,T cells CD8+,True,conf
+T_cells_CD8___pseudo_A_G,105,T cells CD8+,True,dev
+T_cells_CD8___pseudo_A_H,105,T cells CD8+,True,conf
+T_cells_CD8___pseudo_B_A,105,T cells CD8+,True,dev
+T_cells_CD8___pseudo_B_B,105,T cells CD8+,True,conf
+T_cells_CD8___pseudo_B_C,105,T cells CD8+,True,dev
+T_cells_CD8___pseudo_B_D,105,T cells CD8+,True,conf
+T_cells_CD8___pseudo_B_E,105,T cells CD8+,True,dev
+T_cells_CD8___pseudo_B_F,105,T cells CD8+,True,conf
+T_cells_CD8___pseudo_B_G,105,T cells CD8+,True,dev
+T_cells_CD8___pseudo_B_H,105,T cells CD8+,True,conf
+T_regulatory_cells,10,T regulatory cells,False,dev
+T_regulatory_cells,39,T regulatory cells,False,conf
+T_regulatory_cells,41,T regulatory cells,False,dev
+T_regulatory_cells,43,T regulatory cells,False,conf
+T_regulatory_cells,57,T regulatory cells,False,dev
+T_regulatory_cells,69,T regulatory cells,False,conf
+T_regulatory_cells,78,T regulatory cells,False,dev
+T_regulatory_cells,85,T regulatory cells,False,conf
+T_regulatory_cells,131,T regulatory cells,False,dev
+T_regulatory_cells__pseudo_A_A,108,T regulatory cells,True,dev
+T_regulatory_cells__pseudo_A_B,108,T regulatory cells,True,conf
+T_regulatory_cells__pseudo_A_C,108,T regulatory cells,True,dev
+T_regulatory_cells__pseudo_A_D,108,T regulatory cells,True,conf
+T_regulatory_cells__pseudo_A_E,108,T regulatory cells,True,dev
+T_regulatory_cells__pseudo_A_F,108,T regulatory cells,True,conf
+T_regulatory_cells__pseudo_A_G,108,T regulatory cells,True,dev
+T_regulatory_cells__pseudo_A_H,108,T regulatory cells,True,conf
+T_regulatory_cells__pseudo_B_A,108,T regulatory cells,True,dev
+T_regulatory_cells__pseudo_B_B,108,T regulatory cells,True,conf
+T_regulatory_cells__pseudo_B_C,108,T regulatory cells,True,dev
+T_regulatory_cells__pseudo_B_D,108,T regulatory cells,True,conf
+T_regulatory_cells__pseudo_B_E,108,T regulatory cells,True,dev
+T_regulatory_cells__pseudo_B_F,108,T regulatory cells,True,conf
+T_regulatory_cells__pseudo_B_G,108,T regulatory cells,True,dev
+T_regulatory_cells__pseudo_B_H,108,T regulatory cells,True,conf

@@ -1,0 +1,49 @@
+== (1) 伪药检验：16 个 DMSO 伪药（信号为 0），下限估计相对 oracle 的偏差 ==
+cell type              n    oracle      naive      npmle      scale   mean_k2   PASS
+B cells               16    0.1957     +45.5%      +6.4%      +4.8%     0.531  False
+Myeloid cells         16    0.1577     +35.8%      +6.1%      +4.8%     0.449  False
+NK cells              16    0.1755     +46.1%      +8.1%      +6.5%     0.494  False
+T cells CD4+          16    0.1728     +41.7%      +6.5%      +4.9%     0.497  False
+T cells CD8+          16    0.1239     +64.6%     +18.2%     +16.0%     0.360  False
+T regulatory cells    16    0.1207     +64.1%     +20.6%     +17.7%     0.356  False
+   （各列为 16 个伪药的平均；逐个伪药的偏差范围见 stage1_pseudo.csv）
+   B cells              npmle 偏差范围 +3.0% ~ +12.8%，scale +1.3% ~ +11.7%
+   Myeloid cells        npmle 偏差范围 +3.2% ~ +14.3%，scale +1.6% ~ +13.3%
+   NK cells             npmle 偏差范围 +3.7% ~ +20.0%，scale +1.6% ~ +19.2%
+   T cells CD4+         npmle 偏差范围 +4.6% ~ +9.4%，scale +3.0% ~ +7.7%
+   T cells CD8+         npmle 偏差范围 +6.0% ~ +41.0%，scale +4.6% ~ +40.3%
+   T regulatory cells   npmle 偏差范围 +5.4% ~ +70.5%，scale +2.0% ~ +58.4%
+
+== (2) 真实药：c 类细胞抽样造成的标签噪声下限（均方尺度，主结果 = in_scope 行）==
+强度三分档的分界（药在其他 T/NK 细胞类型中的标签均方，按 T/NK 的 in_scope 行取三分位）: 0.364, 0.526
+cell type             rows       k2   label_ms      floor      share  naive/np  np/scale   unvalid.
+NK cells               137    0.524      0.465     0.2206      47.4%      1.34     +1.3%        133
+T cells CD4+           136    0.527      0.422     0.2179      50.2%      1.31     +1.6%        132
+T cells CD8+           112    0.390      0.300     0.1543      50.0%      1.38     +2.7%        108
+T regulatory cells     110    0.379      0.332     0.1572      45.9%      1.36     +2.8%        106
+B cells                 12    0.561      0.559     0.2385      42.5%      1.32     +0.6%         12
+Myeloid cells           12    0.521      1.091     0.2561      24.3%      1.26     +0.8%         12
+   （中位数；share = floor/label_ms 的中位数；unvalid. = 快速更新未经完整重跑验证的行数）
+
+按强度分档（in_scope 行；下限 floor 和 label_ms 取该档内各行的平均，share = 平均 floor / 平均 label_ms）:
+cell type            bin      rows   label_ms      floor     share
+NK cells             weak       49      0.393     0.2063     52.5%
+NK cells             mid        38      0.520     0.2193     42.2%
+NK cells             strong     50      2.785     0.2818     10.1%
+T cells CD4+         weak       40      0.338     0.2003     59.3%
+T cells CD4+         mid        46      0.457     0.2130     46.6%
+T cells CD4+         strong     50      2.550     0.2936     11.5%
+T cells CD8+         weak       38      0.427     0.1567     36.7%
+T cells CD8+         mid        37      0.342     0.1489     43.5%
+T cells CD8+         strong     37      0.712     0.1610     22.6%
+T regulatory cells   weak       38      0.391     0.1552     39.7%
+T regulatory cells   mid        44      0.466     0.1641     35.2%
+T regulatory cells   strong     28      0.836     0.1752     21.0%
+B cells              weak        6      0.410     0.2215     54.0%
+B cells              mid         2      0.934     0.2954     31.6%
+B cells              strong      4      1.545     0.2985     19.3%
+Myeloid cells        weak        6      0.587     0.2099     35.8%
+Myeloid cells        mid         2      4.337     0.3601      8.3%
+Myeloid cells        strong      4      7.733     0.4628      6.0%
+
+范围外的行（每孔细胞数 < 6 或缺孔；只列出，不进主结果）: 55 行；其 share 中位数 12.0%

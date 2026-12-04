@@ -1,0 +1,53 @@
+{
+  "B cells": {
+    "null_floor": 0.6326443323881105,
+    "weak_plugin": 0.7162624788358518,
+    "weak_revised": 0.6723260923545376,
+    "strong_plugin": 1.3156039688839,
+    "strong_revised": 1.219440049115746,
+    "large_model_null": 0.6389707757119916,
+    "large_model_weak_plugin": 0.7234251036242103,
+    "large_model_weak_revised": 0.6790493532780829
+  },
+  "Myeloid cells": {
+    "null_floor": 0.5964865358400462,
+    "weak_plugin": 0.717818618983013,
+    "weak_revised": 0.6695519579958393,
+    "strong_plugin": 1.4121253864994927,
+    "strong_revised": 1.3211474516591486,
+    "large_model_null": 0.5726270744064443,
+    "large_model_weak_plugin": 0.6891058742236925,
+    "large_model_weak_revised": 0.6427698796760057
+  },
+  "test_weighted": {
+    "large_model_null": 0.6059290107480523,
+    "large_model_weak_plugin": 0.7063327815306191,
+    "large_model_weak_revised": 0.6609807526997935
+  },
+  "P1": {
+    "NK cells": {
+      "rows": 129,
+      "null": 0.599168833313874,
+      "plugin": 0.764881072236556,
+      "revised": 0.7220736066415809
+    },
+    "T cells CD4+": {
+      "rows": 129,
+      "null": 0.553076677420224,
+      "plugin": 0.7037799989909557,
+      "revised": 0.6534507104961952
+    },
+    "T cells CD8+": {
+      "rows": 127,
+      "null": 0.552788416359041,
+      "plugin": 0.6818959840470256,
+      "revised": 0.6633335572866521
+    },
+    "T regulatory cells": {
+      "rows": 129,
+      "null": 0.5435627699619761,
+      "plugin": 0.7514011972722215,
+      "revised": 0.742680135833758
+    }
+  }
+}
