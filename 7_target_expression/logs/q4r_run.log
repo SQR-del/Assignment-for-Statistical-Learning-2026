@@ -1,0 +1,99 @@
+基线已重建（官方计数）：18211 基因；AXL logCPM = {'B cells': 0.12, 'Myeloid cells': 4.35, 'NK cells': 0.22, 'T cells CD4+': 0.3, 'T cells CD8+': 0.21, 'T regulatory cells': 0.35}（原报告：髓系 10.51，其余 2.76–4.42）
+运行 step_response
+/home/sqr/NIPS 2023 Single-Cell Perturbation Prediction/teammate_Q3Q4/revised/data_analysis/target_expression/problem4.py:370: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  counts = chem.groupby("sm_name")["cell_type"].nunique()
+balanced design: 4 cells x 140 drugs x 18211 genes
+spec mean by cell:
+T cells CD4+          0.742005
+T regulatory cells    0.809767
+T cells CD8+          0.768902
+NK cells              0.846921
+运行 step_assoc
+agg=max: drugs=120 pairs=480 rho_spec=+0.0012
+agg=mean: drugs=120 pairs=480 rho_spec=+0.0066
+top1 0.242 (29/120), binom p=0.9161
+运行 step_permutation
+balanced drugs: 120
+              stat             null       obs  null_mean    p_two  p_greater   p_less
+          rho_spec   N1_target_perm  0.001157   0.025294 0.379324   0.809638 0.190562
+          rho_spec N2_matched_genes  0.001157   0.011610 0.694261   0.648070 0.352130
+          rho_spec N3_response_perm  0.001157   0.025525 0.372525   0.812637 0.187562
+       rho_specrel   N1_target_perm -0.037109  -0.117357 0.037992   0.017197 0.983003
+       rho_specrel N2_matched_genes -0.037109  -0.022082 0.727455   0.640272 0.359928
+       rho_specrel N3_response_perm -0.037109  -0.118537 0.032993   0.016797 0.983403
+      rho_strength   N1_target_perm  0.005692   0.074505 0.043191   0.979204 0.020996
+      rho_strength N2_matched_genes  0.005692   0.036094 0.399520   0.798240 0.201960
+      rho_strength N3_response_perm  0.005692   0.074415 0.037393   0.984603 0.015597
+      partial_spec   N1_target_perm -0.002670  -0.022545 0.529494   0.269346 0.730854
+      partial_spec N2_matched_genes -0.002670  -0.011697 0.776845   0.389722 0.610478
+      partial_spec N3_response_perm -0.002670  -0.022196 0.541092   0.270946 0.729254
+   partial_specrel   N1_target_perm -0.036841  -0.102531 0.091782   0.042392 0.957808
+   partial_specrel N2_matched_genes -0.036841  -0.013654 0.586883   0.703859 0.296341
+   partial_specrel N3_response_perm -0.036841  -0.103772 0.072985   0.035993 0.964207
+   within_rho_spec   N1_target_perm -0.051400   0.029532 0.095781   0.953209 0.046991
+   within_rho_spec N2_matched_genes -0.051400   0.019823 0.134773   0.936613 0.063587
+   within_rho_spec N3_response_perm -0.051400   0.029626 0.088182   0.956209 0.043991
+within_rho_specrel   N1_target_perm -0.035394  -0.121626 0.033993   0.015597 0.984603
+within_rho_specrel N2_matched_genes -0.035394  -0.023642 0.789842   0.607878 0.392322
+within_rho_specrel N3_response_perm -0.035394  -0.122857 0.025795   0.011798 0.988402
+              top1   N1_target_perm  0.241667   0.288585 0.227754   0.913417 0.128574
+              top1 N2_matched_genes  0.241667   0.281827 0.335333   0.874625 0.177764
+              top1 N3_response_perm  0.241667   0.288790 0.222156   0.916417 0.125375
+运行 step_pairwise
+same-target diff=+0.0575 p=0.0085 shared_pairs=94
+运行 step_axl
+AXL ratio diff=+1.23 p=0.0263; 6-cell rho=-0.013 p=0.8414
+运行 step_robustness
+                   analysis                      stat     value   n
+             high_conf_only                  rho_spec -0.005534 428
+             high_conf_only               rho_specrel -0.031221 428
+             high_conf_only              rho_strength -0.009159 428
+             high_conf_only              partial_spec  0.000047 428
+     drop_top10pct_strength                  rho_spec  0.006665 432
+     drop_top10pct_strength               rho_specrel -0.041920 432
+     drop_top10pct_strength              rho_strength  0.013807 432
+     drop_top10pct_strength              partial_spec  0.000626 432
+              LOO_influence    rho_spec_max_abs_delta  0.006681 120
+              LOO_influence rho_specrel_max_abs_delta  0.011566 120
+  top1000_interaction_genes                  rho_spec  0.029494 480
+  top1000_interaction_genes               rho_specrel  0.049797 480
+  top1000_interaction_genes              partial_spec  0.030185 480
+       reliable_target_expr                  rho_spec  0.017519 364
+       reliable_target_expr               rho_specrel -0.040968 364
+       reliable_target_expr              partial_spec  0.024076 364
+       reliable_target_expr              n_drugs_kept 96.000000  10
+same_target_excl_proteasome                      diff  0.049283  93
+      same_target_excl_HDAC                      diff  0.051202  91
+       same_target_excl_MEK                      diff  0.063005  88
+     same_target_excl_HSP90                      diff  0.050693  93
+specificity.csv 与原版最大差：spec 4.77e-07，strength 9.54e-07（560 行）
+spec^2 中的噪声份额（中位数）：严格 0.56，加孔一级噪声 0.76；有逐行噪声的行 493 / 560
+变体 raw_same：spec 为 0 的行 0
+/home/sqr/NIPS 2023 Single-Cell Perturbation Prediction/teammate_Q3Q4/revised/data_analysis/target_expression/problem4.py:465: FutureWarning: The behavior of Series.idxmax with all-NA values, or any-NA and skipna=False, is deprecated. In a future version this will raise ValueError
+  g.loc[g["spec"].idxmax(), "cell_type"])))
+agg=max: drugs=118 pairs=424 rho_spec=+0.0440
+agg=mean: drugs=118 pairs=424 rho_spec=+0.0364
+Traceback (most recent call last):
+  File "/home/sqr/.local/lib/python3.10/site-packages/pandas/core/indexes/base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 175, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index_class_helper.pxi", line 70, in pandas._libs.index.Int64Engine._check_type
+KeyError: nan
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/sqr/NIPS 2023 Single-Cell Perturbation Prediction/teammate_Q3Q4/revised/data_analysis/target_expression/q4r_run.py", line 71, in <module>
+    p4.step_assoc(); p4.step_permutation()
+  File "/home/sqr/NIPS 2023 Single-Cell Perturbation Prediction/teammate_Q3Q4/revised/data_analysis/target_expression/problem4.py", line 515, in step_assoc
+    per_drug_stats(tables["max"]).to_csv(os.path.join(OUT, "per_drug_assoc.csv"), index=False, encoding="utf-8")
+  File "/home/sqr/NIPS 2023 Single-Cell Perturbation Prediction/teammate_Q3Q4/revised/data_analysis/target_expression/problem4.py", line 465, in per_drug_stats
+    g.loc[g["spec"].idxmax(), "cell_type"])))
+  File "/home/sqr/.local/lib/python3.10/site-packages/pandas/core/indexing.py", line 1184, in __getitem__
+    return self.obj._get_value(*key, takeable=self._takeable)
+  File "/home/sqr/.local/lib/python3.10/site-packages/pandas/core/frame.py", line 4232, in _get_value
+    row = self.index.get_loc(index)
+  File "/home/sqr/.local/lib/python3.10/site-packages/pandas/core/indexes/base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: nan

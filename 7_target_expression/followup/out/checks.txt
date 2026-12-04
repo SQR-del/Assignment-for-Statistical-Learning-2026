@@ -1,0 +1,80 @@
+== 检查 1：作用方式相同 vs 只共享靶点基因 vs 无关（T/NK 交互残差的余弦相似度）==
+药 120 种（有作用方式和靶点注释）；药对：作用方式相同 28，只共享靶点 66，无关 7046
+平均相似度：作用方式相同 0.191；只共享靶点 0.044；无关 0.030
+差：相同 − 只共享 = +0.147（单侧 p = 0.0020）；只共享 − 无关 = +0.014（双侧 p = 0.5913）；相同 − 无关 = +0.161（单侧 p = 0.0001）
+事先写明的判断：成立——相似的是作用方式，只共享一个靶点基因不够
+作用方式相同的药对（按相似度）：
+                drug_a                drug_b                           moa_a    cos
+CEP-18770 (Delanzomib)              MLN 2238            proteasome inhibitor  0.850
+             Scriptaid            Vorinostat                  HDAC inhibitor  0.815
+               AT13387 Ganetespib (STA-9090)                 HSP90 inhibitor  0.719
+    Mometasone Furoate          Prednisolone glucocorticoid receptor agonist  0.711
+            CHIR-99021             LY2090314                  GSK3 inhibitor  0.385
+      Chlorpheniramine         Desloratadine                H1 antihistamine  0.375
+            Dactolisib           PF-04691502             PI3K/mTOR inhibitor  0.326
+            Alogliptin           Linagliptin                  DPP4 inhibitor  0.309
+                ABT737            Navitoclax           BCL2/BCL-xL inhibitor  0.292
+             Dovitinib             Sunitinib          multi-kinase inhibitor  0.281
+           BAY 61-3606             Tamatinib                   SYK inhibitor  0.210
+               K-02288            LDN 193189              ALK2/3/6 inhibitor  0.210
+            PRT-062607             Tamatinib                   SYK inhibitor  0.160
+            PD-0325901            Trametinib                   MEK inhibitor  0.135
+              I-BET151               RVX-208       BET bromodomain inhibitor  0.101
+              AZD-8330           Selumetinib                   MEK inhibitor  0.088
+      Chlorpheniramine            Clemastine                H1 antihistamine  0.075
+           BAY 61-3606            PRT-062607                   SYK inhibitor  0.074
+            PD-0325901           Selumetinib                   MEK inhibitor  0.065
+              AZD-8330            PD-0325901                   MEK inhibitor -0.006
+            Clemastine         Desloratadine                H1 antihistamine -0.018
+           Azacitidine            Decitabine                  DNMT inhibitor -0.019
+             Foretinib              MGCD-265         MET/AXL/VEGFR inhibitor -0.022
+              Imatinib             Nilotinib         ABL/KIT/PDGFR inhibitor -0.048
+              AZD-8330            Trametinib                   MEK inhibitor -0.086
+              IMD-0354                TPCA-1               IKKbeta inhibitor -0.135
+           Selumetinib            Trametinib                   MEK inhibitor -0.158
+          Atorvastatin  Pitavastatin Calcium                 HMGCR inhibitor -0.339
+只共享靶点、作用方式不同的药对（相似度最高的 10 对）：
+            drug_a        drug_b                                      moa_a                            moa_b shared_targets   cos
+ABT-199 (GDC-0199)    Navitoclax                             BCL2 inhibitor            BCL2/BCL-xL inhibitor           BCL2 0.547
+          GLPG0634   Ruxolitinib                             JAK1 inhibitor                 JAK1/2 inhibitor           JAK1 0.470
+        Canertinib     Lapatinib                         pan-ERBB inhibitor             EGFR/ERBB2 inhibitor          ERBB2 0.393
+ABT-199 (GDC-0199)        ABT737                             BCL2 inhibitor            BCL2/BCL-xL inhibitor           BCL2 0.361
+      Clomipramine Protriptyline serotonin/noradrenaline reuptake inhibitor noradrenaline reuptake inhibitor         SLC6A4 0.318
+      Clomipramine    Nefazodone serotonin/noradrenaline reuptake inhibitor          5-HT2A antagonist / SRI         SLC6A4 0.269
+        BMS-265246    BMS-387032                           CDK1/2 inhibitor                    CDK inhibitor           CDK2 0.263
+         Bosutinib     Nilotinib                          ABL/SRC inhibitor          ABL/KIT/PDGFR inhibitor           ABL1 0.232
+         Nilotinib   Saracatinib                    ABL/KIT/PDGFR inhibitor                SRC/ABL inhibitor           ABL1 0.226
+           GO-6976   Midostaurin                              PKC inhibitor               FLT3/PKC inhibitor    PRKCA;PRKCB 0.211
+稳健性：去掉某一个作用方式类别的全部药，再算'相同 − 只共享'与'相同 − 无关'：
+  去掉 MEK inhibitor               （4 种药）：相同 − 只共享 +0.198；相同 − 无关 +0.211
+  去掉 H1 antihistamine            （3 种药）：相同 − 只共享 +0.153；相同 − 无关 +0.169
+  去掉 SYK inhibitor               （3 种药）：相同 − 只共享 +0.153；相同 − 无关 +0.166
+  去掉 GSK3 inhibitor              （2 种药）：相同 − 只共享 +0.140；相同 − 无关 +0.153
+  去掉 HSP90 inhibitor             （2 种药）：相同 − 只共享 +0.128；相同 − 无关 +0.139
+  去掉 HMGCR inhibitor             （2 种药）：相同 − 只共享 +0.167；相同 − 无关 +0.181
+  去掉 DNMT inhibitor              （2 种药）：相同 − 只共享 +0.155；相同 − 无关 +0.168
+  去掉 DPP4 inhibitor              （2 种药）：相同 − 只共享 +0.143；相同 − 无关 +0.159
+  去掉 BCL2/BCL-xL inhibitor       （2 种药）：相同 − 只共享 +0.156；相同 − 无关 +0.157
+  去掉 proteasome inhibitor        （2 种药）：相同 − 只共享 +0.123；相同 − 无关 +0.129
+  去掉 IKKbeta inhibitor           （2 种药）：相同 − 只共享 +0.159；相同 − 无关 +0.172
+  去掉 ALK2/3/6 inhibitor          （2 种药）：相同 − 只共享 +0.147；相同 − 无关 +0.162
+  去掉 ABL/KIT/PDGFR inhibitor     （2 种药）：相同 − 只共享 +0.144；相同 − 无关 +0.169
+  去掉 glucocorticoid receptor agonist（2 种药）：相同 − 只共享 +0.128；相同 − 无关 +0.139
+  去掉 MET/AXL/VEGFR inhibitor     （2 种药）：相同 − 只共享 +0.153；相同 − 无关 +0.169
+  去掉 multi-kinase inhibitor      （2 种药）：相同 − 只共享 +0.126；相同 − 无关 +0.159
+  去掉 PI3K/mTOR inhibitor         （2 种药）：相同 − 只共享 +0.138；相同 − 无关 +0.155
+  去掉 BET bromodomain inhibitor   （2 种药）：相同 − 只共享 +0.151；相同 − 无关 +0.164
+  去掉 HDAC inhibitor              （2 种药）：相同 − 只共享 +0.123；相同 − 无关 +0.133
+
+== 检查 2：两种 AXL 抑制剂在髓系里的特殊反应像不像 ==
+6 种细胞都有标签的锚点药 13 种：CHIR-99021、Crizotinib、Dactolisib、Foretinib、Idelalisib、LDN 193189、Linagliptin、MLN 2238、O-Demethylated Adapalene、Palbociclib、Penfluridol、Porcn Inhibitor III、R428
+[主分析：髓系减其余细胞，再减中位数] 髓系：AXL 对相似度 0.018，在 78 对中排第 34；所有药对中位数 -0.030，第 90 百分位 0.322
+  各药髓系特殊反应的强度（均方根）：MLN 2238 9.36，Dactolisib 3.29，R428 2.85，Foretinib 2.22，Crizotinib 1.35，Porcn Inhibitor III 1.12，CHIR-99021 1.00，Idelalisib 0.87，O-Demethylated Adapalene 0.83，LDN 193189 0.74，Penfluridol 0.73，Palbociclib 0.69，Linagliptin 0.68
+  相似度最高的 8 对：Foretinib–MLN 2238 0.85；Crizotinib–Foretinib 0.71；Crizotinib–MLN 2238 0.69；Dactolisib–Foretinib 0.51；Dactolisib–MLN 2238 0.48；Crizotinib–Dactolisib 0.45；Foretinib–Idelalisib 0.40；Idelalisib–MLN 2238 0.33
+  Foretinib 髓系特殊反应最大的 15 个基因：ANKRD20A5P(+11.6)、BFSP2(+10.7)、GTSE1(+10.6)、AC093535.1(+10.4)、TRAV12-1(+10.1)、DDB1(+10.0)、AC136475.9(+10.0)、AC134043.2(+9.8)、AC016168.2(+9.8)、KIR3DX1(+9.5)、PAPPA(+9.5)、LINC02332(+9.4)、AC019181.1(+9.3)、TSPAN6(+9.2)、TRAV5(+9.2)
+  R428 髓系特殊反应最大的 15 个基因：PHGDH(+41.1)、CIR1(+37.1)、TRIB3(+35.9)、CHCHD6(+35.7)、LGALS3(+35.5)、SEPHS2(+35.1)、FXYD5(+34.4)、TMEM251(+33.8)、ACAT2(+32.1)、GM2A(+29.3)、COL4A3BP(+29.1)、LCP1(-28.8)、BLOC1S2(+28.8)、DBI(+28.4)、BRI3(+28.3)
+  两者前 100 个基因的重合：1 个
+[主分析：髓系减其余细胞，再减中位数] B 细胞：AXL 对相似度 0.042，在 78 对中排第 17；所有药对中位数 -0.033，第 90 百分位 0.120
+[敏感性：均值两向分解] 髓系：AXL 对相似度 -0.423，在 78 对中排第 62；所有药对中位数 0.056，第 90 百分位 0.736
+[敏感性：均值两向分解] B 细胞：AXL 对相似度 0.321，在 78 对中排第 36；所有药对中位数 0.314，第 90 百分位 0.487
+事先写明的判断（主分析、髓系）：AXL 对排第 34 名，不在前 10%——没有证据表明两者有共同的、由 AXL 引起的髓系特殊反应

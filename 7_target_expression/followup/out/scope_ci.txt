@@ -1,0 +1,98 @@
+== D1 target expression differences across the 4 T/NK cells (log2 CPM units) ==
+drugs: 120
+best-target range: quantiles {0.1: 0.3, 0.25: 0.54, 0.5: 0.82, 0.75: 1.43, 0.9: 1.99}
+  range >= 0.5 (>= 1.4-fold): 97 drugs
+  range >= 1.0 (>= 2.0-fold): 46 drugs
+  range >= 2.0 (>= 4.0-fold): 10 drugs
+  range > 4 x SE of a cell-type mean: 68 drugs
+for comparison, all expressed genes (mean > 1): median range 0.64, share >= 1: 0.24
+drugs with range >= 1:                  sm_name    gene  range  mean_expr
+      ABT-199 (GDC-0199)    BCL2   2.67       6.39
+                  ABT737    BCL2   2.67       6.39
+              Navitoclax    BCL2   2.67       6.39
+             BAY 61-3606     SYK   2.56       1.75
+              PRT-062607     SYK   2.56       1.75
+               Tamatinib     SYK   2.56       1.75
+               GSK256066   PDE4B   2.21       5.27
+              LDN 193189   ACVR1   2.11       3.06
+                 K-02288   ACVR1   2.11       3.06
+              Idelalisib  PIK3CG   2.00       3.67
+                SB525334  TGFBR1   1.99       4.42
+               Dasatinib  PDGFRB   1.99       0.56
+                Imatinib  PDGFRB   1.99       0.56
+              Canertinib   ERBB2   1.95       1.23
+    Mubritinib (TAK 165)   ERBB2   1.95       1.23
+               Lapatinib   ERBB2   1.95       1.23
+             Perhexiline   CPT1A   1.91       3.20
+              Defactinib    PTK2   1.74       1.51
+               CEP-37440    PTK2   1.74       1.51
+               Ceritinib   IGF1R   1.67       3.46
+              BMS-536924   IGF1R   1.67       3.46
+                 MK-5108   AURKA   1.60       1.66
+             PF-03814735   AURKA   1.60       1.66
+                BI-D1870 RPS6KA3   1.52       6.09
+              Tacalcitol     VDR   1.51       1.04
+       IKK Inhibitor VII   IKBKE   1.50       4.36
+             Doxorubicin   TOP2A   1.50       1.55
+                 GO-6976   PRKCA   1.49       5.13
+             Midostaurin   PRKCA   1.49       5.13
+               GW843682X    PLK3   1.43       4.04
+              Alogliptin    DPP4   1.43       4.48
+             Linagliptin    DPP4   1.43       4.48
+             HYDROXYUREA    RRM2   1.40       0.80
+               Riociguat GUCY1A1   1.37       0.42
+                 AT 7867    AKT3   1.31       4.78
+              Tosedostat    LAP3   1.21       6.33
+               Sunitinib     KIT   1.17       0.41
+               Masitinib     KIT   1.17       0.41
+               Nilotinib     KIT   1.17       0.41
+                 OSI-930     KIT   1.17       0.41
+                  FK 866   NAMPT   1.15       4.47
+O-Demethylated Adapalene    RARA   1.14       4.00
+                TR-14035   ITGB7   1.09       5.82
+                 HMN-214    PLK1   1.05       0.95
+      Mometasone Furoate   NR3C1   1.02       6.75
+            Prednisolone   NR3C1   1.02       6.75
+
+== D2 how sure is 'no association'? Spearman rho(Z, spec), 95% CI by resampling drugs ==
+  all 120 drugs            rho(Z, spec    ) = +0.001  95% CI [-0.052, +0.056]  (480 pairs)
+  all 120 drugs            rho(Z, strength) = +0.006  95% CI [-0.060, +0.077]  (480 pairs)
+  best-target range >= 1   rho(Z, spec    ) = +0.024  95% CI [-0.076, +0.132]  (184 pairs)
+  best-target range >= 1   rho(Z, strength) = +0.020  95% CI [-0.110, +0.154]  (184 pairs)
+
+== D4 relevance to the official test compounds ==
+anchors 15, test compounds 129, test compounds with matched targets 110
+targets expressed >= 2.8-fold more in Myeloid cells than in every other cell type: [('Foretinib', 'anchor', 'AXL', 4.35, 4.0), ('LDN 193189', 'anchor', 'ACVR1B', 4.17, 1.54), ('R428', 'anchor', 'AXL', 4.35, 4.0), ('BMS-536924', 'test', 'INSR', 3.36, 1.98), ('BMS-777607', 'test', 'AXL', 4.35, 4.0), ('Bosutinib', 'test', 'SRC', 5.78, 3.78), ('Cabozantinib', 'test', 'AXL', 4.35, 4.0), ('Ceritinib', 'test', 'INSR', 3.36, 1.98), ('Dasatinib', 'test', 'SRC', 5.78, 3.78), ('Disulfiram', 'test', 'ALDH1A1', 6.46, 5.38), ('K-02288', 'test', 'ACVR1B', 4.17, 1.54), ('MGCD-265', 'test', 'AXL', 4.35, 4.0), ('Phenylbutazone', 'test', 'PTGS1', 4.37, 1.72), ('Phenylbutazone', 'test', 'PTGS2', 2.94, 2.68), ('Riociguat', 'test', 'GUCY1B1', 2.45, 1.9), ('Saracatinib', 'test', 'SRC', 5.78, 3.78), ('Tacalcitol', 'test', 'VDR', 4.59, 2.57), ('Tivozanib', 'test', 'FLT1', 5.47, 2.65), ('Tosedostat', 'test', 'LAP3', 9.97, 2.6), ('Tosedostat', 'test', 'ANPEP', 6.32, 5.15)]
+targets expressed >= 2.8-fold more in B cells than in every other cell type: [('CEP-37440', 'test', 'PTK2', 4.53, 2.05), ('Defactinib', 'test', 'PTK2', 4.53, 2.05)]
+test compounds sharing a target with an anchor (25 pairs, 14 test compounds):
+    ('Alogliptin', 'DPP4', ['Linagliptin'])
+    ('BMS-265246', 'CDK1', ['Alvocidib'])
+    ('BMS-265246', 'CDK2', ['Alvocidib'])
+    ('BMS-387032', 'CDK2', ['Alvocidib'])
+    ('BMS-387032', 'CDK7', ['Alvocidib'])
+    ('BMS-387032', 'CDK9', ['Alvocidib'])
+    ('BMS-777607', 'AXL', ['Foretinib', 'R428'])
+    ('CEP-18770 (Delanzomib)', 'PSMB5', ['MLN 2238', 'Oprozomib (ONX 0912)'])
+    ('CEP-37440', 'ALK', ['Crizotinib'])
+    ('CGP 60474', 'CDK1', ['Alvocidib'])
+    ('CGP 60474', 'CDK2', ['Alvocidib'])
+    ('CGP 60474', 'CDK4', ['Alvocidib', 'Palbociclib'])
+    ('Cabozantinib', 'AXL', ['Foretinib', 'R428'])
+    ('Ceritinib', 'ALK', ['Crizotinib'])
+    ('K-02288', 'ACVR1', ['LDN 193189'])
+    ('K-02288', 'ACVR1B', ['LDN 193189'])
+    ('K-02288', 'BMPR1A', ['LDN 193189'])
+    ('LY2090314', 'GSK3A', ['CHIR-99021'])
+    ('LY2090314', 'GSK3B', ['CHIR-99021'])
+    ('MGCD-265', 'AXL', ['Foretinib', 'R428'])
+    ('PF-04691502', 'PIK3CA', ['Dactolisib'])
+    ('PF-04691502', 'PIK3CB', ['Dactolisib'])
+    ('PF-04691502', 'MTOR', ['Dactolisib'])
+    ('TGX 221', 'PIK3CB', ['Dactolisib'])
+    ('TGX 221', 'PIK3CD', ['Dactolisib', 'Idelalisib'])
+
+== D5 does target identity transfer cell-type-specific responses? (T/NK interaction residuals) ==
+drugs with >= 1 same-target partner: 82
+variance of the cell-specific part explained (1 - MSE/MSE_zero): same-target median -0.344 mean -0.753 | random partners median -1.154 mean -1.893
+same-target > 0 for 17 of 82 drugs; > random for 72
+top 8 same-target drugs: [(np.float64(0.704), np.str_('CEP-18770 (Delanzomib)')), (np.float64(0.695), np.str_('MLN 2238')), (np.float64(0.629), np.str_('Vorinostat')), (np.float64(0.513), np.str_('Ganetespib (STA-9090)')), (np.float64(0.464), np.str_('Scriptaid')), (np.float64(0.458), np.str_('Mometasone Furoate')), (np.float64(0.373), np.str_('Prednisolone')), (np.float64(0.284), np.str_('ABT-199 (GDC-0199)'))]

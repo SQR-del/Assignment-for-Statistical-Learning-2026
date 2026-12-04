@@ -1,0 +1,113 @@
+基线已重建（官方计数）：18211 基因；AXL logCPM = {'B cells': 0.12, 'Myeloid cells': 4.35, 'NK cells': 0.22, 'T cells CD4+': 0.3, 'T cells CD8+': 0.21, 'T regulatory cells': 0.35}（原报告：髓系 10.51，其余 2.76–4.42）
+原分析已重跑过（/home/sqr/NIPS 2023 Single-Cell Perturbation Prediction/teammate_Q3Q4/revised/data_analysis/target_expression/outputs/.orig_rerun_done 存在），跳过
+specificity.csv 与原版最大差：spec 4.77e-07，strength 9.54e-07（560 行）
+spec^2 中的噪声份额（中位数）：严格 0.56，加孔一级噪声 0.76；有逐行噪声的行 493 / 560
+变体 raw_same：spec 为 0 的行 0
+agg=max: drugs=118 pairs=424 rho_spec=+0.0440
+agg=mean: drugs=118 pairs=424 rho_spec=+0.0364
+top1 0.316 (37/118), binom p=0.1117
+balanced drugs: 84
+              stat             null       obs  null_mean    p_two  p_greater   p_less
+          rho_spec   N1_target_perm  0.012973   0.031208 0.637672   0.685863 0.314337
+          rho_spec N2_matched_genes  0.012973   0.019261 0.870226   0.568286 0.431914
+          rho_spec N3_response_perm  0.012973   0.030953 0.647670   0.674665 0.325535
+       rho_specrel   N1_target_perm -0.103093  -0.149760 0.301940   0.152370 0.847830
+       rho_specrel N2_matched_genes -0.103093  -0.058829 0.406919   0.800640 0.199560
+       rho_specrel N3_response_perm -0.103093  -0.149335 0.306739   0.155969 0.844231
+      rho_strength   N1_target_perm  0.050430   0.093512 0.344331   0.829434 0.170766
+      rho_strength N2_matched_genes  0.050430   0.056448 0.907818   0.545691 0.454509
+      rho_strength N3_response_perm  0.050430   0.092066 0.372326   0.814237 0.185963
+      partial_spec   N1_target_perm -0.006478  -0.004308 0.959808   0.530694 0.469506
+      partial_spec N2_matched_genes -0.006478  -0.002143 0.905419   0.547890 0.452310
+      partial_spec N3_response_perm -0.006478  -0.003995 0.940412   0.531694 0.468506
+   partial_specrel   N1_target_perm -0.092480  -0.128642 0.428514   0.218356 0.781844
+   partial_specrel N2_matched_genes -0.092480  -0.044340 0.374925   0.814037 0.186163
+   partial_specrel N3_response_perm -0.092480  -0.128628 0.438312   0.218756 0.781444
+   within_rho_spec   N1_target_perm -0.028189   0.015006 0.463107   0.771046 0.229154
+   within_rho_spec N2_matched_genes -0.028189  -0.005535 0.679264   0.665867 0.334333
+   within_rho_spec N3_response_perm -0.028189   0.014290 0.479904   0.758048 0.242152
+within_rho_specrel   N1_target_perm -0.093304  -0.152958 0.211158   0.104379 0.895821
+within_rho_specrel N2_matched_genes -0.093304  -0.057369 0.527095   0.741252 0.258948
+within_rho_specrel N3_response_perm -0.093304  -0.152626 0.209558   0.107379 0.892821
+              top1   N1_target_perm  0.238095   0.281493 0.370926   0.861628 0.209958
+              top1 N2_matched_genes  0.238095   0.272390 0.506699   0.814637 0.266347
+              top1 N3_response_perm  0.238095   0.281429 0.358928   0.859628 0.204159
+变体 dn_strict：spec 为 0 的行 0
+agg=max: drugs=118 pairs=424 rho_spec=-0.0092
+agg=mean: drugs=118 pairs=424 rho_spec=-0.0299
+top1 0.274 (32/118), binom p=0.5955
+balanced drugs: 84
+              stat             null       obs  null_mean    p_two  p_greater   p_less
+          rho_spec   N1_target_perm -0.048084  -0.047105 0.980204   0.511898 0.488302
+          rho_spec N2_matched_genes -0.048084  -0.043748 0.908218   0.544691 0.455509
+          rho_spec N3_response_perm -0.048084  -0.047666 0.989002   0.506699 0.493501
+       rho_specrel   N1_target_perm -0.103093  -0.149760 0.301940   0.152370 0.847830
+       rho_specrel N2_matched_genes -0.103093  -0.058829 0.406919   0.800640 0.199560
+       rho_specrel N3_response_perm -0.103093  -0.149335 0.306739   0.155969 0.844231
+      rho_strength   N1_target_perm  0.050430   0.093512 0.344331   0.829434 0.170766
+      rho_strength N2_matched_genes  0.050430   0.056448 0.907818   0.545691 0.454509
+      rho_strength N3_response_perm  0.050430   0.092066 0.372326   0.814237 0.185963
+      partial_spec   N1_target_perm -0.058092  -0.065185 0.844231   0.425915 0.574285
+      partial_spec N2_matched_genes -0.058092  -0.054864 0.933413   0.532494 0.467706
+      partial_spec N3_response_perm -0.058092  -0.065487 0.838832   0.417516 0.582683
+   partial_specrel   N1_target_perm -0.092480  -0.128642 0.428514   0.218356 0.781844
+   partial_specrel N2_matched_genes -0.092480  -0.044340 0.374925   0.814037 0.186163
+   partial_specrel N3_response_perm -0.092480  -0.128628 0.438312   0.218756 0.781444
+   within_rho_spec   N1_target_perm -0.107124  -0.082747 0.651270   0.676065 0.324135
+   within_rho_spec N2_matched_genes -0.107124  -0.083520 0.667666   0.666467 0.333733
+   within_rho_spec N3_response_perm -0.107124  -0.083835 0.667267   0.667467 0.332733
+within_rho_specrel   N1_target_perm -0.093304  -0.152958 0.211158   0.104379 0.895821
+within_rho_specrel N2_matched_genes -0.093304  -0.057369 0.527095   0.741252 0.258948
+within_rho_specrel N3_response_perm -0.093304  -0.152626 0.209558   0.107379 0.892821
+              top1   N1_target_perm  0.178571   0.227707 0.260348   0.909418 0.150370
+              top1 N2_matched_genes  0.178571   0.229467 0.279744   0.905019 0.151370
+              top1 N3_response_perm  0.178571   0.226912 0.261348   0.907818 0.155569
+变体 dn_ext：spec 为 0 的行 67
+agg=max: drugs=118 pairs=424 rho_spec=+0.0385
+agg=mean: drugs=118 pairs=424 rho_spec=+0.0279
+top1 0.282 (33/118), binom p=0.4574
+balanced drugs: 84
+              stat             null       obs  null_mean    p_two  p_greater   p_less
+          rho_spec   N1_target_perm  0.020624   0.004217 0.659068   0.334933 0.665267
+          rho_spec N2_matched_genes  0.020624  -0.015732 0.304939   0.154569 0.845631
+          rho_spec N3_response_perm  0.020624   0.003909 0.647471   0.323535 0.676665
+       rho_specrel   N1_target_perm -0.103093  -0.149760 0.301940   0.152370 0.847830
+       rho_specrel N2_matched_genes -0.103093  -0.058829 0.406919   0.800640 0.199560
+       rho_specrel N3_response_perm -0.103093  -0.149335 0.306739   0.155969 0.844231
+      rho_strength   N1_target_perm  0.050430   0.093512 0.344331   0.829434 0.170766
+      rho_strength N2_matched_genes  0.050430   0.056448 0.907818   0.545691 0.454509
+      rho_strength N3_response_perm  0.050430   0.092066 0.372326   0.814237 0.185963
+      partial_spec   N1_target_perm  0.009960  -0.016497 0.471906   0.236953 0.763247
+      partial_spec N2_matched_genes  0.009960  -0.028710 0.276145   0.140172 0.860028
+      partial_spec N3_response_perm  0.009960  -0.016491 0.462108   0.229954 0.770246
+   partial_specrel   N1_target_perm -0.092480  -0.128642 0.428514   0.218356 0.781844
+   partial_specrel N2_matched_genes -0.092480  -0.044340 0.374925   0.814037 0.186163
+   partial_specrel N3_response_perm -0.092480  -0.128628 0.438312   0.218756 0.781444
+   within_rho_spec   N1_target_perm  0.003332  -0.005122 0.880024   0.439912 0.560288
+   within_rho_spec N2_matched_genes  0.003332  -0.037377 0.468306   0.234553 0.765647
+   within_rho_spec N3_response_perm  0.003332  -0.005886 0.876625   0.443511 0.556689
+within_rho_specrel   N1_target_perm -0.093304  -0.152958 0.211158   0.104379 0.895821
+within_rho_specrel N2_matched_genes -0.093304  -0.057369 0.527095   0.741252 0.258948
+within_rho_specrel N3_response_perm -0.093304  -0.152626 0.209558   0.107379 0.892821
+              top1   N1_target_perm  0.214286   0.230083 0.768846   0.695461 0.407518
+              top1 N2_matched_genes  0.214286   0.221660 0.882224   0.619276 0.493301
+              top1 N3_response_perm  0.214286   0.229990 0.779044   0.691062 0.415517
+
+== 主统计量与置换 p 值（p_ = 双侧，pgt_ = 单侧正向；N1 靶点置换，N2 表达匹配基因，N3 响应置换）==
+       variant            stat     obs   p_N1   p_N2   p_N3  pgt_N1  pgt_N2  pgt_N3
+raw_all（原分析重跑）            top1  0.2417 0.2278 0.3353 0.2222  0.9134  0.8746  0.9164
+raw_all（原分析重跑） within_rho_spec -0.0514 0.0958 0.1348 0.0882  0.9532  0.9366  0.9562
+raw_all（原分析重跑）    partial_spec -0.0027 0.5295 0.7768 0.5411  0.2693  0.3897  0.2709
+raw_all（原分析重跑）        rho_spec  0.0012 0.3793 0.6943 0.3725  0.8096  0.6481  0.8126
+      raw_same        rho_spec  0.0130 0.6377 0.8702 0.6477  0.6859  0.5683  0.6747
+      raw_same    partial_spec -0.0065 0.9598 0.9054 0.9404  0.5307  0.5479  0.5317
+      raw_same within_rho_spec -0.0282 0.4631 0.6793 0.4799  0.7710  0.6659  0.7580
+      raw_same            top1  0.2381 0.3709 0.5067 0.3589  0.8616  0.8146  0.8596
+     dn_strict        rho_spec -0.0481 0.9802 0.9082 0.9890  0.5119  0.5447  0.5067
+     dn_strict    partial_spec -0.0581 0.8442 0.9334 0.8388  0.4259  0.5325  0.4175
+     dn_strict within_rho_spec -0.1071 0.6513 0.6677 0.6673  0.6761  0.6665  0.6675
+     dn_strict            top1  0.1786 0.2603 0.2797 0.2613  0.9094  0.9050  0.9078
+        dn_ext        rho_spec  0.0206 0.6591 0.3049 0.6475  0.3349  0.1546  0.3235
+        dn_ext    partial_spec  0.0100 0.4719 0.2761 0.4621  0.2370  0.1402  0.2300
+        dn_ext within_rho_spec  0.0033 0.8800 0.4683 0.8766  0.4399  0.2346  0.4435
+        dn_ext            top1  0.2143 0.7688 0.8822 0.7790  0.6955  0.6193  0.6911

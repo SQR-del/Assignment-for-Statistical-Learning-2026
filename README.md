@@ -24,10 +24,11 @@
 | `4_models/` | 按类别组织的 26 个方法：`baselines/`、`classical/`、`anchor_transfer/`、`embedding/`；总表在 `4_models/README.md` |
 | `5_official_scores/` | 全部 Kaggle 提交记录及一致性分析 |
 | `6_noise_floor/` | 问题三：实验噪声让预测最多能准到什么程度。通俗版结论在 `README.md`，方法与全部数字在 `技术细节.md` |
+| `7_target_expression/` | 问题四：细胞对药的特殊反应，能不能用药物靶点来解释。通俗版结论在 `README.md`，方法与全部数字在 `技术细节.md` |
 | `src/` | 各方法共用的模型代码 |
 | `reports/` | 开题报告（`proposal/`）、中期报告（`midterm/`，含画图脚本） |
 | `archive/` | 已移除的方法和重组前的历次实验记录 |
-| `tools/` | 目录重组用的脚本（2026-11-16；`restructure_q3.py` 于 2026-12-04 把问题三移入 `6_noise_floor/`） |
+| `tools/` | 目录重组用的脚本（2026-11-16；2026-12-04 用 `restructure_q3.py`、`restructure_q4.py` 把问题三、四移入 `6_noise_floor/`、`7_target_expression/`） |
 
 ## 运行
 

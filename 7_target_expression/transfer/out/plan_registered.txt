@@ -1,0 +1,3 @@
+PLAN.md 登记于 2026-12-04 11:48:57 CST（实验启动前）
+fb1529f4202ef58fac0e4a071830ba216b05fbc03fa37b5d162a364ea62cf05e  PLAN.md
+d7cb4e1caa3fe90eefa737d57ab8b0df14c09c5ba6e63c4b47d1c0153567bdb0  q4t_transfer.py

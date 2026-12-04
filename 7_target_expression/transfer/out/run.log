@@ -1,0 +1,194 @@
+q4t_transfer.py  开始于 2026-12-04 11:49
+锚点里的同靶点药对：Alvocidib–Palbociclib（CDK4,CDK6）；Dactolisib–Idelalisib（PIK3CD）；Foretinib–R428（AXL）；MLN 2238–Oprozomib (ONX 0912)（PSMB5）
+
+== E2  T/NK（协议 A 的结构），基础模型：局部 KRR ==
+  [krr] A_o2_q14  5s
+  [krr] A_o2_p12  5s
+  [krr] A_o2_p32  5s
+  [krr] A_o2_p42  5s
+  [krr] A_o2_p44  5s
+  [krr] A_o2_p54  6s
+  [krr] A_o2_p67  5s
+  [krr] A_o2_p73  4s
+  [krr] A_o2_p77  5s
+  [krr] A_o2_p80  5s
+  [krr] A_o2_p91  5s
+  [krr] A_o2_p97  5s
+  [krr] A_o2_p108  5s
+  [krr] A_o3_q14  5s
+  [krr] A_o3_p12  6s
+  [krr] A_o3_p32  5s
+  [krr] A_o3_p42  5s
+  [krr] A_o3_p44  6s
+  [krr] A_o3_p54  5s
+  [krr] A_o3_p67  4s
+  [krr] A_o3_p73  6s
+  [krr] A_o3_p77  5s
+  [krr] A_o3_p80  5s
+  [krr] A_o3_p91  6s
+  [krr] A_o3_p97  5s
+  [krr] A_o3_p108  5s
+  [krr] A_o4_q11  13s
+  [krr] A_o4_p32  12s
+  [krr] A_o4_p42  12s
+  [krr] A_o4_p44  11s
+  [krr] A_o4_p54  10s
+  [krr] A_o4_p67  11s
+  [krr] A_o4_p73  11s
+  [krr] A_o4_p77  11s
+  [krr] A_o4_p80  11s
+  [krr] A_o4_p108  12s
+  [krr] A_o5_q14  5s
+  [krr] A_o5_p12  6s
+  [krr] A_o5_p32  5s
+  [krr] A_o5_p42  5s
+  [krr] A_o5_p44  5s
+  [krr] A_o5_p54  5s
+  [krr] A_o5_p67  5s
+  [krr] A_o5_p73  5s
+  [krr] A_o5_p77  5s
+  [krr] A_o5_p80  5s
+  [krr] A_o5_p91  6s
+  [krr] A_o5_p97  5s
+  [krr] A_o5_p108  5s
+行数 53（14 种药，4 种 T/NK 细胞）
+各 w 的平均行误差：0.0:1.2262  0.1:1.2052  0.2:1.1916  0.3:1.1860  0.4:1.1886  0.5:1.1998  0.6:1.2200  0.7:1.2493  0.8:1.2880  0.9:1.3353  1.0:1.3898
+选定 w* = 0.3（事先规则：平均行误差最小）
+留一种细胞选 w（在其余三种细胞上选，在这种细胞上评估）：
+              cell  rows   w   base  corrected  improved
+          NK cells    14 0.5 1.0782     1.2766         2
+      T cells CD4+    14 0.0 1.5049     1.5049         0
+      T cells CD8+    11 0.4 0.7760     0.7980         2
+T regulatory cells    14 0.3 1.4493     1.4368         6
+  合计（按行加权）：基础 1.2262 → 修正 1.2799；变好的行 10 / 53
+
+== E1  B/髓系锚点里的同靶点药对，基础模型：局部 KRR ==
+  [krr] V1_t0_d12  12s
+  [krr] V1pair_t0_d12_d97  12s
+  [krr] V1_t0_d44  12s
+  [krr] V1pair_t0_d44_d67  11s
+  [krr] V1_t0_d54  11s
+  [krr] V1pair_t0_d54_d108  11s
+  [krr] V1_t0_d67  12s
+  [krr] V1_t0_d80  9s
+  [krr] V1pair_t0_d80_d91  11s
+  [krr] V1_t0_d91  10s
+  [krr] V1_t0_d97  10s
+  [krr] V1_t0_d108  11s
+  [krr] V1_t1_d12  10s
+  [krr] V1pair_t1_d12_d97  11s
+  [krr] V1_t1_d44  10s
+  [krr] V1pair_t1_d44_d67  10s
+  [krr] V1_t1_d54  11s
+  [krr] V1pair_t1_d54_d108  10s
+  [krr] V1_t1_d67  10s
+  [krr] V1_t1_d80  11s
+  [krr] V1pair_t1_d80_d91  10s
+  [krr] V1_t1_d91  11s
+  [krr] V1_t1_d97  11s
+  [krr] V1_t1_d108  12s
+核对：单行折的误差 vs methods/05a_krr_local/rows.csv，最大差 4.44e-16（容许 1e-06）
+         cell                 drug             partners    k   zero  base  corrected  corrected_w05  change
+      B cells            Alvocidib          Palbociclib 1.00  9.419 2.725      2.770          2.808   0.045
+      B cells           Dactolisib           Idelalisib 1.00  1.939 1.505      1.449          1.437  -0.056
+      B cells            Foretinib                 R428 0.97  0.988 0.846      0.817          0.843  -0.029
+      B cells           Idelalisib           Dactolisib 0.35  0.945 0.851      0.820          0.816  -0.031
+      B cells             MLN 2238 Oprozomib (ONX 0912) 0.99 11.237 5.134      3.465          2.500  -1.668
+      B cells Oprozomib (ONX 0912)             MLN 2238 1.00  9.778 3.685      1.861          1.550  -1.825
+      B cells          Palbociclib            Alvocidib 0.04  0.634 0.655      0.658          0.662   0.004
+      B cells                 R428            Foretinib 1.00  0.894 0.878      0.846          0.868  -0.032
+Myeloid cells            Alvocidib          Palbociclib 1.00  7.105 3.294      3.278          3.274  -0.017
+Myeloid cells           Dactolisib           Idelalisib 1.00  4.111 3.505      3.452          3.430  -0.053
+Myeloid cells            Foretinib                 R428 0.97  2.718 2.195      2.401          2.688   0.206
+Myeloid cells           Idelalisib           Dactolisib 0.35  1.134 0.893      0.912          1.002   0.019
+Myeloid cells             MLN 2238 Oprozomib (ONX 0912) 0.99 12.814 8.367      7.461          6.882  -0.906
+Myeloid cells Oprozomib (ONX 0912)             MLN 2238 1.00  6.379 1.549      3.526          5.332   1.977
+Myeloid cells          Palbociclib            Alvocidib 0.04  0.663 0.767      0.753          0.745  -0.013
+Myeloid cells                 R428            Foretinib 1.00  3.046 2.975      3.109          3.269   0.134
+平均行误差：基础 2.4889 → 修正（w*=0.3）2.3487，变好 10 / 16 行；w=0.5：2.3815，变好 10 / 16 行
+
+== E1  B/髓系锚点里的同靶点药对，基础模型：最终模型 15_blend_v2 ==
+  [blend] V1_t0_d12  58s
+  [blend] V1pair_t0_d12_d97  52s
+  [blend] V1_t0_d44  53s
+  [blend] V1pair_t0_d44_d67  52s
+  [blend] V1_t0_d54  54s
+  [blend] V1pair_t0_d54_d108  53s
+  [blend] V1_t0_d67  55s
+  [blend] V1_t0_d80  54s
+  [blend] V1pair_t0_d80_d91  54s
+  [blend] V1_t0_d91  55s
+  [blend] V1_t0_d97  53s
+  [blend] V1_t0_d108  53s
+  [blend] V1_t1_d12  51s
+  [blend] V1pair_t1_d12_d97  53s
+  [blend] V1_t1_d44  52s
+  [blend] V1pair_t1_d44_d67  54s
+  [blend] V1_t1_d54  54s
+  [blend] V1pair_t1_d54_d108  54s
+  [blend] V1_t1_d67  51s
+  [blend] V1_t1_d80  51s
+  [blend] V1pair_t1_d80_d91  52s
+  [blend] V1_t1_d91  52s
+  [blend] V1_t1_d97  53s
+  [blend] V1_t1_d108  53s
+核对：单行折的误差 vs methods/15_blend_v2/rows.csv，最大差 4.44e-16（容许 5e-03）
+         cell                 drug             partners    k   zero  base  corrected  corrected_w05  change
+      B cells            Alvocidib          Palbociclib 1.00  9.419 2.519      2.547          2.573   0.028
+      B cells           Dactolisib           Idelalisib 1.00  1.939 1.207      1.174          1.182  -0.033
+      B cells            Foretinib                 R428 0.97  0.988 0.832      0.803          0.824  -0.029
+      B cells           Idelalisib           Dactolisib 0.35  0.945 0.845      0.825          0.822  -0.020
+      B cells             MLN 2238 Oprozomib (ONX 0912) 0.99 11.237 3.633      2.378          1.806  -1.255
+      B cells Oprozomib (ONX 0912)             MLN 2238 1.00  9.778 3.256      1.897          1.536  -1.359
+      B cells          Palbociclib            Alvocidib 0.04  0.634 0.615      0.619          0.622   0.003
+      B cells                 R428            Foretinib 1.00  0.894 0.803      0.781          0.811  -0.022
+Myeloid cells            Alvocidib          Palbociclib 1.00  7.105 3.161      3.160          3.167  -0.000
+Myeloid cells           Dactolisib           Idelalisib 1.00  4.111 2.953      2.992          3.032   0.040
+Myeloid cells            Foretinib                 R428 0.97  2.718 1.833      2.107          2.448   0.274
+Myeloid cells           Idelalisib           Dactolisib 0.35  1.134 0.903      1.004          1.111   0.101
+Myeloid cells             MLN 2238 Oprozomib (ONX 0912) 0.99 12.814 6.561      6.557          6.638  -0.003
+Myeloid cells Oprozomib (ONX 0912)             MLN 2238 1.00  6.379 3.044      4.427          5.540   1.383
+Myeloid cells          Palbociclib            Alvocidib 0.04  0.663 0.652      0.650          0.649  -0.002
+Myeloid cells                 R428            Foretinib 1.00  3.046 2.980      3.079          3.197   0.099
+平均行误差：基础 2.2373 → 修正（w*=0.3）2.1876，变好 9 / 16 行；w=0.5：2.2474，变好 6 / 16 行
+
+== 判定（事先定的标准，最终模型、w*）：有效 ==
+
+== E3  官方测试药中有锚点同伴的（只描述：修正量多大；不评估、不提交）==
+  [blend] V1_t0_d77  51s
+  [blend] V1_t0_d42  52s
+  [blend] V1_t0_d73  49s
+  [blend] V1_t0_d32  51s
+  [blend] V1_t1_d77  50s
+  [blend] V1_t1_d42  49s
+  [blend] V1_t1_d73  49s
+  [blend] V1_t1_d32  50s
+测试行 25（14 种药）
+         cell                   drug                      partners         k  pred_rms  change_rms_wstar  change_rms_w05  cos_change_pred
+Myeloid cells CEP-18770 (Delanzomib) MLN 2238;Oprozomib (ONX 0912) 1.00;1.00     9.546             0.714           1.191            0.782
+Myeloid cells            PF-04691502                    Dactolisib      0.72     2.172             0.641           1.068            0.418
+Myeloid cells           Cabozantinib                Foretinib;R428 0.68;0.66     0.251             0.321           0.535            0.513
+Myeloid cells              LY2090314                    CHIR-99021      1.00     0.741             0.312           0.520           -0.038
+Myeloid cells               MGCD-265                Foretinib;R428 0.65;0.63     0.290             0.310           0.517            0.493
+Myeloid cells             BMS-777607                Foretinib;R428 0.64;0.62     0.319             0.305           0.508            0.513
+      B cells            PF-04691502                    Dactolisib      0.72     0.727             0.262           0.437            0.103
+      B cells              CGP 60474         Alvocidib;Palbociclib 0.64;1.00     7.694             0.252           0.420           -0.434
+      B cells              LY2090314                    CHIR-99021      1.00     0.625             0.247           0.412            0.057
+      B cells             Alogliptin                   Linagliptin      1.00     0.102             0.198           0.330            0.173
+      B cells             BMS-387032                     Alvocidib      0.26     2.725             0.194           0.323           -0.515
+Myeloid cells                K-02288                    LDN 193189      0.89     0.233             0.191           0.319           -0.296
+Myeloid cells             Alogliptin                   Linagliptin      1.00     0.240             0.180           0.300           -0.087
+Myeloid cells                TGX 221         Dactolisib;Idelalisib 0.31;0.90     0.615             0.161           0.269           -0.003
+      B cells                K-02288                    LDN 193189      0.89     0.100             0.156           0.260           -0.042
+Myeloid cells              Ceritinib                    Crizotinib      0.51     0.334             0.148           0.247            0.019
+Myeloid cells              CEP-37440                    Crizotinib      0.51     0.438             0.147           0.245            0.007
+      B cells                TGX 221         Dactolisib;Idelalisib 0.31;0.90     0.240             0.138           0.230            0.263
+      B cells           Cabozantinib                Foretinib;R428 0.68;0.66     0.121             0.128           0.213            0.020
+      B cells               MGCD-265                Foretinib;R428 0.65;0.63     0.132             0.123           0.206            0.049
+      B cells             BMS-777607                Foretinib;R428 0.64;0.62     0.126             0.121           0.202            0.112
+      B cells              Ceritinib                    Crizotinib      0.51     0.147             0.118           0.197            0.262
+      B cells              CEP-37440                    Crizotinib      0.51     0.179             0.117           0.195            0.232
+Myeloid cells             BMS-265246                     Alvocidib      0.09     0.826             0.082           0.137           -0.670
+      B cells             BMS-265246                     Alvocidib      0.09     0.391             0.066           0.110           -0.169
+
+结束于 2026-12-04 12:26

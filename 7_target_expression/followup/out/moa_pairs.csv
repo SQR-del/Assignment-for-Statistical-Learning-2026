@@ -1,0 +1,95 @@
+drug_a,drug_b,moa_a,moa_b,shared_targets,same_moa,cos
+CEP-18770 (Delanzomib),MLN 2238,proteasome inhibitor,proteasome inhibitor,PSMB5,True,0.8498976456164422
+Scriptaid,Vorinostat,HDAC inhibitor,HDAC inhibitor,HDAC1;HDAC2;HDAC3;HDAC6,True,0.8147110139027904
+AT13387,Ganetespib (STA-9090),HSP90 inhibitor,HSP90 inhibitor,HSP90AA1;HSP90AB1,True,0.7187241269838862
+Mometasone Furoate,Prednisolone,glucocorticoid receptor agonist,glucocorticoid receptor agonist,NR3C1,True,0.7110503082940087
+ABT-199 (GDC-0199),Navitoclax,BCL2 inhibitor,BCL2/BCL-xL inhibitor,BCL2,False,0.5471979391595804
+GLPG0634,Ruxolitinib,JAK1 inhibitor,JAK1/2 inhibitor,JAK1,False,0.4699730942499958
+Canertinib,Lapatinib,pan-ERBB inhibitor,EGFR/ERBB2 inhibitor,ERBB2,False,0.3930250201934149
+CHIR-99021,LY2090314,GSK3 inhibitor,GSK3 inhibitor,GSK3A;GSK3B,True,0.38488633652230386
+Chlorpheniramine,Desloratadine,H1 antihistamine,H1 antihistamine,HRH1,True,0.3745007859258504
+ABT-199 (GDC-0199),ABT737,BCL2 inhibitor,BCL2/BCL-xL inhibitor,BCL2,False,0.3609610946114361
+Dactolisib,PF-04691502,PI3K/mTOR inhibitor,PI3K/mTOR inhibitor,MTOR;PIK3CA;PIK3CB,True,0.3263456666730739
+Clomipramine,Protriptyline,serotonin/noradrenaline reuptake inhibitor,noradrenaline reuptake inhibitor,SLC6A4,False,0.31754207037831483
+Alogliptin,Linagliptin,DPP4 inhibitor,DPP4 inhibitor,DPP4,True,0.309472060262378
+ABT737,Navitoclax,BCL2/BCL-xL inhibitor,BCL2/BCL-xL inhibitor,BCL2;BCL2L1,True,0.29226050599910114
+Dovitinib,Sunitinib,multi-kinase inhibitor,multi-kinase inhibitor,FLT3;PDGFRA,True,0.28062923831723
+Clomipramine,Nefazodone,serotonin/noradrenaline reuptake inhibitor,5-HT2A antagonist / SRI,SLC6A4,False,0.26889212082812014
+BMS-265246,BMS-387032,CDK1/2 inhibitor,CDK inhibitor,CDK2,False,0.26271465185186876
+Bosutinib,Nilotinib,ABL/SRC inhibitor,ABL/KIT/PDGFR inhibitor,ABL1,False,0.23223790069301814
+Nilotinib,Saracatinib,ABL/KIT/PDGFR inhibitor,SRC/ABL inhibitor,ABL1,False,0.2257265900738488
+GO-6976,Midostaurin,PKC inhibitor,FLT3/PKC inhibitor,PRKCA;PRKCB,False,0.2111357369906056
+BAY 61-3606,Tamatinib,SYK inhibitor,SYK inhibitor,SYK,True,0.20969943661368473
+K-02288,LDN 193189,ALK2/3/6 inhibitor,ALK2/3/6 inhibitor,ACVR1;ACVR1B;BMPR1A,True,0.20951841373413158
+OSI-930,Sunitinib,KIT/VEGFR inhibitor,multi-kinase inhibitor,KIT,False,0.19450770062633463
+Masitinib,Sunitinib,KIT/PDGFR inhibitor,multi-kinase inhibitor,KIT;PDGFRA,False,0.18461379982668266
+Dovitinib,Masitinib,multi-kinase inhibitor,KIT/PDGFR inhibitor,PDGFRA,False,0.18027390867275048
+Masitinib,OSI-930,KIT/PDGFR inhibitor,KIT/VEGFR inhibitor,KIT,False,0.1717129953070428
+Nefazodone,Protriptyline,5-HT2A antagonist / SRI,noradrenaline reuptake inhibitor,SLC6A4,False,0.16445763136103336
+PRT-062607,Tamatinib,SYK inhibitor,SYK inhibitor,SYK,True,0.16010401761217657
+CEP-37440,Ceritinib,FAK/ALK inhibitor,ALK inhibitor,ALK,False,0.15220301081162063
+MGCD-265,R428,MET/AXL/VEGFR inhibitor,AXL inhibitor,AXL,False,0.14720774463072353
+Dactolisib,Idelalisib,PI3K/mTOR inhibitor,PI3Kdelta inhibitor,PIK3CD,False,0.14384101930928359
+PD-0325901,Trametinib,MEK inhibitor,MEK inhibitor,MAP2K1;MAP2K2,True,0.13530976036334755
+Imatinib,Masitinib,ABL/KIT/PDGFR inhibitor,KIT/PDGFR inhibitor,KIT;PDGFRA,False,0.13090760379987496
+Bosutinib,Saracatinib,ABL/SRC inhibitor,SRC/ABL inhibitor,ABL1;SRC,False,0.12991955606124805
+GW843682X,HMN-214,PLK inhibitor,PLK1 inhibitor,PLK1,False,0.12444349326232004
+Imatinib,OSI-930,ABL/KIT/PDGFR inhibitor,KIT/VEGFR inhibitor,KIT,False,0.1236145269927982
+BMS-777607,Cabozantinib,MET/AXL/TYRO3 inhibitor,MET/AXL/RET inhibitor,AXL,False,0.1182176271692299
+Dasatinib,Nilotinib,multi-kinase (ABL/SRC) inhibitor,ABL/KIT/PDGFR inhibitor,ABL1;KIT,False,0.11610828802352542
+CEP-37440,Defactinib,FAK/ALK inhibitor,FAK inhibitor,PTK2,False,0.11359685061569304
+I-BET151,RVX-208,BET bromodomain inhibitor,BET bromodomain inhibitor,BRD4,True,0.100846668389676
+AZD-8330,Selumetinib,MEK inhibitor,MEK inhibitor,MAP2K1;MAP2K2,True,0.0881966716615698
+AZD4547,Dovitinib,FGFR inhibitor,multi-kinase inhibitor,FGFR1,False,0.0879253252968557
+Chlorpheniramine,Clemastine,H1 antihistamine,H1 antihistamine,HRH1,True,0.0745154233663845
+BAY 61-3606,PRT-062607,SYK inhibitor,SYK inhibitor,SYK,True,0.07432180028499849
+Midostaurin,Quizartinib,FLT3/PKC inhibitor,FLT3 inhibitor,FLT3,False,0.07404124396072351
+BMS-777607,Foretinib,MET/AXL/TYRO3 inhibitor,MET/AXL/VEGFR inhibitor,AXL,False,0.07058151599222101
+Imatinib,Sunitinib,ABL/KIT/PDGFR inhibitor,multi-kinase inhibitor,KIT;PDGFRA,False,0.06956656866725686
+Dasatinib,Saracatinib,multi-kinase (ABL/SRC) inhibitor,SRC/ABL inhibitor,ABL1;SRC,False,0.06637963751925521
+Canertinib,Mubritinib (TAK 165),pan-ERBB inhibitor,ERBB2 inhibitor,ERBB2,False,0.06617066398102818
+PD-0325901,Selumetinib,MEK inhibitor,MEK inhibitor,MAP2K1;MAP2K2,True,0.06546292298147027
+Imatinib,Saracatinib,ABL/KIT/PDGFR inhibitor,SRC/ABL inhibitor,ABL1,False,0.06249115228150959
+Dovitinib,Quizartinib,multi-kinase inhibitor,FLT3 inhibitor,FLT3,False,0.04982573344797258
+Dasatinib,Imatinib,multi-kinase (ABL/SRC) inhibitor,ABL/KIT/PDGFR inhibitor,ABL1;KIT;PDGFRB,False,0.04902387969177542
+Idelalisib,TGX 221,PI3Kdelta inhibitor,PI3Kbeta/delta inhibitor,PIK3CD,False,0.04831888184551037
+Cabozantinib,MGCD-265,MET/AXL/RET inhibitor,MET/AXL/VEGFR inhibitor,AXL,False,0.04619011371644433
+Dasatinib,Sunitinib,multi-kinase (ABL/SRC) inhibitor,multi-kinase inhibitor,KIT,False,0.0316780014870726
+Ricolinostat,Vorinostat,HDAC6 inhibitor,HDAC inhibitor,HDAC6,False,0.03113122697612721
+Bosutinib,Dasatinib,ABL/SRC inhibitor,multi-kinase (ABL/SRC) inhibitor,ABL1;SRC,False,0.03073469482826465
+Dovitinib,Imatinib,multi-kinase inhibitor,ABL/KIT/PDGFR inhibitor,PDGFRA,False,0.015070402893912175
+BMS-777607,MGCD-265,MET/AXL/TYRO3 inhibitor,MET/AXL/VEGFR inhibitor,AXL,False,0.011917082784930947
+CEP-37440,Crizotinib,FAK/ALK inhibitor,ALK/MET/ROS1 inhibitor,ALK,False,-0.0022971235877121843
+AZD-8330,PD-0325901,MEK inhibitor,MEK inhibitor,MAP2K1;MAP2K2,True,-0.005646003362198972
+Ricolinostat,Scriptaid,HDAC6 inhibitor,HDAC inhibitor,HDAC6,False,-0.011771911136862453
+Clemastine,Desloratadine,H1 antihistamine,H1 antihistamine,HRH1,True,-0.017729486331961714
+Ceritinib,Crizotinib,ALK inhibitor,ALK/MET/ROS1 inhibitor,ALK,False,-0.018172018206738853
+Azacitidine,Decitabine,DNMT inhibitor,DNMT inhibitor,DNMT1,True,-0.018851465821686213
+Foretinib,MGCD-265,MET/AXL/VEGFR inhibitor,MET/AXL/VEGFR inhibitor,AXL,True,-0.022094760536923132
+Foretinib,R428,MET/AXL/VEGFR inhibitor,AXL inhibitor,AXL,False,-0.03148254094254363
+Bosutinib,Imatinib,ABL/SRC inhibitor,ABL/KIT/PDGFR inhibitor,ABL1,False,-0.033165111573427206
+Cabozantinib,R428,MET/AXL/RET inhibitor,AXL inhibitor,AXL,False,-0.040396891570363046
+Dasatinib,OSI-930,multi-kinase (ABL/SRC) inhibitor,KIT/VEGFR inhibitor,KIT,False,-0.04140314919953552
+Imatinib,Nilotinib,ABL/KIT/PDGFR inhibitor,ABL/KIT/PDGFR inhibitor,ABL1;KIT;PDGFRA,True,-0.04819901701664332
+Colchicine,Ixabepilone,microtubule inhibitor,microtubule stabilizer,TUBB,False,-0.05845070177685848
+Dactolisib,TGX 221,PI3K/mTOR inhibitor,PI3Kbeta/delta inhibitor,PIK3CB;PIK3CD,False,-0.06604961731241357
+Quizartinib,Sunitinib,FLT3 inhibitor,multi-kinase inhibitor,FLT3,False,-0.0806844944184961
+AZD-8330,Trametinib,MEK inhibitor,MEK inhibitor,MAP2K1;MAP2K2,True,-0.08613769565311426
+Lapatinib,Mubritinib (TAK 165),EGFR/ERBB2 inhibitor,ERBB2 inhibitor,ERBB2,False,-0.08822341171505463
+Nilotinib,OSI-930,ABL/KIT/PDGFR inhibitor,KIT/VEGFR inhibitor,KIT,False,-0.09562210342999809
+Cabozantinib,Foretinib,MET/AXL/RET inhibitor,MET/AXL/VEGFR inhibitor,AXL,False,-0.11715854122825894
+Dasatinib,Masitinib,multi-kinase (ABL/SRC) inhibitor,KIT/PDGFR inhibitor,KIT,False,-0.13277597039406833
+IMD-0354,TPCA-1,IKKbeta inhibitor,IKKbeta inhibitor,IKBKB,True,-0.13526417552844286
+BMS-777607,R428,MET/AXL/TYRO3 inhibitor,AXL inhibitor,AXL,False,-0.15099687659293518
+Selumetinib,Trametinib,MEK inhibitor,MEK inhibitor,MAP2K1;MAP2K2,True,-0.15775404735691886
+GSK-1070916,PF-03814735,Aurora-B/C inhibitor,Aurora inhibitor,AURKB,False,-0.1604088546244988
+Clotrimazole,Ketoconazole,CYP51 inhibitor,CYP inhibitor,CYP51A1,False,-0.16050146130777732
+Dovitinib,Midostaurin,multi-kinase inhibitor,FLT3/PKC inhibitor,FLT3,False,-0.1940576230866175
+BMS-536924,Ceritinib,IGF1R/IR inhibitor,ALK inhibitor,IGF1R;INSR,False,-0.2095581193852178
+PF-04691502,TGX 221,PI3K/mTOR inhibitor,PI3Kbeta/delta inhibitor,PIK3CB,False,-0.21587482718812215
+Masitinib,Nilotinib,KIT/PDGFR inhibitor,ABL/KIT/PDGFR inhibitor,KIT;PDGFRA,False,-0.2574450659279216
+Midostaurin,Sunitinib,FLT3/PKC inhibitor,multi-kinase inhibitor,FLT3,False,-0.2577082300004694
+Dovitinib,Nilotinib,multi-kinase inhibitor,ABL/KIT/PDGFR inhibitor,PDGFRA,False,-0.2673449960533827
+MK-5108,PF-03814735,Aurora-A inhibitor,Aurora inhibitor,AURKA,False,-0.3353215339252681
+Atorvastatin,Pitavastatin Calcium,HMGCR inhibitor,HMGCR inhibitor,HMGCR,True,-0.33851358647047064
+Nilotinib,Sunitinib,ABL/KIT/PDGFR inhibitor,multi-kinase inhibitor,KIT;PDGFRA,False,-0.3832379652046239

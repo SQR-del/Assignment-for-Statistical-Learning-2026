@@ -1,0 +1,313 @@
+analysis,cell,drug_a,drug_b,cos
+median,Myeloid cells,CHIR-99021,Crizotinib,-0.0641610577749073
+median,Myeloid cells,CHIR-99021,Dactolisib,-0.08604725239159323
+median,Myeloid cells,CHIR-99021,Foretinib,-0.043364653249830604
+median,Myeloid cells,CHIR-99021,Idelalisib,-0.09724031677604777
+median,Myeloid cells,CHIR-99021,LDN 193189,0.14920521538914766
+median,Myeloid cells,CHIR-99021,Linagliptin,0.03368290872260023
+median,Myeloid cells,CHIR-99021,MLN 2238,0.0059391780988291955
+median,Myeloid cells,CHIR-99021,O-Demethylated Adapalene,0.0022430031592016383
+median,Myeloid cells,CHIR-99021,Palbociclib,0.021680125522888165
+median,Myeloid cells,CHIR-99021,Penfluridol,-0.10949298996755616
+median,Myeloid cells,CHIR-99021,Porcn Inhibitor III,0.04616405659189527
+median,Myeloid cells,CHIR-99021,R428,0.015584756898277872
+median,Myeloid cells,Crizotinib,Dactolisib,0.45149289403117754
+median,Myeloid cells,Crizotinib,Foretinib,0.7125009857068526
+median,Myeloid cells,Crizotinib,Idelalisib,0.31696216854666176
+median,Myeloid cells,Crizotinib,LDN 193189,-0.32386536467959587
+median,Myeloid cells,Crizotinib,Linagliptin,-0.25455682637987465
+median,Myeloid cells,Crizotinib,MLN 2238,0.6869697768591383
+median,Myeloid cells,Crizotinib,O-Demethylated Adapalene,-0.1410596752292922
+median,Myeloid cells,Crizotinib,Palbociclib,-0.23934352711128068
+median,Myeloid cells,Crizotinib,Penfluridol,-0.3513691517780007
+median,Myeloid cells,Crizotinib,Porcn Inhibitor III,-0.32801841039777374
+median,Myeloid cells,Crizotinib,R428,0.07653746107856736
+median,Myeloid cells,Dactolisib,Foretinib,0.5063601362455984
+median,Myeloid cells,Dactolisib,Idelalisib,0.15182845413143756
+median,Myeloid cells,Dactolisib,LDN 193189,-0.28153427111510126
+median,Myeloid cells,Dactolisib,Linagliptin,-0.21823781583913895
+median,Myeloid cells,Dactolisib,MLN 2238,0.4808837710407797
+median,Myeloid cells,Dactolisib,O-Demethylated Adapalene,-0.15262426378463448
+median,Myeloid cells,Dactolisib,Palbociclib,-0.23306167385555715
+median,Myeloid cells,Dactolisib,Penfluridol,-0.273579892426543
+median,Myeloid cells,Dactolisib,Porcn Inhibitor III,-0.24900620570462717
+median,Myeloid cells,Dactolisib,R428,0.2863833696217527
+median,Myeloid cells,Foretinib,Idelalisib,0.39837553728127567
+median,Myeloid cells,Foretinib,LDN 193189,-0.3668462417317677
+median,Myeloid cells,Foretinib,Linagliptin,-0.2828882095079573
+median,Myeloid cells,Foretinib,MLN 2238,0.8457008599564463
+median,Myeloid cells,Foretinib,O-Demethylated Adapalene,-0.1642387033508907
+median,Myeloid cells,Foretinib,Palbociclib,-0.27659083718988753
+median,Myeloid cells,Foretinib,Penfluridol,-0.3754157340447273
+median,Myeloid cells,Foretinib,Porcn Inhibitor III,-0.35638948750665095
+median,Myeloid cells,Foretinib,R428,0.017557185632295295
+median,Myeloid cells,Idelalisib,LDN 193189,-0.143353866557686
+median,Myeloid cells,Idelalisib,Linagliptin,-0.13326066917847684
+median,Myeloid cells,Idelalisib,MLN 2238,0.33439996325350657
+median,Myeloid cells,Idelalisib,O-Demethylated Adapalene,-0.11258251328423934
+median,Myeloid cells,Idelalisib,Palbociclib,-0.016740893996853957
+median,Myeloid cells,Idelalisib,Penfluridol,-0.09855925326715494
+median,Myeloid cells,Idelalisib,Porcn Inhibitor III,-0.14483685307731062
+median,Myeloid cells,Idelalisib,R428,-0.04762347225907435
+median,Myeloid cells,LDN 193189,Linagliptin,0.09837579571083802
+median,Myeloid cells,LDN 193189,MLN 2238,-0.38734475363056425
+median,Myeloid cells,LDN 193189,O-Demethylated Adapalene,0.056245717932440306
+median,Myeloid cells,LDN 193189,Palbociclib,0.11594098333263858
+median,Myeloid cells,LDN 193189,Penfluridol,0.18833602799403903
+median,Myeloid cells,LDN 193189,Porcn Inhibitor III,0.22773263608636812
+median,Myeloid cells,LDN 193189,R428,0.0622787727031674
+median,Myeloid cells,Linagliptin,MLN 2238,-0.32489907051851663
+median,Myeloid cells,Linagliptin,O-Demethylated Adapalene,0.14199034280954556
+median,Myeloid cells,Linagliptin,Palbociclib,0.1443040079381687
+median,Myeloid cells,Linagliptin,Penfluridol,0.10824338665801844
+median,Myeloid cells,Linagliptin,Porcn Inhibitor III,0.1663977904842754
+median,Myeloid cells,Linagliptin,R428,-0.0983709112460337
+median,Myeloid cells,MLN 2238,O-Demethylated Adapalene,-0.22881277195318972
+median,Myeloid cells,MLN 2238,Palbociclib,-0.332304141408191
+median,Myeloid cells,MLN 2238,Penfluridol,-0.43836008700567625
+median,Myeloid cells,MLN 2238,Porcn Inhibitor III,-0.3925348108205576
+median,Myeloid cells,MLN 2238,R428,0.029248669707117265
+median,Myeloid cells,O-Demethylated Adapalene,Palbociclib,0.0873461285153188
+median,Myeloid cells,O-Demethylated Adapalene,Penfluridol,0.07463822355158438
+median,Myeloid cells,O-Demethylated Adapalene,Porcn Inhibitor III,0.1612489473275021
+median,Myeloid cells,O-Demethylated Adapalene,R428,-0.06713016542388371
+median,Myeloid cells,Palbociclib,Penfluridol,0.1578935173358765
+median,Myeloid cells,Palbociclib,Porcn Inhibitor III,0.10298220980103225
+median,Myeloid cells,Palbociclib,R428,-0.15503975387129953
+median,Myeloid cells,Penfluridol,Porcn Inhibitor III,0.1362534581034781
+median,Myeloid cells,Penfluridol,R428,-0.12911166841094487
+median,Myeloid cells,Porcn Inhibitor III,R428,0.006391410705236337
+median,B cells,CHIR-99021,Crizotinib,-0.12207013262295566
+median,B cells,CHIR-99021,Dactolisib,-0.14877410380206182
+median,B cells,CHIR-99021,Foretinib,-0.1444121624083962
+median,B cells,CHIR-99021,Idelalisib,-0.13309465241996382
+median,B cells,CHIR-99021,LDN 193189,0.16109606426269407
+median,B cells,CHIR-99021,Linagliptin,0.005704106281486279
+median,B cells,CHIR-99021,MLN 2238,-0.00134606068848519
+median,B cells,CHIR-99021,O-Demethylated Adapalene,-0.039719519190883325
+median,B cells,CHIR-99021,Palbociclib,-0.03155171411208842
+median,B cells,CHIR-99021,Penfluridol,-0.00599300966633063
+median,B cells,CHIR-99021,Porcn Inhibitor III,0.014857403971317386
+median,B cells,CHIR-99021,R428,-0.09473499152646997
+median,B cells,Crizotinib,Dactolisib,0.09817102952527995
+median,B cells,Crizotinib,Foretinib,0.1902281357809138
+median,B cells,Crizotinib,Idelalisib,0.11058899825626754
+median,B cells,Crizotinib,LDN 193189,-0.10477959718109577
+median,B cells,Crizotinib,Linagliptin,-0.0095438855035635
+median,B cells,Crizotinib,MLN 2238,0.08614975967801715
+median,B cells,Crizotinib,O-Demethylated Adapalene,0.02405713252353112
+median,B cells,Crizotinib,Palbociclib,-0.08102713117401604
+median,B cells,Crizotinib,Penfluridol,-0.1438963925293442
+median,B cells,Crizotinib,Porcn Inhibitor III,-0.10752564919400015
+median,B cells,Crizotinib,R428,0.014320394154419385
+median,B cells,Dactolisib,Foretinib,0.2783435253190591
+median,B cells,Dactolisib,Idelalisib,0.1745679969769103
+median,B cells,Dactolisib,LDN 193189,-0.1517464715873865
+median,B cells,Dactolisib,Linagliptin,-0.2262673591485135
+median,B cells,Dactolisib,MLN 2238,-0.19876707961526074
+median,B cells,Dactolisib,O-Demethylated Adapalene,-0.09975053558300051
+median,B cells,Dactolisib,Palbociclib,-0.09012923905290882
+median,B cells,Dactolisib,Penfluridol,-0.0676688495936937
+median,B cells,Dactolisib,Porcn Inhibitor III,0.023422489433082845
+median,B cells,Dactolisib,R428,0.11456315077119628
+median,B cells,Foretinib,Idelalisib,0.23364866657961247
+median,B cells,Foretinib,LDN 193189,-0.15637175389860275
+median,B cells,Foretinib,Linagliptin,-0.21589149780936626
+median,B cells,Foretinib,MLN 2238,-0.2920660712812146
+median,B cells,Foretinib,O-Demethylated Adapalene,0.011743179044234628
+median,B cells,Foretinib,Palbociclib,-0.16873041392223115
+median,B cells,Foretinib,Penfluridol,-0.0961129620675859
+median,B cells,Foretinib,Porcn Inhibitor III,0.03231226485466373
+median,B cells,Foretinib,R428,0.04247445356122739
+median,B cells,Idelalisib,LDN 193189,-0.08300855142658776
+median,B cells,Idelalisib,Linagliptin,-0.17720590396618646
+median,B cells,Idelalisib,MLN 2238,-0.11621676777292629
+median,B cells,Idelalisib,O-Demethylated Adapalene,-0.054572338923090324
+median,B cells,Idelalisib,Palbociclib,-0.046195136827964535
+median,B cells,Idelalisib,Penfluridol,0.012980636373964719
+median,B cells,Idelalisib,Porcn Inhibitor III,-0.020119748535745836
+median,B cells,Idelalisib,R428,0.03174061376886839
+median,B cells,LDN 193189,Linagliptin,0.001913669785181472
+median,B cells,LDN 193189,MLN 2238,0.02378519296471405
+median,B cells,LDN 193189,O-Demethylated Adapalene,-0.031116001174848786
+median,B cells,LDN 193189,Palbociclib,-0.012357594165421877
+median,B cells,LDN 193189,Penfluridol,-0.02727868095819663
+median,B cells,LDN 193189,Porcn Inhibitor III,-0.0353762958669274
+median,B cells,LDN 193189,R428,-0.036900457522083575
+median,B cells,Linagliptin,MLN 2238,0.39097949824853384
+median,B cells,Linagliptin,O-Demethylated Adapalene,0.12768764241297828
+median,B cells,Linagliptin,Palbociclib,0.0878612442026896
+median,B cells,Linagliptin,Penfluridol,-0.02936443905160382
+median,B cells,Linagliptin,Porcn Inhibitor III,-0.1722586242616615
+median,B cells,Linagliptin,R428,-0.06741042841474588
+median,B cells,MLN 2238,O-Demethylated Adapalene,0.10352797233533131
+median,B cells,MLN 2238,Palbociclib,0.12961798299169708
+median,B cells,MLN 2238,Penfluridol,-0.20266118549976483
+median,B cells,MLN 2238,Porcn Inhibitor III,-0.38891158312147295
+median,B cells,MLN 2238,R428,0.11668887524000299
+median,B cells,O-Demethylated Adapalene,Palbociclib,-0.017740412549090596
+median,B cells,O-Demethylated Adapalene,Penfluridol,-0.07382659312277974
+median,B cells,O-Demethylated Adapalene,Porcn Inhibitor III,-0.04380091658589483
+median,B cells,O-Demethylated Adapalene,R428,-0.04922858763595319
+median,B cells,Palbociclib,Penfluridol,0.004818632705017164
+median,B cells,Palbociclib,Porcn Inhibitor III,-0.04808503319402341
+median,B cells,Palbociclib,R428,-0.04729402542532183
+median,B cells,Penfluridol,Porcn Inhibitor III,0.09095310814583803
+median,B cells,Penfluridol,R428,-0.1296847380707235
+median,B cells,Porcn Inhibitor III,R428,-0.10545907278680176
+twoway,Myeloid cells,CHIR-99021,Crizotinib,-0.06626914796729258
+twoway,Myeloid cells,CHIR-99021,Dactolisib,-0.4218645202709215
+twoway,Myeloid cells,CHIR-99021,Foretinib,-0.5248398408141076
+twoway,Myeloid cells,CHIR-99021,Idelalisib,0.40048298074191246
+twoway,Myeloid cells,CHIR-99021,LDN 193189,0.6777275313076985
+twoway,Myeloid cells,CHIR-99021,Linagliptin,0.640401138965007
+twoway,Myeloid cells,CHIR-99021,MLN 2238,-0.6650484681390364
+twoway,Myeloid cells,CHIR-99021,O-Demethylated Adapalene,0.5826349492260767
+twoway,Myeloid cells,CHIR-99021,Palbociclib,0.6369135392490468
+twoway,Myeloid cells,CHIR-99021,Penfluridol,0.6010526491089526
+twoway,Myeloid cells,CHIR-99021,Porcn Inhibitor III,0.5851361765032619
+twoway,Myeloid cells,CHIR-99021,R428,0.05786234933160151
+twoway,Myeloid cells,Crizotinib,Dactolisib,-0.11793474597023941
+twoway,Myeloid cells,Crizotinib,Foretinib,0.1491404202240415
+twoway,Myeloid cells,Crizotinib,Idelalisib,0.08733549926420218
+twoway,Myeloid cells,Crizotinib,LDN 193189,-0.020385692449548198
+twoway,Myeloid cells,Crizotinib,Linagliptin,0.01614344988262489
+twoway,Myeloid cells,Crizotinib,MLN 2238,-0.03081993572612841
+twoway,Myeloid cells,Crizotinib,O-Demethylated Adapalene,0.0273560194516987
+twoway,Myeloid cells,Crizotinib,Palbociclib,0.03542710662447209
+twoway,Myeloid cells,Crizotinib,Penfluridol,0.015298145784977277
+twoway,Myeloid cells,Crizotinib,Porcn Inhibitor III,-0.05754959479743015
+twoway,Myeloid cells,Crizotinib,R428,-0.20368586620460924
+twoway,Myeloid cells,Dactolisib,Foretinib,0.11721494214919632
+twoway,Myeloid cells,Dactolisib,Idelalisib,-0.40005887863765477
+twoway,Myeloid cells,Dactolisib,LDN 193189,-0.4353494000346748
+twoway,Myeloid cells,Dactolisib,Linagliptin,-0.4121683605891401
+twoway,Myeloid cells,Dactolisib,MLN 2238,0.2033743433511677
+twoway,Myeloid cells,Dactolisib,O-Demethylated Adapalene,-0.3980103050274828
+twoway,Myeloid cells,Dactolisib,Palbociclib,-0.4148159458948558
+twoway,Myeloid cells,Dactolisib,Penfluridol,-0.3976235488789515
+twoway,Myeloid cells,Dactolisib,Porcn Inhibitor III,-0.38946228406292455
+twoway,Myeloid cells,Dactolisib,R428,0.0770613086973101
+twoway,Myeloid cells,Foretinib,Idelalisib,-0.3055403248075732
+twoway,Myeloid cells,Foretinib,LDN 193189,-0.6091551706432323
+twoway,Myeloid cells,Foretinib,Linagliptin,-0.5675069306344556
+twoway,Myeloid cells,Foretinib,MLN 2238,0.6426872965854642
+twoway,Myeloid cells,Foretinib,O-Demethylated Adapalene,-0.5205865118166074
+twoway,Myeloid cells,Foretinib,Palbociclib,-0.5527217289411072
+twoway,Myeloid cells,Foretinib,Penfluridol,-0.5604286023994384
+twoway,Myeloid cells,Foretinib,Porcn Inhibitor III,-0.5785576477683163
+twoway,Myeloid cells,Foretinib,R428,-0.4232095969685906
+twoway,Myeloid cells,Idelalisib,LDN 193189,0.5692201362817221
+twoway,Myeloid cells,Idelalisib,Linagliptin,0.5742290890038843
+twoway,Myeloid cells,Idelalisib,MLN 2238,-0.6015985573248077
+twoway,Myeloid cells,Idelalisib,O-Demethylated Adapalene,0.5180478427303802
+twoway,Myeloid cells,Idelalisib,Palbociclib,0.6228928680746222
+twoway,Myeloid cells,Idelalisib,Penfluridol,0.614440978360984
+twoway,Myeloid cells,Idelalisib,Porcn Inhibitor III,0.5055384734549104
+twoway,Myeloid cells,Idelalisib,R428,-0.07724871539998772
+twoway,Myeloid cells,LDN 193189,Linagliptin,0.7769379043817691
+twoway,Myeloid cells,LDN 193189,MLN 2238,-0.8421901218454713
+twoway,Myeloid cells,LDN 193189,O-Demethylated Adapalene,0.7196585767146992
+twoway,Myeloid cells,LDN 193189,Palbociclib,0.7804990269149881
+twoway,Myeloid cells,LDN 193189,Penfluridol,0.7991349224347358
+twoway,Myeloid cells,LDN 193189,Porcn Inhibitor III,0.7354152046757467
+twoway,Myeloid cells,LDN 193189,R428,0.15171462441469558
+twoway,Myeloid cells,Linagliptin,MLN 2238,-0.8286490884511013
+twoway,Myeloid cells,Linagliptin,O-Demethylated Adapalene,0.751722275265433
+twoway,Myeloid cells,Linagliptin,Palbociclib,0.7961945194825842
+twoway,Myeloid cells,Linagliptin,Penfluridol,0.7895568919524358
+twoway,Myeloid cells,Linagliptin,Porcn Inhibitor III,0.7235681852646767
+twoway,Myeloid cells,Linagliptin,R428,0.06304706318904268
+twoway,Myeloid cells,MLN 2238,O-Demethylated Adapalene,-0.7870249701792312
+twoway,Myeloid cells,MLN 2238,Palbociclib,-0.8253087378932382
+twoway,Myeloid cells,MLN 2238,Penfluridol,-0.8362072696659203
+twoway,Myeloid cells,MLN 2238,Porcn Inhibitor III,-0.7923683629588955
+twoway,Myeloid cells,MLN 2238,R428,-0.34560056608545076
+twoway,Myeloid cells,O-Demethylated Adapalene,Palbociclib,0.7359677539253809
+twoway,Myeloid cells,O-Demethylated Adapalene,Penfluridol,0.7360273659322136
+twoway,Myeloid cells,O-Demethylated Adapalene,Porcn Inhibitor III,0.6891608467563882
+twoway,Myeloid cells,O-Demethylated Adapalene,R428,0.05404926800670582
+twoway,Myeloid cells,Palbociclib,Penfluridol,0.8002921063660529
+twoway,Myeloid cells,Palbociclib,Porcn Inhibitor III,0.7025977062091798
+twoway,Myeloid cells,Palbociclib,R428,0.036553300122826614
+twoway,Myeloid cells,Penfluridol,Porcn Inhibitor III,0.710938595714602
+twoway,Myeloid cells,Penfluridol,R428,0.06724736626146254
+twoway,Myeloid cells,Porcn Inhibitor III,R428,0.12615320890002418
+twoway,B cells,CHIR-99021,Crizotinib,0.24596183824904014
+twoway,B cells,CHIR-99021,Dactolisib,0.19733636473559416
+twoway,B cells,CHIR-99021,Foretinib,0.31924939658065205
+twoway,B cells,CHIR-99021,Idelalisib,0.28543012076188157
+twoway,B cells,CHIR-99021,LDN 193189,0.5196237298816744
+twoway,B cells,CHIR-99021,Linagliptin,0.28148256601192484
+twoway,B cells,CHIR-99021,MLN 2238,-0.6138725205731267
+twoway,B cells,CHIR-99021,O-Demethylated Adapalene,0.3535770556201105
+twoway,B cells,CHIR-99021,Palbociclib,0.3644782628180508
+twoway,B cells,CHIR-99021,Penfluridol,0.4707104804894456
+twoway,B cells,CHIR-99021,Porcn Inhibitor III,0.5009031997098601
+twoway,B cells,CHIR-99021,R428,0.18889355305407213
+twoway,B cells,Crizotinib,Dactolisib,0.3305874640848294
+twoway,B cells,Crizotinib,Foretinib,0.4852662654325998
+twoway,B cells,Crizotinib,Idelalisib,0.3855565632407994
+twoway,B cells,Crizotinib,LDN 193189,0.28748609846048745
+twoway,B cells,Crizotinib,Linagliptin,0.16828090008324068
+twoway,B cells,Crizotinib,MLN 2238,-0.5832357965841626
+twoway,B cells,Crizotinib,O-Demethylated Adapalene,0.31534360622585533
+twoway,B cells,Crizotinib,Palbociclib,0.24730941470350618
+twoway,B cells,Crizotinib,Penfluridol,0.33067442145645837
+twoway,B cells,Crizotinib,Porcn Inhibitor III,0.38382784680940135
+twoway,B cells,Crizotinib,R428,0.19827121068984038
+twoway,B cells,Dactolisib,Foretinib,0.4915121804706788
+twoway,B cells,Dactolisib,Idelalisib,0.4039956117255816
+twoway,B cells,Dactolisib,LDN 193189,0.2272151142354515
+twoway,B cells,Dactolisib,Linagliptin,0.03441394894121525
+twoway,B cells,Dactolisib,MLN 2238,-0.6031151456143685
+twoway,B cells,Dactolisib,O-Demethylated Adapalene,0.22152794845471185
+twoway,B cells,Dactolisib,Palbociclib,0.23312919194257944
+twoway,B cells,Dactolisib,Penfluridol,0.3127746918917875
+twoway,B cells,Dactolisib,Porcn Inhibitor III,0.376123665703949
+twoway,B cells,Dactolisib,R428,0.2981992052537281
+twoway,B cells,Foretinib,Idelalisib,0.5255549280205597
+twoway,B cells,Foretinib,LDN 193189,0.35353865678654334
+twoway,B cells,Foretinib,Linagliptin,0.1735729059996926
+twoway,B cells,Foretinib,MLN 2238,-0.7309507410484616
+twoway,B cells,Foretinib,O-Demethylated Adapalene,0.4121048834578622
+twoway,B cells,Foretinib,Palbociclib,0.3060468036278099
+twoway,B cells,Foretinib,Penfluridol,0.4190522227791067
+twoway,B cells,Foretinib,Porcn Inhibitor III,0.4911843414015014
+twoway,B cells,Foretinib,R428,0.3214250799556355
+twoway,B cells,Idelalisib,LDN 193189,0.3512109762115027
+twoway,B cells,Idelalisib,Linagliptin,0.12298857184897898
+twoway,B cells,Idelalisib,MLN 2238,-0.6665046894273235
+twoway,B cells,Idelalisib,O-Demethylated Adapalene,0.3194038586234368
+twoway,B cells,Idelalisib,Palbociclib,0.3303681645112021
+twoway,B cells,Idelalisib,Penfluridol,0.44931365472981755
+twoway,B cells,Idelalisib,Porcn Inhibitor III,0.44872870623869104
+twoway,B cells,Idelalisib,R428,0.2663362390862382
+twoway,B cells,LDN 193189,Linagliptin,0.2970827466164998
+twoway,B cells,LDN 193189,MLN 2238,-0.6591389928826398
+twoway,B cells,LDN 193189,O-Demethylated Adapalene,0.3905516758741553
+twoway,B cells,LDN 193189,Palbociclib,0.4077742494880675
+twoway,B cells,LDN 193189,Penfluridol,0.5021041820334355
+twoway,B cells,LDN 193189,Porcn Inhibitor III,0.5206233585395852
+twoway,B cells,LDN 193189,R428,0.2516282979265361
+twoway,B cells,Linagliptin,MLN 2238,-0.41275138611038864
+twoway,B cells,Linagliptin,O-Demethylated Adapalene,0.32470820711919257
+twoway,B cells,Linagliptin,Palbociclib,0.2970871380794208
+twoway,B cells,Linagliptin,Penfluridol,0.3650249809564325
+twoway,B cells,Linagliptin,Porcn Inhibitor III,0.32568726216620875
+twoway,B cells,Linagliptin,R428,0.05022026116931137
+twoway,B cells,MLN 2238,O-Demethylated Adapalene,-0.6144736139331649
+twoway,B cells,MLN 2238,Palbociclib,-0.6009530449507661
+twoway,B cells,MLN 2238,Penfluridol,-0.7363878549232681
+twoway,B cells,MLN 2238,Porcn Inhibitor III,-0.7872899649377192
+twoway,B cells,MLN 2238,R428,-0.4809784775679184
+twoway,B cells,O-Demethylated Adapalene,Palbociclib,0.3447931012949528
+twoway,B cells,O-Demethylated Adapalene,Penfluridol,0.42984966638598354
+twoway,B cells,O-Demethylated Adapalene,Porcn Inhibitor III,0.4765480670277481
+twoway,B cells,O-Demethylated Adapalene,R428,0.1892990909224198
+twoway,B cells,Palbociclib,Penfluridol,0.47901565039903926
+twoway,B cells,Palbociclib,Porcn Inhibitor III,0.4813642226673944
+twoway,B cells,Palbociclib,R428,0.194806740569584
+twoway,B cells,Penfluridol,Porcn Inhibitor III,0.5990830526646653
+twoway,B cells,Penfluridol,R428,0.2541896465050594
+twoway,B cells,Porcn Inhibitor III,R428,0.3023590854996769

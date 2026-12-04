@@ -1,0 +1,21 @@
+== 找出每种细胞的'从不表达'基因块（同一行里取值完全相同的一大批基因）==
+  B cells              237 个基因
+  Myeloid cells        81 个基因
+  NK cells             79 个基因
+  T cells CD4+         31 个基因
+  T cells CD8+         263 个基因
+  T regulatory cells   433 个基因
+  并集 674 个基因（共 18211 个），下面都去掉
+
+== 检查 1（去掉'从不表达'基因后）==
+平均相似度：作用方式相同 0.187；只共享靶点 0.040；无关 0.025
+相同 − 只共享 = +0.147（单侧 p = 0.0008）；只共享 − 无关 = +0.014（双侧 p = 0.5507）
+作用方式相同、相似度最高的 6 对：CEP-18770 (Delanzomib)–MLN 2238 0.84；Scriptaid–Vorinostat 0.81；AT13387–Ganetespib (STA-9090) 0.72；Mometasone Furoate–Prednisolone 0.71；CHIR-99021–LY2090314 0.38；Chlorpheniramine–Desloratadine 0.34
+
+== 检查 2（去掉'从不表达'基因后）==
+髓系：AXL 对相似度 0.014，在 78 对中排第 35；所有药对中位数 -0.027，第 90 百分位 0.273
+  相似度最高的 8 对：Foretinib–MLN 2238 0.82；Crizotinib–Foretinib 0.67；Crizotinib–MLN 2238 0.64；Dactolisib–Foretinib 0.45；Dactolisib–MLN 2238 0.43；Crizotinib–Dactolisib 0.40；Foretinib–Idelalisib 0.33；Dactolisib–R428 0.29
+  Foretinib 髓系特殊反应最大的 12 个基因：ANKRD20A5P(+11.6)、BFSP2(+10.7)、GTSE1(+10.6)、TRAV12-1(+10.1)、DDB1(+10.0)、AC136475.9(+10.0)、PAPPA(+9.5)、LINC02332(+9.4)、AC019181.1(+9.3)、TSPAN6(+9.2)、TRAV5(+9.2)、EPPK1(+9.1)
+  R428 髓系特殊反应最大的 12 个基因：PHGDH(+41.1)、CIR1(+37.1)、TRIB3(+35.9)、CHCHD6(+35.7)、LGALS3(+35.5)、SEPHS2(+35.1)、FXYD5(+34.4)、TMEM251(+33.8)、ACAT2(+32.1)、GM2A(+29.3)、COL4A3BP(+29.1)、LCP1(-28.8)
+  判断（同 q4f_checks.py 的标准，前 10% 即前 8 名）：AXL 对排第 35 名，不在前 10% 内，结论不变
+B 细胞：AXL 对相似度 0.051，在 78 对中排第 17；所有药对中位数 -0.034，第 90 百分位 0.116
