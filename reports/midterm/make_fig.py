@@ -1,10 +1,10 @@
 """中期报告的两张图（风格与组员 eda/01_explore.py 一致：matplotlib 默认样式）。
 fig_rowrms：各行标签的均方根（第 1 节），数据 row_rms.csv（来自 de_train）；
-fig_ratio：大模型 / 小模型标签之比（第 2 节），数据 ../../2_label_generation/out/sim_gene_bins.csv。"""
+fig_ratio：大模型 / 小模型标签之比（第 2 节），数据 ../../q2_calibration/01_labels/results/sim_gene_bins.csv。"""
 import numpy as np, pandas as pd, matplotlib
 matplotlib.use("Agg"); import matplotlib.pyplot as plt
-R = pd.read_csv("../../1_data_exploration/outputs/row_rms.csv"); R = R[~R.control]
-G = pd.read_csv("../../2_label_generation/out/sim_gene_bins.csv")
+R = pd.read_csv("../../common/exploration/outputs/row_rms.csv"); R = R[~R.control]
+G = pd.read_csv("../../q2_calibration/01_labels/results/sim_gene_bins.csv")
 
 fig, a = plt.subplots(figsize=(7, 4.2))
 order = ["NK cells", "T cells CD4+", "T cells CD8+", "T regulatory cells", "B cells", "Myeloid cells"]

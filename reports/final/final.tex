@@ -416,7 +416,7 @@ B 细胞 & 1.714 & 1.378 & 1.272 & 6/8\\
 \end{table}
 
 \subsection*{代码与数据可用性声明（Code and Data Availability Statement）}
-原始数据来自 Kaggle 竞赛页面\cite{competition}，获取须遵守平台的访问与使用条款。\href{https://github.com/SQR-del/Assignment-for-Statistical-Learning-2026/tree/ff3dfb09343abc5c2fd6d0f97a755f9aa7755f97}{本组代码仓库}提供模型训练与验证、赛后评分、标签重建、噪声估计和靶点分析的代码与结果。源文件包附有图表数据和复算脚本。主要程序和复现范围见附录。
+原始数据来自 Kaggle 竞赛页面\cite{competition}，获取须遵守平台的访问与使用条款。\href{https://github.com/SQR-del/Assignment-for-Statistical-Learning-2026/tree/main}{本组代码仓库}提供模型训练与验证、赛后评分、标签重建、噪声估计和靶点分析的代码与结果。源文件包附有图表数据和复算脚本。主要程序和复现范围见附录。
 
 \subsection*{AI 辅助使用声明（AI Assistance Statement）}
 本组使用 ChatGPT、Claude 和 DeepSeek 辅助检索公开方案、讨论统计方法、编写及调试部分分析和作图代码，并辅助起草正文和整理 LaTeX 排版。结果核查包括逐项比对重建标签与公开标签、根据各组合的误差重算综合指标、复核校准明细、噪声估计、药物配对和置换检验结果。方法依据以竞赛说明、原始文献和实际运行代码为准。研究判断和报告内容由小组负责。
@@ -449,11 +449,11 @@ Smyth GK. Linear models and empirical Bayes methods for assessing differential e
 \begin{tabularx}{\linewidth}{@{}p{2.5cm}>{\raggedright\arraybackslash}X@{}}
 \toprule
 分析 & 主要文件与复现范围\\\midrule
-任务和探索 & \texttt{1\_data\_exploration/outputs/} 中的 \texttt{row\_rms.csv} 和 \texttt{corr\_tnk.csv}。图 1 的分箱计数见源文件包中的 \texttt{data/label\_histogram.json}。\\
-模型与评分 & \texttt{3\_validation/harness.py} 定义留出折。对照模型选 11 号与 13 号，融合为 15 号，SMILES-CNN 为 18 号。内部误差由各方法的 \texttt{rows.csv} 重算。官方分数取自 \texttt{kaggle\_scores.csv}。\\
-标签与校准 & \texttt{2\_label\_generation/} 中的 \texttt{fitlib.R} 和 \texttt{01\_sim.R} 重建标签。按固定锚点（\texttt{rep=0}）汇总 58 个组合，源文件包中 \texttt{data/calibration.csv} 保存四种方法的配对结果。\\
-实验噪声 & \texttt{6\_noise\_floor/} 中的 \texttt{17\_summarise.py} 与 \texttt{32\_v2\_compare.py} 汇总重抽样及模型误差。\texttt{teammate/} 下的 \texttt{q3r\_null.R} 和 \texttt{q3r\_floor.py} 估计对照噪声。\\
-响应特异性 & \texttt{7\_target\_expression/} 中的 \texttt{q4r\_run.py} 分析靶点表达。\texttt{followup/q4f\_checks.py} 比较药物配对，\texttt{transfer/q4t\_transfer.py} 检验残差修正。\\
+任务和探索 & \texttt{common/exploration/outputs/} 中的 \texttt{row\_rms.csv} 和 \texttt{corr\_tnk.csv}。图 1 的分箱计数见源文件包中的 \texttt{data/label\_histogram.json}。\\
+模型与评分 & \texttt{common/validation/harness.py} 定义留出折。\texttt{q1\_prediction/report.py} 汇总表 2 的逐行误差与 \texttt{common/scores/} 中的赛后评分。\\
+标签与校准 & \texttt{q2\_calibration/01\_labels/} 重建标签。同题 \texttt{03\_calibration/} 中的 \texttt{reproduce/verify.py} 核对 58 个固定锚点组合的四种校准结果。\\
+实验噪声 & \texttt{q3\_noise/02\_resampling/} 汇总孔内抽样误差。同题 \texttt{04\_controls/} 估计对照噪声，\texttt{05\_comparison/report.py} 汇总全部 514 个组合。\\
+响应特异性 & \texttt{q4\_specificity/} 下的 \texttt{01\_association/} 分析靶点表达，\texttt{02\_checks/} 比较药物配对，\texttt{03\_transfer/} 检验残差修正。\texttt{report.py} 复核主要结果。\\
 \bottomrule
 \end{tabularx}
 \end{table}

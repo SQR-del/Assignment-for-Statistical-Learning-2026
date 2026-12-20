@@ -23,3 +23,23 @@ reports/midterm/fig1.*
 reports/midterm/fig_*.png
 reports/midterm/tm_02_coverage.png
 reports/midterm/tm_04_crosscell_corr.png
+
+# 原始文件和按各问题重建的本地缓存
+/data/
+/q2_calibration/01_labels/adata_excluded_ids.csv.zip
+/q2_calibration/01_labels/cache_official/
+/q2_calibration/01_labels/official_fit/
+/q2_calibration/01_labels/sim/
+/q2_calibration/01_labels/weights_exp/
+/q2_calibration/*/logs/
+/q3_noise/cache_cells/
+/q3_noise/fit_store/
+/q3_noise/resample/
+/q3_noise/cal/
+/q3_noise/dbl/
+/q3_noise/tri/
+/q3_noise/split/
+/q3_noise/logs/
+/q4_specificity/01_association/outputs/interaction_resid.npz
+/q4_specificity/03_transfer/out/cache/
+/reports/row_se_20261216/row_estimates/*.npz

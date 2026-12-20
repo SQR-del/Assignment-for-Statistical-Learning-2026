@@ -1,10 +1,10 @@
 """中期报告图 5：按样本分组的噪声差异，以及由它推算的标签之比。
-数据：../../2_label_generation/out/group_variance_summary.txt（09_group_variance.py 的输出；各组残差方差 / voom 预测方差，
+数据：../../q2_calibration/02_mechanism/results/group_variance_summary.txt（09_group_variance.py 的输出；各组残差方差 / voom 预测方差，
 3000 个基因的中位数，区间为对基因重抽样的 95% 区间）。风格与组员 eda/01_explore.py 一致：matplotlib 默认样式。"""
 import re, io
 import numpy as np, matplotlib
 matplotlib.use("Agg"); import matplotlib.pyplot as plt
-txt = io.open("../../2_label_generation/out/group_variance_summary.txt", encoding="utf-8").read()
+txt = io.open("../../q2_calibration/02_mechanism/results/group_variance_summary.txt", encoding="utf-8").read()
 order = ["NK cells", "T cells CD4+", "T cells CD8+", "T regulatory cells", "B cells", "Myeloid cells"]
 num = r"([\d.]+)"
 D = {}
