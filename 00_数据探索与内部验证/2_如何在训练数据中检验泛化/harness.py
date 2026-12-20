@@ -55,13 +55,15 @@ def folds(tab):
     return out
 
 
-def summarize(R):
+def summarize(R, *, rounded=True):
     a = R[R.proto == 'A'].groupby('name').err.mean()
     b = R[R.proto == 'V1'].copy(); b['target'] = b['name'].str.split('|').str[0]; b['weak'] = b['name'].str.endswith('|weak')
     s = dict(A=a.mean(), V1=b.groupby('target').err.mean().mean(),
              V1w=b[b.weak].groupby('target').err.mean().mean())
     s['objective'] = (s['V1w'] / REF_KRR1['V1w'] + s['A'] / REF_KRR1['A']) / 2
     s.update({f'A_{k}': v for k, v in a.items()})
+    if not rounded:
+        return s  # Keep full precision for the report and rank correlations.
     return {k: round(float(v), 4) for k, v in s.items()}
 
 

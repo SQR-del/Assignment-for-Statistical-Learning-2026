@@ -2,7 +2,7 @@
 
 V1w = 在 T/NK 中较弱的锚点（低于官方测试药的 90% 分位，定义见 00_数据探索与内部验证/2_如何在训练数据中检验泛化/harness.py），12 种药 x 2 种细胞，
       正好都有严格下限（Q3_实验噪声与预测误差/5.1a_孔内重抽样/results/stage1b_rows.csv）和零信号噪声水平（队友修订版 floor_by_row.csv）。
-输入：Q1_跨细胞预测模型/模型/{3.4_模型融合与评测结果/15_融合模型,基线模型/00_全零预测,基线模型/03_其他细胞中同药均值}/rows.csv（proto == V1）
+输入：问题一 15 号与 00 号模型的 rows.csv，以及 00_数据探索与内部验证/2_如何在训练数据中检验泛化/results/补充模型逐行误差.csv 中的 03 列（proto == V1）
       Q3_实验噪声与预测误差/5.1a_孔内重抽样/results/stage1b_rows.csv（floor_bc_shape）
       5.1b_对照孔重分组/results/floor_by_row.csv（floor_revised）
 输出：Q3_实验噪声与预测误差/5.2-5.3_预测误差与全零基线比较/results/stage3_v1w.txt、Q3_实验噪声与预测误差/5.2-5.3_预测误差与全零基线比较/results/stage3_v1w_rows.csv
@@ -20,7 +20,10 @@ de = pd.read_parquet(P + "/data/de_train.parquet")
 
 
 def load(m):
-    R = pd.read_csv(glob.glob("%s/Q1_跨细胞预测模型/模型/*/%s/rows.csv" % (P, m))[0])
+    if m == "03_其他细胞中同药均值":
+        R = pd.read_csv(Path(P) / "00_数据探索与内部验证/2_如何在训练数据中检验泛化/results/补充模型逐行误差.csv").rename(columns={m: "err"})
+    else:
+        R = pd.read_csv(glob.glob("%s/Q1_跨细胞预测模型/模型/*/%s/rows.csv" % (P, m))[0])
     R = R[R.proto == "V1"][["name", "row", "err"]]
     return R.rename(columns={"err": m})
 

@@ -101,7 +101,7 @@ pseudo = pd.read_csv(os.path.join(Q3, "补充_噪声来源/results", "stage2_pse
 # 不是 data/id_map.csv 的 id（B/髓系交替）。原版按 id_map 的 id 取预测，255 行全部错配。
 idm = pd.read_csv(os.path.join(P, "data", "id_map.csv")).sort_values(["cell_type", "sm_name"]).reset_index(drop=True)
 idm["id"] = np.arange(len(idm))                                    # 改为 Kaggle id
-pred = pd.read_csv(os.path.join(P, "results", "methods", "10_第一版融合", "10_第一版融合_kaggle_ids.csv")).set_index("id").loc[idm.id]
+pred = pd.read_csv(os.path.join(P, "results", "blend_final", "blend_kaggle_ids.csv")).set_index("id").loc[idm.id]
 genes = [g for g in open(os.path.join(Q3, "resample", "B_cells", "genes.txt")).read().splitlines() if g]
 pred = pred[genes].to_numpy(float)
 _de = pd.read_parquet(os.path.join(P, "data", "de_train.parquet")); _nk = _de[_de.cell_type == "NK cells"].set_index("sm_name")[genes]

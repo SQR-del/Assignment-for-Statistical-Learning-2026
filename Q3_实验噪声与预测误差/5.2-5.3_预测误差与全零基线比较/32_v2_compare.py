@@ -20,11 +20,12 @@ from common import Table
 tab = Table(); OUT = []
 def say(s=""): print(s, flush=True); OUT.append(s)
 
-MOD = {"blend_v1": "3.4_模型融合与评测结果/10_第一版融合", "blend_v2": "3.4_模型融合与评测结果/15_融合模型", "v2_base_I2": "3.3_Mag-MLP/13_Mag-MLP", "v2_base_I1_I2": "3.3_Mag-MLP/14_Mag-MLP加类比编码"}
-W = None
+MOD = {"blend_v2": "3.4_模型融合与评测结果/15_融合模型", "v2_base_I2": "3.3_Mag-MLP/13_Mag-MLP", "v2_base_I1_I2": "3.3_Mag-MLP/14_Mag-MLP加类比编码"}
+old = pd.read_csv(Path(P) / "00_数据探索与内部验证/2_如何在训练数据中检验泛化/results/补充模型逐行误差.csv")
+W = old.loc[old.proto == "A", ["name", "row", "10_第一版融合"]].rename(columns={"10_第一版融合": "blend_v1"})
 for k, f in MOD.items():
     H = pd.read_csv(os.path.join(P, "Q1_跨细胞预测模型/模型", f, "rows.csv")); H = H[H.proto == "A"][["name", "row", "err"]].rename(columns={"err": k})
-    W = H if W is None else W.merge(H, on=["name", "row"])
+    W = W.merge(H, on=["name", "row"], validate="one_to_one")
 W["zero"] = [np.sqrt(np.mean(tab.Y[i] ** 2)) for i in W.row]
 W["cmp"] = [tab.comps[tab.d_row[i]] for i in W.row]
 S = pd.read_csv(Q3 + "/5.2-5.3_预测误差与全零基线比较/results/stage3_rows.csv")
@@ -77,7 +78,7 @@ if os.path.exists(f2):
 
 say(); say("== (5) 官方测试集：测试预测的行 RMS（Kaggle 顺序，按 cell_type, sm_name 排序）==")
 k = tab.kaggle.reset_index(drop=True)
-for nm, f in (("blend_v1", "results/methods/10_第一版融合/10_第一版融合_kaggle_ids.csv"), ("blend_v2", "results/methods/15_融合模型/15_融合模型_kaggle_ids.csv")):
+for nm, f in (("blend_v1", "results/blend_final/blend_kaggle_ids.csv"), ("blend_v2", "results/methods/15_融合模型/15_融合模型_kaggle_ids.csv")):
     if not os.path.isfile(os.path.join(P, f)):
         say("未导出 %s，跳过该模型的测试预测幅度统计" % nm)
         continue
