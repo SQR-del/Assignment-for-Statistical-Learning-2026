@@ -1,0 +1,1889 @@
+﻿cell_type,sm_name,rep,transfer
+NK cells,Alvocidib,0,-0.1755312816
+NK cells,CHIR-99021,0,-0.09884475171
+NK cells,Crizotinib,0,-0.1093157597
+NK cells,Dactolisib,0,0.00850033176
+NK cells,Foretinib,0,-0.09084547266
+NK cells,Idelalisib,0,-0.09720539234
+NK cells,LDN 193189,0,-0.08974867822
+NK cells,Linagliptin,0,-0.08717306079
+NK cells,MLN 2238,0,-0.2160055222
+NK cells,O-Demethylated Adapalene,0,-0.09589786649
+NK cells,Oprozomib (ONX 0912),0,-0.2163257347
+NK cells,Palbociclib,0,-0.09463443887
+NK cells,Penfluridol,0,-0.09617441246
+NK cells,Porcn Inhibitor III,0,-0.09439470796
+NK cells,R428,0,-0.09575200559
+NK cells,ABT-199 (GDC-0199),1,-0.09459310398
+NK cells,ABT737,1,-0.1175426253
+NK cells,AZD3514,1,-0.1013318134
+NK cells,BMS-265246,1,-0.08535131219
+NK cells,Flutamide,1,-0.09909144613
+NK cells,Isoniazid,1,-0.09372473289
+NK cells,Ixabepilone,1,-0.0869706588
+NK cells,Nefazodone,1,-0.09989764248
+NK cells,Phenylbutazone,1,-0.093241982
+NK cells,PRT-062607,1,-0.09067937668
+NK cells,RG7090,1,-0.09285369831
+NK cells,Tamatinib,1,-0.08511997333
+NK cells,Tivozanib,1,-0.09191579776
+NK cells,UNII-BXU45ZH6LI,1,-0.1472948163
+NK cells,Vandetanib,1,-0.09224912424
+NK cells,AT 7867,2,-0.08403047972
+NK cells,BMS-387032,2,-0.1073944589
+NK cells,CC-401,2,-0.08949143164
+NK cells,Doxorubicin,2,-0.002644510021
+NK cells,Foretinib,2,-0.07881107853
+NK cells,Mometasone Furoate,2,-0.03468394555
+NK cells,PD-0325901,2,-0.07232892166
+NK cells,Penfluridol,2,-0.08553689233
+NK cells,Prednisolone,2,-0.01229126931
+NK cells,PRT-062607,2,-0.08323442369
+NK cells,Saracatinib,2,-0.08814773096
+NK cells,STK219801,2,-0.08753563177
+NK cells,TIE2 Kinase Inhibitor,2,-0.08387222294
+NK cells,Vandetanib,2,-0.08881255592
+NK cells,Vardenafil,2,-0.09018478542
+NK cells,AT 7867,3,-0.08857360692
+NK cells,AZ628,3,-0.09056092646
+NK cells,BMS-387032,3,-0.0956415823
+NK cells,Ceritinib,3,-0.09088192391
+NK cells,CGP 60474,3,-0.106555549
+NK cells,CHIR-99021,3,-0.08753874335
+NK cells,GW843682X,3,-0.0937504893
+NK cells,HYDROXYUREA,3,-0.09622022143
+NK cells,Idelalisib,3,-0.0823135257
+NK cells,MLN 2238,3,-0.1578933573
+NK cells,Navitoclax,3,-0.0874511677
+NK cells,Prednisolone,3,-0.03551719826
+NK cells,Riociguat,3,-0.09138756974
+NK cells,SLx-2119,3,-0.08954274915
+NK cells,Sunitinib,3,-0.08762092116
+NK cells,ABT737,4,-0.1136751085
+NK cells,Alvocidib,4,-0.143682187
+NK cells,AT 7867,4,-0.09231932001
+NK cells,CEP-18770 (Delanzomib),4,0.04802632193
+NK cells,CHIR-99021,4,-0.09158959123
+NK cells,Crizotinib,4,-0.103094311
+NK cells,Defactinib,4,-0.0963831564
+NK cells,I-BET151,4,-0.08841775251
+NK cells,Imatinib,4,-0.09382565415
+NK cells,MGCD-265,4,-0.09502737019
+NK cells,STK219801,4,-0.09529107589
+NK cells,Tamatinib,4,-0.08554066664
+NK cells,TIE2 Kinase Inhibitor,4,-0.09095824617
+NK cells,Tivantinib,4,-0.09062500642
+NK cells,Tosedostat,4,-0.09041950606
+NK cells,CGM-097,5,-0.1074662047
+NK cells,CGP 60474,5,-0.1125472728
+NK cells,Defactinib,5,-0.09826794009
+NK cells,Disulfiram,5,-0.1010751801
+NK cells,GW843682X,5,-0.0941452592
+NK cells,HMN-214,5,-0.08850844114
+NK cells,I-BET151,5,-0.0847229887
+NK cells,Imatinib,5,-0.09178421711
+NK cells,IN1451,5,-0.1307285582
+NK cells,K-02288,5,-0.08838710609
+NK cells,O-Demethylated Adapalene,5,-0.0921196212
+NK cells,SLx-2119,5,-0.0918973508
+NK cells,Sunitinib,5,-0.08939686392
+NK cells,Tamatinib,5,-0.08215382303
+NK cells,TIE2 Kinase Inhibitor,5,-0.09007798925
+NK cells,AMD-070 (hydrochloride),6,-0.09017453569
+NK cells,BMS-387032,6,-0.1065724574
+NK cells,IKK Inhibitor VII,6,-0.08486855543
+NK cells,LDN 193189,6,-0.08979892801
+NK cells,Masitinib,6,-0.09132655441
+NK cells,MLN 2238,6,-0.1624260136
+NK cells,Nefazodone,6,-0.09525678425
+NK cells,Oprozomib (ONX 0912),6,-0.1107429111
+NK cells,PF-04691502,6,-0.08846988818
+NK cells,Resminostat,6,-0.05551849383
+NK cells,Ruxolitinib,6,-0.08719012933
+NK cells,RVX-208,6,-0.09302750792
+NK cells,Tipifarnib,6,-0.09518388998
+NK cells,TR-14035,6,-0.09294030207
+NK cells,YK 4-279,6,-0.08914739228
+NK cells,ABT737,7,-0.1142917569
+NK cells,AZD-8330,7,-0.08989240613
+NK cells,AZD4547,7,-0.09889696338
+NK cells,CC-401,7,-0.09468892876
+NK cells,Dactolisib,7,0.07597830855
+NK cells,IN1451,7,-0.1704385637
+NK cells,Ketoconazole,7,-0.09904510645
+NK cells,Midostaurin,7,-0.1012360306
+NK cells,MK-5108,7,-0.09057043569
+NK cells,Porcn Inhibitor III,7,-0.09055701227
+NK cells,Protriptyline,7,-0.08977017923
+NK cells,SLx-2119,7,-0.09093781599
+NK cells,TR-14035,7,-0.09248338404
+NK cells,Trametinib,7,-0.08745815451
+NK cells,Vanoxerine,7,-0.09608814496
+NK cells,Atorvastatin,8,-0.09067800204
+NK cells,Azacitidine,8,-0.09143736257
+NK cells,CC-401,8,-0.09136343387
+NK cells,CGP 60474,8,-0.135258412
+NK cells,IMD-0354,8,-0.07768261492
+NK cells,Ixabepilone,8,-0.09048047867
+NK cells,Nefazodone,8,-0.09094884848
+NK cells,PF-03814735,8,-0.08776996332
+NK cells,Prednisolone,8,-0.05398259182
+NK cells,Protriptyline,8,-0.09031754109
+NK cells,Resminostat,8,-0.06249820142
+NK cells,SCH-58261,8,-0.08791040906
+NK cells,SLx-2119,8,-0.08992167228
+NK cells,UNII-BXU45ZH6LI,8,-0.143950741
+NK cells,Vorinostat,8,-0.07079649077
+NK cells,Amiodarone,9,-0.08469528351
+NK cells,AT 7867,9,-0.08351973065
+NK cells,Ceritinib,9,-0.08522553824
+NK cells,Decitabine,9,-0.09142001697
+NK cells,GLPG0634,9,-0.08194918218
+NK cells,GW843682X,9,-0.08900580508
+NK cells,MGCD-265,9,-0.08594568564
+NK cells,Oprozomib (ONX 0912),9,-0.1949453622
+NK cells,Palbociclib,9,-0.08546721995
+NK cells,Phenylbutazone,9,-0.08519032188
+NK cells,Pomalidomide,9,-0.08362706377
+NK cells,RG7090,9,-0.08561420974
+NK cells,Saracatinib,9,-0.08249065208
+NK cells,STK219801,9,-0.08562273159
+NK cells,Tivozanib,9,-0.08322642701
+NK cells,ABT737,10,-0.1177149905
+NK cells,BMS-536924,10,-0.08552831816
+NK cells,CHIR-99021,10,-0.09156255426
+NK cells,Clemastine,10,-0.09422876842
+NK cells,Isoniazid,10,-0.1045570651
+NK cells,Ixabepilone,10,-0.08759835291
+NK cells,Lamivudine,10,-0.1058272149
+NK cells,LY2090314,10,-0.07025132321
+NK cells,MGCD-265,10,-0.09487318762
+NK cells,Nilotinib,10,-0.104822001
+NK cells,Penfluridol,10,-0.09345715671
+NK cells,Resminostat,10,-0.06268205758
+NK cells,RN-486,10,-0.09177159099
+NK cells,TGX 221,10,-0.0916283988
+NK cells,UNII-BXU45ZH6LI,10,-0.1557687639
+NK cells,ABT737,11,-0.1068403047
+NK cells,AZD-8330,11,-0.09035605501
+NK cells,CGM-097,11,-0.1036815446
+NK cells,Flutamide,11,-0.0942640187
+NK cells,Oxybenzone,11,-0.09684557399
+NK cells,Resminostat,11,-0.04584824992
+NK cells,RG7090,11,-0.09170557209
+NK cells,RG7112,11,0.02136609445
+NK cells,RN-486,11,-0.09141854572
+NK cells,SB525334,11,-0.0933397714
+NK cells,Scriptaid,11,-0.0525384079
+NK cells,TGX 221,11,-0.0894360051
+NK cells,TL_HRAS26,11,-0.09769413547
+NK cells,Vardenafil,11,-0.1005340243
+NK cells,YK 4-279,11,-0.09925154877
+NK cells,AZD-8330,12,-0.09146149791
+NK cells,AZD4547,12,-0.1029468455
+NK cells,CEP-18770 (Delanzomib),12,-0.1960116264
+NK cells,Ceritinib,12,-0.09376512502
+NK cells,Clemastine,12,-0.0942707027
+NK cells,Dactolisib,12,0.07665358761
+NK cells,Dasatinib,12,-0.08782665124
+NK cells,Disulfiram,12,-0.09878661006
+NK cells,Foretinib,12,-0.08795745779
+NK cells,GW843682X,12,-0.09650522391
+NK cells,Idelalisib,12,-0.08843556078
+NK cells,IN1451,12,-0.1877583032
+NK cells,Nilotinib,12,-0.1020352726
+NK cells,Perhexiline,12,-0.08381742251
+NK cells,Tipifarnib,12,-0.09613675308
+NK cells,AMD-070 (hydrochloride),13,-0.09311093435
+NK cells,Amiodarone,13,-0.09400103129
+NK cells,BAY 61-3606,13,-0.0723266603
+NK cells,Ceritinib,13,-0.09428835962
+NK cells,Desloratadine,13,-0.09322325406
+NK cells,Doxorubicin,13,-0.01987794899
+NK cells,LY2090314,13,-0.07313458669
+NK cells,Oprozomib (ONX 0912),13,-0.2112223802
+NK cells,PF-04691502,13,-0.08535139048
+NK cells,R428,13,-0.08957645792
+NK cells,Raloxifene,13,-0.0975124302
+NK cells,Ricolinostat,13,-0.09185326512
+NK cells,Riociguat,13,-0.09452652357
+NK cells,Sunitinib,13,-0.09210873714
+NK cells,Trametinib,13,-0.08821827891
+NK cells,5-(9-Isopropyl-8-methyl-2-morpholino-9H-purin-6-yl)pyrimidin-2-amine,14,-0.08338367767
+NK cells,Alogliptin,14,-0.09266827874
+NK cells,BMS-387032,14,-0.1067801979
+NK cells,BMS-536924,14,-0.08662962363
+NK cells,Bosutinib,14,-0.1042697196
+NK cells,Crizotinib,14,-0.1070882469
+NK cells,Dactolisib,14,0.07506683254
+NK cells,Desloratadine,14,-0.09261761418
+NK cells,IKK Inhibitor VII,14,-0.08807915935
+NK cells,Linagliptin,14,-0.09169286623
+NK cells,Navitoclax,14,-0.08872161424
+NK cells,Nefazodone,14,-0.09817960484
+NK cells,Perhexiline,14,-0.09027331495
+NK cells,SLx-2119,14,-0.09152579422
+NK cells,Vandetanib,14,-0.09588037591
+NK cells,AT13387,15,-0.05447267878
+NK cells,Chlorpheniramine,15,-0.09003963966
+NK cells,Colchicine,15,-0.09016929332
+NK cells,GO-6976,15,-0.0989689197
+NK cells,I-BET151,15,-0.07952421625
+NK cells,Isoniazid,15,-0.08958222908
+NK cells,Lapatinib,15,-0.08836777785
+NK cells,MLN 2238,15,-0.1498134051
+NK cells,Mometasone Furoate,15,-0.05093428532
+NK cells,Navitoclax,15,-0.083330497
+NK cells,OSI-930,15,-0.09934204345
+NK cells,Porcn Inhibitor III,15,-0.0889022973
+NK cells,R428,15,-0.08502433046
+NK cells,Saracatinib,15,-0.08623431871
+NK cells,TR-14035,15,-0.09109291296
+NK cells,AT 7867,16,-0.08260838038
+NK cells,Buspirone,16,-0.09525348565
+NK cells,Canertinib,16,-0.07996945995
+NK cells,Clotrimazole,16,-0.08756736161
+NK cells,Masitinib,16,-0.09536163916
+NK cells,Navitoclax,16,-0.0866333353
+NK cells,Nefazodone,16,-0.08723458379
+NK cells,Penfluridol,16,-0.08491416544
+NK cells,Resminostat,16,-0.05845968244
+NK cells,RG7112,16,0.05780383254
+NK cells,Riociguat,16,-0.08608185472
+NK cells,Ruxolitinib,16,-0.08314875965
+NK cells,RVX-208,16,-0.08743053305
+NK cells,SCH-58261,16,-0.08287139481
+NK cells,Tacalcitol,16,-0.09698455178
+NK cells,AT13387,17,-0.05405546197
+NK cells,AVL-292,17,-0.08430980808
+NK cells,BMS-387032,17,-0.09384296688
+NK cells,BX 912,17,-0.09466273299
+NK cells,Cabozantinib,17,-0.09482003711
+NK cells,Dactolisib,17,0.03038933907
+NK cells,Desloratadine,17,-0.08911007106
+NK cells,HYDROXYUREA,17,-0.09617809448
+NK cells,Imatinib,17,-0.09101029887
+NK cells,IN1451,17,-0.1112963242
+NK cells,Nilotinib,17,-0.09819184748
+NK cells,Palbociclib,17,-0.08778519478
+NK cells,Tacalcitol,17,-0.097365218
+NK cells,TPCA-1,17,-0.08867166261
+NK cells,Vorinostat,17,-0.06255846804
+NK cells,ABT737,18,-0.1098435765
+NK cells,AT13387,18,-0.05162331742
+NK cells,BI-D1870,18,-0.1115352538
+NK cells,BX 912,18,-0.09642310613
+NK cells,CHIR-99021,18,-0.09191669617
+NK cells,Dasatinib,18,-0.08247054782
+NK cells,Desloratadine,18,-0.09202423304
+NK cells,IN1451,18,-0.1255758816
+NK cells,K-02288,18,-0.09121122763
+NK cells,Lapatinib,18,-0.0907332869
+NK cells,Midostaurin,18,-0.09828591778
+NK cells,Mubritinib (TAK 165),18,-0.0888306585
+NK cells,PF-04691502,18,-0.08106324421
+NK cells,Tamatinib,18,-0.08339776743
+NK cells,TPCA-1,18,-0.08764755027
+NK cells,AZ628,19,-0.06928019596
+NK cells,Azacitidine,19,-0.07396643999
+NK cells,AZD4547,19,-0.07886397083
+NK cells,BMS-265246,19,-0.06175361588
+NK cells,Canertinib,19,-0.06956000222
+NK cells,Decitabine,19,-0.08714880301
+NK cells,Disulfiram,19,-0.06722642083
+NK cells,GSK256066,19,-0.05310212948
+NK cells,I-BET151,19,-0.05610728844
+NK cells,Isoniazid,19,-0.06622913882
+NK cells,LDN 193189,19,-0.07141845302
+NK cells,Masitinib,19,-0.06941084708
+NK cells,Proscillaridin A;Proscillaridin-A,19,0.01972777513
+NK cells,TIE2 Kinase Inhibitor,19,-0.06567354017
+NK cells,Tosedostat,19,-0.06468436029
+NK cells,Cabozantinib,20,-0.09770583348
+NK cells,CC-401,20,-0.09524092643
+NK cells,Dasatinib,20,-0.08860867508
+NK cells,Decitabine,20,-0.09972112077
+NK cells,Defactinib,20,-0.09592811353
+NK cells,Desloratadine,20,-0.09353108241
+NK cells,FK 866,20,-0.08707867246
+NK cells,I-BET151,20,-0.08438220388
+NK cells,Ketoconazole,20,-0.09639227248
+NK cells,MGCD-265,20,-0.09532582262
+NK cells,Mubritinib (TAK 165),20,-0.09179548967
+NK cells,Pitavastatin Calcium,20,-0.07961489149
+NK cells,Protriptyline,20,-0.09288894319
+NK cells,Raloxifene,20,-0.1043737725
+NK cells,Resminostat,20,-0.0577214678
+NK cells,AMD-070 (hydrochloride),21,-0.08436771235
+NK cells,AZD3514,21,-0.09159526053
+NK cells,CEP-37440,21,0.1000766719
+NK cells,Dactolisib,21,0.09410671885
+NK cells,Dasatinib,21,-0.0787588595
+NK cells,Flutamide,21,-0.08728735584
+NK cells,Foretinib,21,-0.07995521091
+NK cells,IMD-0354,21,-0.06739831264
+NK cells,Midostaurin,21,-0.09175598846
+NK cells,Nilotinib,21,-0.09252921985
+NK cells,Palbociclib,21,-0.08545505934
+NK cells,Phenylbutazone,21,-0.08487251314
+NK cells,Tamatinib,21,-0.08121332835
+NK cells,Tivozanib,21,-0.08517230712
+NK cells,Trametinib,21,-0.08150463817
+NK cells,AT 7867,22,-0.09209236876
+NK cells,BAY 87-2243,22,-0.08987853708
+NK cells,BMS-265246,22,-0.07174778457
+NK cells,Ceritinib,22,-0.09690868875
+NK cells,Clemastine,22,-0.09202060661
+NK cells,Crizotinib,22,-0.09914495285
+NK cells,O-Demethylated Adapalene,22,-0.09135038433
+NK cells,PF-03814735,22,-0.0862065978
+NK cells,Riociguat,22,-0.0932485553
+NK cells,Ruxolitinib,22,-0.08543806548
+NK cells,Saracatinib,22,-0.08968383183
+NK cells,SB525334,22,-0.08912104696
+NK cells,Scriptaid,22,-0.0521178506
+NK cells,Tosedostat,22,-0.08573663251
+NK cells,Vorinostat,22,-0.0662969539
+NK cells,CEP-18770 (Delanzomib),23,0.04134025056
+NK cells,Clomipramine,23,-0.08632822132
+NK cells,Crizotinib,23,-0.1047701655
+NK cells,GLPG0634,23,-0.08228176236
+NK cells,MLN 2238,23,-0.2032977162
+NK cells,Protriptyline,23,-0.08472508814
+NK cells,Ricolinostat,23,-0.08235580786
+NK cells,Ruxolitinib,23,-0.08382487468
+NK cells,RVX-208,23,-0.08651947082
+NK cells,SB525334,23,-0.08839785652
+NK cells,SLx-2119,23,-0.08329138506
+NK cells,STK219801,23,-0.08941902849
+NK cells,TL_HRAS26,23,-0.08585329985
+NK cells,Topotecan,23,0.1642419269
+NK cells,Vandetanib,23,-0.08478176238
+NK cells,CC-401,24,-0.09001048846
+NK cells,Crizotinib,24,-0.09247120704
+NK cells,Disulfiram,24,-0.08769014385
+NK cells,GW843682X,24,-0.08819611318
+NK cells,IMD-0354,24,-0.06340848647
+NK cells,Lapatinib,24,-0.08422194573
+NK cells,LDN 193189,24,-0.08878847514
+NK cells,Nilotinib,24,-0.09167523604
+NK cells,Palbociclib,24,-0.08306148617
+NK cells,Quizartinib,24,-0.08952478727
+NK cells,Ricolinostat,24,-0.08267929742
+NK cells,Riociguat,24,-0.08547589675
+NK cells,Tamatinib,24,-0.07633446662
+NK cells,Tipifarnib,24,-0.08522797233
+NK cells,YK 4-279,24,-0.08788084076
+NK cells,BMS-265246,25,-0.08176586158
+NK cells,BMS-387032,25,-0.1021421766
+NK cells,Cabozantinib,25,-0.1004854029
+NK cells,Dactolisib,25,0.03053180137
+NK cells,Defactinib,25,-0.1007039418
+NK cells,Ganetespib (STA-9090),25,0.01715798208
+NK cells,Idelalisib,25,-0.080638084
+NK cells,IKK Inhibitor VII,25,-0.08565327423
+NK cells,Ixabepilone,25,-0.08380458366
+NK cells,Methotrexate,25,-0.1101603165
+NK cells,MK-5108,25,-0.09296962474
+NK cells,Porcn Inhibitor III,25,-0.08775092557
+NK cells,PRT-062607,25,-0.08872405417
+NK cells,Tipifarnib,25,-0.09365001988
+NK cells,Vandetanib,25,-0.09120289218
+NK cells,BI-D1870,26,-0.08708093758
+NK cells,Clomipramine,26,-0.09490400775
+NK cells,Clotrimazole,26,-0.09455519758
+NK cells,Colchicine,26,-0.09416191126
+NK cells,Dactolisib,26,0.07683594084
+NK cells,FK 866,26,-0.08851910606
+NK cells,GLPG0634,26,-0.09265909159
+NK cells,HYDROXYUREA,26,-0.1018862118
+NK cells,Idelalisib,26,-0.08770205565
+NK cells,IKK Inhibitor VII,26,-0.08814887783
+NK cells,IN1451,26,-0.1875353686
+NK cells,PD-0325901,26,-0.08472790041
+NK cells,Resminostat,26,-0.06496437494
+NK cells,RG7090,26,-0.093694983
+NK cells,TR-14035,26,-0.09523492169
+NK cells,AZD4547,27,-0.09847107117
+NK cells,Ceritinib,27,-0.07689325182
+NK cells,Chlorpheniramine,27,-0.1013847017
+NK cells,Crizotinib,27,-0.1011523966
+NK cells,Dactolisib,27,0.08295751983
+NK cells,Dasatinib,27,-0.08602603108
+NK cells,Decitabine,27,-0.1013318094
+NK cells,Doxorubicin,27,-0.01607159426
+NK cells,Mubritinib (TAK 165),27,-0.08572911603
+NK cells,Pitavastatin Calcium,27,-0.07024800099
+NK cells,RG7112,27,0.04318682971
+NK cells,Saracatinib,27,-0.09120459296
+NK cells,Scriptaid,27,-0.05202650037
+NK cells,Tacalcitol,27,-0.09443992356
+NK cells,TL_HRAS26,27,-0.09487098745
+NK cells,AZD-8330,28,-0.05992604458
+NK cells,BAY 87-2243,28,-0.06475116929
+NK cells,BI-D1870,28,-0.08169777232
+NK cells,Clomipramine,28,-0.06029396016
+NK cells,Disulfiram,28,-0.05960637212
+NK cells,Doxorubicin,28,0.03239112172
+NK cells,Idelalisib,28,-0.051761583
+NK cells,IN1451,28,-0.07022549239
+NK cells,Nefazodone,28,-0.06585632608
+NK cells,Pitavastatin Calcium,28,-0.05222253136
+NK cells,Proscillaridin A;Proscillaridin-A,28,0.005093376448
+NK cells,Quizartinib,28,-0.05497335167
+NK cells,Ruxolitinib,28,-0.05400870201
+NK cells,Tivozanib,28,-0.0556932729
+NK cells,YK 4-279,28,-0.05876427054
+NK cells,Atorvastatin,29,-0.08641407274
+NK cells,AZD-8330,29,-0.08079002468
+NK cells,AZD3514,29,-0.09131132735
+NK cells,BMS-265246,29,-0.07382080443
+NK cells,Chlorpheniramine,29,-0.08575853964
+NK cells,Clomipramine,29,-0.08568107254
+NK cells,GSK256066,29,-0.07088109689
+NK cells,Midostaurin,29,-0.09212821969
+NK cells,MK-5108,29,-0.08534278584
+NK cells,Mubritinib (TAK 165),29,-0.08327798933
+NK cells,Navitoclax,29,-0.08082497257
+NK cells,Pomalidomide,29,-0.08331566512
+NK cells,RVX-208,29,-0.08940771886
+NK cells,Tivozanib,29,-0.08337980772
+NK cells,Vanoxerine,29,-0.08739538318
+NK cells,Azacitidine,30,-0.09600254285
+NK cells,BAY 61-3606,30,-0.07296600035
+NK cells,Bosutinib,30,-0.09536735779
+NK cells,Clemastine,30,-0.09277530142
+NK cells,Clomipramine,30,-0.09442724722
+NK cells,Dactolisib,30,0.0677854877
+NK cells,HMN-214,30,-0.09030929676
+NK cells,HYDROXYUREA,30,-0.1039260274
+NK cells,IN1451,30,-0.1950479744
+NK cells,Ixabepilone,30,-0.08676928664
+NK cells,Methotrexate,30,-0.1018324266
+NK cells,Nefazodone,30,-0.1008266975
+NK cells,R428,30,-0.08954427958
+NK cells,Tosedostat,30,-0.08983220255
+NK cells,Vardenafil,30,-0.09226617132
+T cells CD4+,Alvocidib,0,0.4081555967
+T cells CD4+,CHIR-99021,0,0.07766153451
+T cells CD4+,Crizotinib,0,0.06608606453
+T cells CD4+,Dactolisib,0,0.3057082188
+T cells CD4+,Foretinib,0,0.04283169514
+T cells CD4+,Idelalisib,0,0.05953890141
+T cells CD4+,LDN 193189,0,0.04945449693
+T cells CD4+,Linagliptin,0,0.04713010247
+T cells CD4+,MLN 2238,0,0.3520536318
+T cells CD4+,O-Demethylated Adapalene,0,0.07074743743
+T cells CD4+,Oprozomib (ONX 0912),0,0.3030364538
+T cells CD4+,Palbociclib,0,0.04293416723
+T cells CD4+,Penfluridol,0,0.04908046442
+T cells CD4+,Porcn Inhibitor III,0,0.04640324038
+T cells CD4+,R428,0,0.04609130251
+T cells CD4+,BX 912,1,0.02633437292
+T cells CD4+,Clotrimazole,1,0.01769509724
+T cells CD4+,Dactolisib,1,0.3016718281
+T cells CD4+,Dasatinib,1,0.01035957997
+T cells CD4+,Doxorubicin,1,0.248837823
+T cells CD4+,Flutamide,1,0.0285127649
+T cells CD4+,Foretinib,1,0.004907869844
+T cells CD4+,Ganetespib (STA-9090),1,0.2159876215
+T cells CD4+,Isoniazid,1,0.01161104234
+T cells CD4+,MGCD-265,1,0.01186496842
+T cells CD4+,Midostaurin,1,0.0204633423
+T cells CD4+,Quizartinib,1,0.01153523666
+T cells CD4+,R428,1,0.01194366344
+T cells CD4+,Raloxifene,1,0.02908506562
+T cells CD4+,Resminostat,1,0.1068661826
+T cells CD4+,AZD4547,2,-0.007172938969
+T cells CD4+,Bosutinib,2,0.009067296461
+T cells CD4+,CHIR-99021,2,-0.02995583177
+T cells CD4+,Crizotinib,2,-0.002111635555
+T cells CD4+,Dasatinib,2,-0.01817052324
+T cells CD4+,GW843682X,2,-0.01793491676
+T cells CD4+,Idelalisib,2,0.002665006617
+T cells CD4+,IKK Inhibitor VII,2,-0.01058450129
+T cells CD4+,Ketoconazole,2,-0.03011749425
+T cells CD4+,Mometasone Furoate,2,0.1689469006
+T cells CD4+,Quizartinib,2,-0.01153536517
+T cells CD4+,RVX-208,2,-0.01789270421
+T cells CD4+,Sunitinib,2,-0.007819610145
+T cells CD4+,Tacalcitol,2,-0.01419309693
+T cells CD4+,TPCA-1,2,-0.01803828219
+T cells CD4+,AVL-292,3,-0.01774687176
+T cells CD4+,AZD4547,3,-0.01160318237
+T cells CD4+,BMS-265246,3,-0.01426623393
+T cells CD4+,Bosutinib,3,0.006582946207
+T cells CD4+,Flutamide,3,-0.003841898548
+T cells CD4+,GLPG0634,3,-0.01586287715
+T cells CD4+,GO-6976,3,-0.02408710276
+T cells CD4+,GSK-1070916,3,-0.01257729
+T cells CD4+,Isoniazid,3,-0.01312842346
+T cells CD4+,Masitinib,3,-0.01451076479
+T cells CD4+,Nilotinib,3,-0.01085212605
+T cells CD4+,Penfluridol,3,-0.01366425853
+T cells CD4+,Perhexiline,3,-0.02769198804
+T cells CD4+,Tamatinib,3,-0.0234165681
+T cells CD4+,Trametinib,3,-0.01655371548
+T cells CD4+,BMS-536924,4,-0.01358552415
+T cells CD4+,Cabozantinib,4,-0.004155308065
+T cells CD4+,CC-401,4,-0.01006425959
+T cells CD4+,CGP 60474,4,0.2210459705
+T cells CD4+,Colchicine,4,0.01672032604
+T cells CD4+,Colforsin,4,-0.001728061207
+T cells CD4+,I-BET151,4,0.04427744472
+T cells CD4+,Idelalisib,4,0.01413237131
+T cells CD4+,Isoniazid,4,0.001707544779
+T cells CD4+,MGCD-265,4,-0.0002950361316
+T cells CD4+,Mubritinib (TAK 165),4,-0.01203082155
+T cells CD4+,Prednisolone,4,0.1748448842
+T cells CD4+,SLx-2119,4,0.01255926055
+T cells CD4+,Tivantinib,4,-0.005301053567
+T cells CD4+,Tivozanib,4,2.577763737e-05
+T cells CD4+,Azacitidine,5,-0.009083698732
+T cells CD4+,Cabozantinib,5,-0.02063727397
+T cells CD4+,Dasatinib,5,-0.01744077395
+T cells CD4+,I-BET151,5,0.02974913154
+T cells CD4+,Imatinib,5,-0.009013026534
+T cells CD4+,Lapatinib,5,-0.01302048172
+T cells CD4+,Masitinib,5,-0.01179340168
+T cells CD4+,O-Demethylated Adapalene,5,0.02518412228
+T cells CD4+,Ruxolitinib,5,-0.01542189344
+T cells CD4+,Selumetinib,5,-0.009603924986
+T cells CD4+,Sunitinib,5,-0.008816693374
+T cells CD4+,Tacalcitol,5,-0.01625870226
+T cells CD4+,Tamatinib,5,-0.01964261762
+T cells CD4+,Tivozanib,5,-0.01170463958
+T cells CD4+,Vardenafil,5,-0.008101600206
+T cells CD4+,Bosutinib,6,0.06010547495
+T cells CD4+,Buspirone,6,0.04216874829
+T cells CD4+,Canertinib,6,0.09172927977
+T cells CD4+,CEP-18770 (Delanzomib),6,0.3290391579
+T cells CD4+,CGP 60474,6,0.3672020853
+T cells CD4+,GSK256066,6,0.05142888622
+T cells CD4+,IMD-0354,6,0.1071009944
+T cells CD4+,MGCD-265,6,0.04080348639
+T cells CD4+,Midostaurin,6,0.05401216365
+T cells CD4+,Mubritinib (TAK 165),6,0.04340530202
+T cells CD4+,PF-03814735,6,0.03958219003
+T cells CD4+,Porcn Inhibitor III,6,0.03893943959
+T cells CD4+,Tamatinib,6,0.03468020356
+T cells CD4+,TGX 221,6,0.03332504302
+T cells CD4+,Tivozanib,6,0.03876014935
+T cells CD4+,Cabozantinib,7,0.05602838445
+T cells CD4+,CEP-37440,7,0.05792847017
+T cells CD4+,CGM-097,7,0.2955398919
+T cells CD4+,Foretinib,7,0.04830556933
+T cells CD4+,GO-6976,7,0.06143183644
+T cells CD4+,HMN-214,7,0.06049444845
+T cells CD4+,IN1451,7,0.1547770256
+T cells CD4+,Oprozomib (ONX 0912),7,0.3340303264
+T cells CD4+,OSI-930,7,0.06544668696
+T cells CD4+,Pitavastatin Calcium,7,0.07445048264
+T cells CD4+,Protriptyline,7,0.05468843067
+T cells CD4+,Ricolinostat,7,0.04650253896
+T cells CD4+,RVX-208,7,0.05682159486
+T cells CD4+,Tipifarnib,7,0.05258417074
+T cells CD4+,Vanoxerine,7,0.07727397534
+T cells CD4+,CEP-18770 (Delanzomib),8,0.3076257311
+T cells CD4+,CEP-37440,8,0.06694259782
+T cells CD4+,Dovitinib,8,0.1207159052
+T cells CD4+,K-02288,8,0.05955152457
+T cells CD4+,Oprozomib (ONX 0912),8,0.30520652
+T cells CD4+,Penfluridol,8,0.06437733985
+T cells CD4+,Pitavastatin Calcium,8,0.06549936903
+T cells CD4+,Prednisolone,8,0.2431344602
+T cells CD4+,Proscillaridin A;Proscillaridin-A,8,0.1742794601
+T cells CD4+,Protriptyline,8,0.05988702518
+T cells CD4+,PRT-062607,8,0.05142647631
+T cells CD4+,Resminostat,8,0.157145586
+T cells CD4+,RN-486,8,0.05789699171
+T cells CD4+,Tipifarnib,8,0.05554889299
+T cells CD4+,TL_HRAS26,8,0.1363133153
+T cells CD4+,5-(9-Isopropyl-8-methyl-2-morpholino-9H-purin-6-yl)pyrimidin-2-amine,9,-0.006233912974
+T cells CD4+,Alogliptin,9,0.008631754414
+T cells CD4+,AVL-292,9,0.01072515828
+T cells CD4+,AZD3514,9,0.0138452215
+T cells CD4+,BX 912,9,0.02353534041
+T cells CD4+,CGM-097,9,0.1550969625
+T cells CD4+,CHIR-99021,9,0.03674765391
+T cells CD4+,HMN-214,9,0.005610289673
+T cells CD4+,Idelalisib,9,0.031260354
+T cells CD4+,Lamivudine,9,0.02876478412
+T cells CD4+,Phenylbutazone,9,0.00874338788
+T cells CD4+,Protriptyline,9,0.009442569456
+T cells CD4+,R428,9,0.009556930109
+T cells CD4+,Raloxifene,9,-0.003009951063
+T cells CD4+,Sgc-cbp30,9,0.005806256108
+T cells CD4+,Amiodarone,10,0.03240297714
+T cells CD4+,AZD3514,10,0.04054729794
+T cells CD4+,BAY 87-2243,10,0.05014232827
+T cells CD4+,BMS-265246,10,0.06023153615
+T cells CD4+,CGM-097,10,0.2369493249
+T cells CD4+,Clemastine,10,0.01653210983
+T cells CD4+,Dasatinib,10,0.008442928017
+T cells CD4+,Dovitinib,10,0.09070742825
+T cells CD4+,Flutamide,10,0.02828941832
+T cells CD4+,Navitoclax,10,0.03551872091
+T cells CD4+,Penfluridol,10,0.03651620487
+T cells CD4+,Protriptyline,10,0.03420890072
+T cells CD4+,TGX 221,10,0.02049013473
+T cells CD4+,Tivantinib,10,0.008769092892
+T cells CD4+,UNII-BXU45ZH6LI,10,0.2268078269
+T cells CD4+,5-(9-Isopropyl-8-methyl-2-morpholino-9H-purin-6-yl)pyrimidin-2-amine,11,-0.04682179171
+T cells CD4+,AZD3514,11,-0.01805725723
+T cells CD4+,BAY 61-3606,11,-0.002596814031
+T cells CD4+,Colforsin,11,-0.01171194036
+T cells CD4+,Crizotinib,11,-0.008258274022
+T cells CD4+,Idelalisib,11,-0.001672804843
+T cells CD4+,Midostaurin,11,-0.008496890912
+T cells CD4+,OSI-930,11,-0.01020028467
+T cells CD4+,Pomalidomide,11,0.01043457927
+T cells CD4+,PRT-062607,11,-0.01988260462
+T cells CD4+,Ricolinostat,11,-0.02131263443
+T cells CD4+,SB525334,11,-0.02752372262
+T cells CD4+,STK219801,11,-0.01354697098
+T cells CD4+,Topotecan,11,-0.03076460301
+T cells CD4+,Vandetanib,11,-0.013006191
+T cells CD4+,ABT-199 (GDC-0199),12,-0.01265365707
+T cells CD4+,AZD4547,12,-0.008538094977
+T cells CD4+,BMS-265246,12,-0.009056190946
+T cells CD4+,CEP-37440,12,-0.01815141716
+T cells CD4+,CGP 60474,12,0.2067671752
+T cells CD4+,Dactolisib,12,0.2234057591
+T cells CD4+,Masitinib,12,-0.01183772885
+T cells CD4+,Oxybenzone,12,-0.009899967196
+T cells CD4+,Pomalidomide,12,0.0195889236
+T cells CD4+,Protriptyline,12,-0.0100302694
+T cells CD4+,Resminostat,12,0.07068800966
+T cells CD4+,RN-486,12,-0.01066609389
+T cells CD4+,SCH-58261,12,-0.01281290826
+T cells CD4+,Tamatinib,12,-0.02479223165
+T cells CD4+,Vandetanib,12,-0.01273536706
+T cells CD4+,Azacitidine,13,-0.01398512467
+T cells CD4+,BMS-387032,13,0.1011555427
+T cells CD4+,CEP-37440,13,-0.02404074795
+T cells CD4+,Crizotinib,13,-0.008232791262
+T cells CD4+,Decitabine,13,-0.01047029501
+T cells CD4+,Isoniazid,13,-0.01356749345
+T cells CD4+,Ixabepilone,13,0.05493888427
+T cells CD4+,MLN 2238,13,0.3144792429
+T cells CD4+,Mubritinib (TAK 165),13,-0.02984604904
+T cells CD4+,Nilotinib,13,-0.01111161831
+T cells CD4+,Porcn Inhibitor III,13,-0.04223361627
+T cells CD4+,RVX-208,13,-0.02220942293
+T cells CD4+,Scriptaid,13,0.06057327572
+T cells CD4+,Tamatinib,13,-0.02236126802
+T cells CD4+,Tipifarnib,13,-0.01854159884
+T cells CD4+,Azacitidine,14,-0.009296892624
+T cells CD4+,BMS-777607,14,-0.01217272846
+T cells CD4+,Bosutinib,14,0.009003573957
+T cells CD4+,Buspirone,14,-0.007328193444
+T cells CD4+,CC-401,14,-0.01772507928
+T cells CD4+,Crizotinib,14,-0.004046869987
+T cells CD4+,GO-6976,14,-0.01921380559
+T cells CD4+,HMN-214,14,-0.02026078039
+T cells CD4+,HYDROXYUREA,14,-0.001122080019
+T cells CD4+,OSI-930,14,-0.005318009403
+T cells CD4+,Sunitinib,14,-0.007672088572
+T cells CD4+,Tosedostat,14,-0.01589579119
+T cells CD4+,Vandetanib,14,-0.009143532503
+T cells CD4+,Vardenafil,14,-0.007851394417
+T cells CD4+,Vorinostat,14,0.04621079148
+T cells CD4+,Atorvastatin,15,-0.007949680143
+T cells CD4+,AZD3514,15,-0.01329005433
+T cells CD4+,Cabozantinib,15,-0.02096487072
+T cells CD4+,CC-401,15,-0.01636717025
+T cells CD4+,Ceritinib,15,-0.0132327855
+T cells CD4+,Colchicine,15,0.01208757675
+T cells CD4+,Flutamide,15,-0.0008368470782
+T cells CD4+,Lapatinib,15,-0.009524312585
+T cells CD4+,Linagliptin,15,-0.00944089083
+T cells CD4+,Mubritinib (TAK 165),15,-0.0263105655
+T cells CD4+,PF-03814735,15,-0.01184041778
+T cells CD4+,Porcn Inhibitor III,15,-0.0360186713
+T cells CD4+,Ricolinostat,15,-0.01636276539
+T cells CD4+,RN-486,15,-0.009322121791
+T cells CD4+,TGX 221,15,-0.01694037665
+T cells CD4+,Alogliptin,16,-0.01456243829
+T cells CD4+,AZD-8330,16,-0.017240947
+T cells CD4+,BMS-777607,16,-0.01623129601
+T cells CD4+,Cabozantinib,16,-0.02174413566
+T cells CD4+,CGP 60474,16,0.208816493
+T cells CD4+,Clomipramine,16,-0.0119574002
+T cells CD4+,Dovitinib,16,0.02607211478
+T cells CD4+,Idelalisib,16,-0.001865185986
+T cells CD4+,Linagliptin,16,-0.01274632612
+T cells CD4+,Nilotinib,16,-0.01132633317
+T cells CD4+,PF-04691502,16,-0.02631866183
+T cells CD4+,Resminostat,16,0.07076579791
+T cells CD4+,Sunitinib,16,-0.01217850356
+T cells CD4+,TPCA-1,16,-0.02103522793
+T cells CD4+,TR-14035,16,-0.01033420553
+T cells CD4+,BMS-387032,17,0.1067745399
+T cells CD4+,BMS-536924,17,-0.02527717173
+T cells CD4+,Cabozantinib,17,-0.02534430951
+T cells CD4+,Decitabine,17,-0.01010050117
+T cells CD4+,Desloratadine,17,-0.01327909694
+T cells CD4+,Disulfiram,17,0.1550473143
+T cells CD4+,HMN-214,17,-0.02591486823
+T cells CD4+,Idelalisib,17,-0.007603578654
+T cells CD4+,Methotrexate,17,-0.01430489744
+T cells CD4+,Mubritinib (TAK 165),17,-0.03105756085
+T cells CD4+,PD-0325901,17,-0.03858294434
+T cells CD4+,Perhexiline,17,-0.02755565426
+T cells CD4+,R428,17,-0.02181965211
+T cells CD4+,TL_HRAS26,17,0.02077150645
+T cells CD4+,Vorinostat,17,0.03686772691
+T cells CD4+,ABT-199 (GDC-0199),18,-0.012666061
+T cells CD4+,AZD3514,18,-0.01466600471
+T cells CD4+,BAY 87-2243,18,-0.01915286368
+T cells CD4+,Clemastine,18,-0.01135649355
+T cells CD4+,Flutamide,18,-0.005080531588
+T cells CD4+,Imatinib,18,-0.01184613331
+T cells CD4+,K-02288,18,-0.01575370864
+T cells CD4+,LY2090314,18,0.04149849133
+T cells CD4+,Masitinib,18,-0.01423053107
+T cells CD4+,MGCD-265,18,-0.0130885686
+T cells CD4+,Mubritinib (TAK 165),18,-0.02901267947
+T cells CD4+,Tamatinib,18,-0.02355254635
+T cells CD4+,TGX 221,18,-0.02004364148
+T cells CD4+,Trametinib,18,-0.01681115427
+T cells CD4+,Vandetanib,18,-0.01238562686
+T cells CD4+,ABT737,19,0.02982136896
+T cells CD4+,AT13387,19,0.1315960959
+T cells CD4+,AVL-292,19,0.00381199863
+T cells CD4+,BAY 87-2243,19,0.01225597343
+T cells CD4+,BMS-265246,19,0.01788246795
+T cells CD4+,Buspirone,19,0.008760057133
+T cells CD4+,Crizotinib,19,0.02069277719
+T cells CD4+,Disulfiram,19,0.1852210459
+T cells CD4+,Lapatinib,19,0.00622538193
+T cells CD4+,OSI-930,19,0.01224637871
+T cells CD4+,R428,19,0.003970952271
+T cells CD4+,RG7112,19,0.2221498873
+T cells CD4+,Ricolinostat,19,0.003663474492
+T cells CD4+,Sunitinib,19,0.01177051432
+T cells CD4+,YK 4-279,19,0.005258027007
+T cells CD4+,5-(9-Isopropyl-8-methyl-2-morpholino-9H-purin-6-yl)pyrimidin-2-amine,20,-0.01154468443
+T cells CD4+,AVL-292,20,0.007238799496
+T cells CD4+,BMS-265246,20,0.02067725035
+T cells CD4+,BMS-777607,20,0.005506286644
+T cells CD4+,CGM-097,20,0.1296573924
+T cells CD4+,Foretinib,20,-0.001310060632
+T cells CD4+,Isoniazid,20,0.007762552165
+T cells CD4+,LY2090314,20,0.09173443081
+T cells CD4+,OSI-930,20,0.01217031401
+T cells CD4+,Quizartinib,20,0.007099146777
+T cells CD4+,Saracatinib,20,0.001239027329
+T cells CD4+,Tamatinib,20,0.001550628937
+T cells CD4+,TGX 221,20,0.00207786461
+T cells CD4+,Tipifarnib,20,0.004763529983
+T cells CD4+,TPCA-1,20,-0.002191241674
+T cells CD4+,AZD3514,21,-0.004117092735
+T cells CD4+,FK 866,21,-0.002487549749
+T cells CD4+,I-BET151,21,0.03880043373
+T cells CD4+,Idelalisib,21,0.01538105455
+T cells CD4+,Navitoclax,21,-0.003172610683
+T cells CD4+,Palbociclib,21,-0.002774399971
+T cells CD4+,PD-0325901,21,-0.02128912014
+T cells CD4+,Porcn Inhibitor III,21,-0.03061123622
+T cells CD4+,Prednisolone,21,0.1885870744
+T cells CD4+,R428,21,-0.008436326671
+T cells CD4+,Resminostat,21,0.08009550979
+T cells CD4+,Sgc-cbp30,21,-0.009376490951
+T cells CD4+,Tacalcitol,21,-0.008106789057
+T cells CD4+,Tipifarnib,21,-0.009029832898
+T cells CD4+,Trametinib,21,-0.005686428208
+T cells CD4+,BAY 61-3606,22,0.06940294654
+T cells CD4+,CHIR-99021,22,0.07286632452
+T cells CD4+,Dasatinib,22,0.04279223158
+T cells CD4+,Decitabine,22,0.04790658523
+T cells CD4+,Defactinib,22,0.03655412554
+T cells CD4+,Dovitinib,22,0.09759927939
+T cells CD4+,LDN 193189,22,0.03941794371
+T cells CD4+,MGCD-265,22,0.04045500373
+T cells CD4+,Oprozomib (ONX 0912),22,0.3187819486
+T cells CD4+,Perhexiline,22,0.02786053884
+T cells CD4+,Resminostat,22,0.1408956553
+T cells CD4+,Ricolinostat,22,0.03492662311
+T cells CD4+,Sgc-cbp30,22,0.03503278461
+T cells CD4+,Tacalcitol,22,0.03273344095
+T cells CD4+,Tivozanib,22,0.03906159369
+T cells CD4+,Alvocidib,23,0.2615134995
+T cells CD4+,AMD-070 (hydrochloride),23,-0.01948926814
+T cells CD4+,AVL-292,23,-0.005557939638
+T cells CD4+,Azacitidine,23,-0.008858474321
+T cells CD4+,Bosutinib,23,-0.009813085001
+T cells CD4+,CC-401,23,-0.02031909922
+T cells CD4+,CHIR-99021,23,-0.008527807539
+T cells CD4+,Colchicine,23,-0.002778523936
+T cells CD4+,HMN-214,23,-0.007386876956
+T cells CD4+,Idelalisib,23,0.003113849743
+T cells CD4+,Lapatinib,23,-0.004006794402
+T cells CD4+,Methotrexate,23,0.001531990618
+T cells CD4+,MGCD-265,23,-0.009000342031
+T cells CD4+,Topotecan,23,-0.02635171792
+T cells CD4+,TR-14035,23,-0.005862424291
+T cells CD4+,Alvocidib,24,0.2562619149
+T cells CD4+,Azacitidine,24,0.004060405675
+T cells CD4+,BAY 87-2243,24,-0.007251007321
+T cells CD4+,BX 912,24,-0.006409274001
+T cells CD4+,HYDROXYUREA,24,9.058691679e-05
+T cells CD4+,IKK Inhibitor VII,24,-0.007989582993
+T cells CD4+,Midostaurin,24,-0.01137159948
+T cells CD4+,Nefazodone,24,0.0009051956164
+T cells CD4+,Penfluridol,24,0.005250608399
+T cells CD4+,PF-03814735,24,-0.01111039318
+T cells CD4+,Pitavastatin Calcium,24,0.01963610053
+T cells CD4+,Porcn Inhibitor III,24,-0.002966738259
+T cells CD4+,Riociguat,24,0.006344247576
+T cells CD4+,SCH-58261,24,-0.003488908903
+T cells CD4+,Vandetanib,24,-0.001566608619
+T cells CD4+,BX 912,25,0.05852589464
+T cells CD4+,Cabozantinib,25,0.0371896794
+T cells CD4+,Canertinib,25,0.09988375432
+T cells CD4+,CEP-18770 (Delanzomib),25,0.3314206872
+T cells CD4+,HMN-214,25,0.04299410127
+T cells CD4+,Ixabepilone,25,0.1390986897
+T cells CD4+,Lamivudine,25,0.06414590236
+T cells CD4+,Lapatinib,25,0.04527665803
+T cells CD4+,Masitinib,25,0.04184750533
+T cells CD4+,MLN 2238,25,0.372963368
+T cells CD4+,Mubritinib (TAK 165),25,0.0402098288
+T cells CD4+,RG7090,25,0.0345679245
+T cells CD4+,Saracatinib,25,0.03393602338
+T cells CD4+,Sgc-cbp30,25,0.03402458705
+T cells CD4+,Topotecan,25,0.0308879646
+T cells CD4+,Alogliptin,26,-0.00471796998
+T cells CD4+,AZD3514,26,-0.005074957617
+T cells CD4+,BMS-536924,26,-0.01305150968
+T cells CD4+,Buspirone,26,-0.002140176078
+T cells CD4+,Chlorpheniramine,26,-0.003785866926
+T cells CD4+,Clomipramine,26,-0.003374330318
+T cells CD4+,I-BET151,26,0.04337743318
+T cells CD4+,Lamivudine,26,0.006527165362
+T cells CD4+,Methotrexate,26,0.0002402613899
+T cells CD4+,MGCD-265,26,-0.003161294799
+T cells CD4+,MK-5108,26,-0.001104884239
+T cells CD4+,OSI-930,26,0.0008650356174
+T cells CD4+,Palbociclib,26,-0.002953466532
+T cells CD4+,Porcn Inhibitor III,26,-0.03280383898
+T cells CD4+,Vandetanib,26,-0.002552331548
+T cells CD4+,AT13387,27,0.2037636116
+T cells CD4+,AVL-292,27,0.0397285306
+T cells CD4+,BI-D1870,27,0.0375971242
+T cells CD4+,BMS-387032,27,0.2781324605
+T cells CD4+,Cabozantinib,27,0.03529488068
+T cells CD4+,Dactolisib,27,0.3411754355
+T cells CD4+,Dovitinib,27,0.112867235
+T cells CD4+,I-BET151,27,0.1176841785
+T cells CD4+,IN1451,27,0.1437388323
+T cells CD4+,Ketoconazole,27,0.03598444964
+T cells CD4+,Lamivudine,27,0.05917012918
+T cells CD4+,Methotrexate,27,0.05302615737
+T cells CD4+,RG7112,27,0.2477975445
+T cells CD4+,Selumetinib,27,0.04795153687
+T cells CD4+,Tacalcitol,27,0.03578608707
+T cells CD4+,BMS-387032,28,0.2577889743
+T cells CD4+,Buspirone,28,0.01171928753
+T cells CD4+,Canertinib,28,0.06532946206
+T cells CD4+,CC-401,28,0.005719826032
+T cells CD4+,CEP-37440,28,0.007647762601
+T cells CD4+,Clomipramine,28,0.01200034029
+T cells CD4+,Colchicine,28,0.04305592465
+T cells CD4+,Ganetespib (STA-9090),28,0.2196782133
+T cells CD4+,Penfluridol,28,0.01137853054
+T cells CD4+,Porcn Inhibitor III,28,-0.005895820936
+T cells CD4+,R428,28,0.009098225986
+T cells CD4+,Scriptaid,28,0.09466895837
+T cells CD4+,Tacalcitol,28,0.0061714181
+T cells CD4+,Tipifarnib,28,0.007217999767
+T cells CD4+,Vorinostat,28,0.08651015141
+T cells CD4+,Alogliptin,29,-0.01604603658
+T cells CD4+,Amiodarone,29,-0.01896939711
+T cells CD4+,BX 912,29,-0.009020064731
+T cells CD4+,Decitabine,29,-0.01136892114
+T cells CD4+,Desloratadine,29,-0.01505186647
+T cells CD4+,K-02288,29,-0.01899857036
+T cells CD4+,Masitinib,29,-0.01811088808
+T cells CD4+,O-Demethylated Adapalene,29,0.01365626232
+T cells CD4+,Pomalidomide,29,0.01148041075
+T cells CD4+,Protriptyline,29,-0.01484103996
+T cells CD4+,R428,29,-0.02323994767
+T cells CD4+,Riociguat,29,-0.02660007032
+T cells CD4+,STK219801,29,-0.01469675441
+T cells CD4+,Tamatinib,29,-0.02422576498
+T cells CD4+,TPCA-1,29,-0.02332375638
+T cells CD4+,Alogliptin,30,0.005873232044
+T cells CD4+,AZD-8330,30,0.005733570177
+T cells CD4+,BAY 87-2243,30,0.01623454515
+T cells CD4+,CGM-097,30,0.1343332846
+T cells CD4+,Clemastine,30,0.008777168735
+T cells CD4+,Dasatinib,30,0.009624718462
+T cells CD4+,LY2090314,30,0.106025251
+T cells CD4+,Masitinib,30,0.006283014602
+T cells CD4+,MGCD-265,30,0.007993155252
+T cells CD4+,Resminostat,30,0.1005609366
+T cells CD4+,RN-486,30,0.00659329124
+T cells CD4+,SB525334,30,-0.001772588214
+T cells CD4+,TIE2 Kinase Inhibitor,30,0.008291305991
+T cells CD4+,TPCA-1,30,0.002198199338
+T cells CD4+,Vandetanib,30,0.008864655648
+T cells CD8+,CHIR-99021,0,0.06690720145
+T cells CD8+,Crizotinib,0,0.05768716714
+T cells CD8+,Dactolisib,0,0.07687494002
+T cells CD8+,Foretinib,0,0.03584578735
+T cells CD8+,Idelalisib,0,0.03464737842
+T cells CD8+,LDN 193189,0,0.04263427138
+T cells CD8+,Linagliptin,0,0.04013915883
+T cells CD8+,MLN 2238,0,0.206759656
+T cells CD8+,O-Demethylated Adapalene,0,0.03718354245
+T cells CD8+,Palbociclib,0,0.04859930298
+T cells CD8+,Penfluridol,0,0.03493555668
+T cells CD8+,Porcn Inhibitor III,0,0.06290923708
+T cells CD8+,R428,0,0.1265884096
+T cells CD8+,5-(9-Isopropyl-8-methyl-2-morpholino-9H-purin-6-yl)pyrimidin-2-amine,1,0.04438940711
+T cells CD8+,Atorvastatin,1,0.03042988601
+T cells CD8+,Ceritinib,1,0.04504684914
+T cells CD8+,Clomipramine,1,0.03956441336
+T cells CD8+,FK 866,1,0.04535378077
+T cells CD8+,Foretinib,1,0.03202916689
+T cells CD8+,HYDROXYUREA,1,0.04475115754
+T cells CD8+,Midostaurin,1,0.04494023891
+T cells CD8+,Mometasone Furoate,1,0.08170753749
+T cells CD8+,Mubritinib (TAK 165),1,0.05317616739
+T cells CD8+,Nilotinib,1,0.03761876386
+T cells CD8+,Oxybenzone,1,0.1322715729
+T cells CD8+,Ricolinostat,1,0.06914244447
+T cells CD8+,TGX 221,1,0.03751577831
+T cells CD8+,Tipifarnib,1,0.04331922006
+T cells CD8+,BAY 87-2243,2,0.1015190502
+T cells CD8+,Clotrimazole,2,0.07316639258
+T cells CD8+,Colchicine,2,0.06765360598
+T cells CD8+,Decitabine,2,0.0579593521
+T cells CD8+,Desloratadine,2,0.05790963294
+T cells CD8+,Foretinib,2,0.0493095914
+T cells CD8+,GLPG0634,2,0.05779714256
+T cells CD8+,K-02288,2,0.04783570037
+T cells CD8+,Penfluridol,2,0.04795426171
+T cells CD8+,RG7090,2,0.09130976654
+T cells CD8+,Ricolinostat,2,0.08497278215
+T cells CD8+,Tacalcitol,2,0.05612613376
+T cells CD8+,TPCA-1,2,0.07348104116
+T cells CD8+,Trametinib,2,0.07092531048
+T cells CD8+,Vardenafil,2,0.05075174014
+T cells CD8+,5-(9-Isopropyl-8-methyl-2-morpholino-9H-purin-6-yl)pyrimidin-2-amine,3,0.0463279788
+T cells CD8+,Amiodarone,3,0.05531017797
+T cells CD8+,Azacitidine,3,0.0748689633
+T cells CD8+,AZD-8330,3,0.06526841672
+T cells CD8+,AZD4547,3,0.04411906527
+T cells CD8+,BMS-536924,3,0.06976371242
+T cells CD8+,Ganetespib (STA-9090),3,0.1293900818
+T cells CD8+,IMD-0354,3,0.1094888254
+T cells CD8+,Mubritinib (TAK 165),3,0.05728184835
+T cells CD8+,Porcn Inhibitor III,3,0.06353866321
+T cells CD8+,SLx-2119,3,0.0561915493
+T cells CD8+,TGX 221,3,0.04122834976
+T cells CD8+,UNII-BXU45ZH6LI,3,0.1699782146
+T cells CD8+,Vanoxerine,3,0.05508524203
+T cells CD8+,Vardenafil,3,0.03684844786
+T cells CD8+,5-(9-Isopropyl-8-methyl-2-morpholino-9H-purin-6-yl)pyrimidin-2-amine,4,0.05633338755
+T cells CD8+,AMD-070 (hydrochloride),4,0.0563625994
+T cells CD8+,AT 7867,4,0.06893971342
+T cells CD8+,BX 912,4,0.04277829577
+T cells CD8+,Clomipramine,4,0.05113032538
+T cells CD8+,Dactolisib,4,0.08482879174
+T cells CD8+,Dovitinib,4,0.04272170686
+T cells CD8+,Ketoconazole,4,0.115436567
+T cells CD8+,Methotrexate,4,0.0432039027
+T cells CD8+,Midostaurin,4,0.05143401728
+T cells CD8+,Nefazodone,4,0.05531942654
+T cells CD8+,Nilotinib,4,0.04875331991
+T cells CD8+,O-Demethylated Adapalene,4,0.04444028216
+T cells CD8+,SB525334,4,0.0659945552
+T cells CD8+,Tosedostat,4,0.05949426856
+T cells CD8+,Amiodarone,5,0.06530620571
+T cells CD8+,BI-D1870,5,0.05901018593
+T cells CD8+,BMS-777607,5,0.04627018788
+T cells CD8+,CGM-097,5,0.145927045
+T cells CD8+,Chlorpheniramine,5,0.05904393011
+T cells CD8+,Clomipramine,5,0.05458471495
+T cells CD8+,Dasatinib,5,0.05458811753
+T cells CD8+,Ixabepilone,5,0.05189321387
+T cells CD8+,Methotrexate,5,0.04733320458
+T cells CD8+,Midostaurin,5,0.05379129678
+T cells CD8+,Protriptyline,5,0.04920048659
+T cells CD8+,Ricolinostat,5,0.07621874067
+T cells CD8+,SB525334,5,0.07208939944
+T cells CD8+,TGX 221,5,0.05072648549
+T cells CD8+,TR-14035,5,0.08238371929
+T cells CD8+,Alogliptin,6,0.03171667748
+T cells CD8+,BMS-387032,6,0.1890716127
+T cells CD8+,Canertinib,6,0.03490645156
+T cells CD8+,CEP-37440,6,0.08393977365
+T cells CD8+,Clotrimazole,6,0.05389639006
+T cells CD8+,Decitabine,6,0.03717779605
+T cells CD8+,Defactinib,6,0.04850137987
+T cells CD8+,Dovitinib,6,0.03120454039
+T cells CD8+,HYDROXYUREA,6,0.03931335422
+T cells CD8+,OSI-930,6,0.0441148175
+T cells CD8+,Porcn Inhibitor III,6,0.0569092216
+T cells CD8+,Saracatinib,6,0.07470934016
+T cells CD8+,SCH-58261,6,0.1050458869
+T cells CD8+,STK219801,6,0.03831180674
+T cells CD8+,TIE2 Kinase Inhibitor,6,0.03669794455
+T cells CD8+,AT13387,7,0.153010788
+T cells CD8+,AZD4547,7,0.05729181103
+T cells CD8+,Bosutinib,7,0.0533627911
+T cells CD8+,Buspirone,7,0.06771984166
+T cells CD8+,CEP-18770 (Delanzomib),7,0.2380245063
+T cells CD8+,Chlorpheniramine,7,0.06377595874
+T cells CD8+,Clomipramine,7,0.05711776101
+T cells CD8+,Colchicine,7,0.07037061262
+T cells CD8+,Doxorubicin,7,0.06732527987
+T cells CD8+,Methotrexate,7,0.04928997984
+T cells CD8+,Penfluridol,7,0.04972969435
+T cells CD8+,Pomalidomide,7,0.05652469094
+T cells CD8+,Prednisolone,7,0.08398317906
+T cells CD8+,RG7090,7,0.091905767
+T cells CD8+,Vardenafil,7,0.05121166013
+T cells CD8+,CGM-097,8,0.16658842
+T cells CD8+,Disulfiram,8,0.09532015917
+T cells CD8+,FK 866,8,0.06764553761
+T cells CD8+,Foretinib,8,0.05439584112
+T cells CD8+,IN1451,8,0.3191285318
+T cells CD8+,Ketoconazole,8,0.1252675083
+T cells CD8+,PD-0325901,8,0.05571020618
+T cells CD8+,Pitavastatin Calcium,8,0.0714731246
+T cells CD8+,Prednisolone,8,0.08749769781
+T cells CD8+,Quizartinib,8,0.06023971095
+T cells CD8+,Saracatinib,8,0.1053365701
+T cells CD8+,SCH-58261,8,0.1471130194
+T cells CD8+,SLx-2119,8,0.07881650708
+T cells CD8+,Tipifarnib,8,0.06710880239
+T cells CD8+,Tivantinib,8,0.1366069456
+T cells CD8+,AZ628,9,0.08691021115
+T cells CD8+,Cabozantinib,9,0.07394016973
+T cells CD8+,CEP-18770 (Delanzomib),9,0.2606428152
+T cells CD8+,CGM-097,9,0.1572130113
+T cells CD8+,Colchicine,9,0.07469263396
+T cells CD8+,Desloratadine,9,0.05960106033
+T cells CD8+,FK 866,9,0.0636839991
+T cells CD8+,Ganetespib (STA-9090),9,0.1759719048
+T cells CD8+,HMN-214,9,0.05184354802
+T cells CD8+,MLN 2238,9,0.26025899
+T cells CD8+,Mubritinib (TAK 165),9,0.06511777228
+T cells CD8+,Perhexiline,9,0.06790544677
+T cells CD8+,R428,9,0.1490000324
+T cells CD8+,Sgc-cbp30,9,0.05547984069
+T cells CD8+,TR-14035,9,0.08969302136
+T cells CD8+,AZD3514,10,0.03683906522
+T cells CD8+,Bosutinib,10,0.03619281263
+T cells CD8+,Cabozantinib,10,0.05335859663
+T cells CD8+,Canertinib,10,0.03427915878
+T cells CD8+,Clomipramine,10,0.03845618075
+T cells CD8+,Crizotinib,10,0.03969294929
+T cells CD8+,Dactolisib,10,0.06778714722
+T cells CD8+,Disulfiram,10,0.06650378642
+T cells CD8+,IMD-0354,10,0.1114185335
+T cells CD8+,Lapatinib,10,0.03643810116
+T cells CD8+,MLN 2238,10,0.2021632233
+T cells CD8+,Ruxolitinib,10,0.03594780505
+T cells CD8+,SB525334,10,0.06591811877
+T cells CD8+,Tipifarnib,10,0.04197662545
+T cells CD8+,TL_HRAS26,10,0.03097833983
+T cells CD8+,5-(9-Isopropyl-8-methyl-2-morpholino-9H-purin-6-yl)pyrimidin-2-amine,11,0.06224659865
+T cells CD8+,Atorvastatin,11,0.0505042203
+T cells CD8+,BAY 87-2243,11,0.1028944641
+T cells CD8+,Bosutinib,11,0.05473477516
+T cells CD8+,BX 912,11,0.05039854353
+T cells CD8+,CGM-097,11,0.1590034412
+T cells CD8+,Imatinib,11,0.08005706738
+T cells CD8+,IN1451,11,0.3329080829
+T cells CD8+,Nefazodone,11,0.06721543517
+T cells CD8+,Perhexiline,11,0.064608504
+T cells CD8+,PRT-062607,11,0.06464891988
+T cells CD8+,RG7112,11,0.07186057261
+T cells CD8+,Ruxolitinib,11,0.0605423126
+T cells CD8+,SCH-58261,11,0.1456932729
+T cells CD8+,Sgc-cbp30,11,0.05970016401
+T cells CD8+,Atorvastatin,12,0.04828207868
+T cells CD8+,CEP-37440,12,0.1021864384
+T cells CD8+,Dasatinib,12,0.05898488743
+T cells CD8+,Disulfiram,12,0.08768573255
+T cells CD8+,FK 866,12,0.06203345556
+T cells CD8+,Ganetespib (STA-9090),12,0.1440570772
+T cells CD8+,I-BET151,12,0.07515902596
+T cells CD8+,Imatinib,12,0.077012558
+T cells CD8+,Lapatinib,12,0.05838822676
+T cells CD8+,LDN 193189,12,0.05646069312
+T cells CD8+,Saracatinib,12,0.09255414307
+T cells CD8+,Tivantinib,12,0.1259593087
+T cells CD8+,Tosedostat,12,0.06248719253
+T cells CD8+,UNII-BXU45ZH6LI,12,0.1949753612
+T cells CD8+,Vandetanib,12,0.1094185944
+T cells CD8+,BAY 61-3606,13,0.1769270248
+T cells CD8+,BMS-536924,13,0.06570328811
+T cells CD8+,BMS-777607,13,0.03417247762
+T cells CD8+,BX 912,13,0.03501602141
+T cells CD8+,Clomipramine,13,0.04245919732
+T cells CD8+,FK 866,13,0.04526046366
+T cells CD8+,GO-6976,13,0.05759868246
+T cells CD8+,LY2090314,13,0.1120523828
+T cells CD8+,MK-5108,13,0.04345090962
+T cells CD8+,Palbociclib,13,0.04688286701
+T cells CD8+,Phenylbutazone,13,0.03512139948
+T cells CD8+,SLx-2119,13,0.05185381667
+T cells CD8+,Tacalcitol,13,0.04134214795
+T cells CD8+,TGX 221,13,0.03886258236
+T cells CD8+,Tipifarnib,13,0.04602293424
+T cells CD8+,AT13387,14,0.1484507775
+T cells CD8+,AZ628,14,0.07990732781
+T cells CD8+,BMS-387032,14,0.2324753416
+T cells CD8+,BMS-777607,14,0.05191170536
+T cells CD8+,CGM-097,14,0.1797804221
+T cells CD8+,Clotrimazole,14,0.07144288743
+T cells CD8+,Decitabine,14,0.05488145859
+T cells CD8+,IMD-0354,14,0.1275732027
+T cells CD8+,LY2090314,14,0.1586771284
+T cells CD8+,Navitoclax,14,0.1160584966
+T cells CD8+,Palbociclib,14,0.06067524839
+T cells CD8+,PF-04691502,14,0.0605369932
+T cells CD8+,Phenylbutazone,14,0.04944537872
+T cells CD8+,Protriptyline,14,0.04908813668
+T cells CD8+,RG7112,14,0.06650440334
+T cells CD8+,AMD-070 (hydrochloride),15,0.0666091261
+T cells CD8+,Amiodarone,15,0.0717680704
+T cells CD8+,CEP-18770 (Delanzomib),15,0.2572027738
+T cells CD8+,CGM-097,15,0.1595992354
+T cells CD8+,Colchicine,15,0.07549281765
+T cells CD8+,Doxorubicin,15,0.07731088437
+T cells CD8+,HYDROXYUREA,15,0.05996367685
+T cells CD8+,IKK Inhibitor VII,15,0.07891143833
+T cells CD8+,Ketoconazole,15,0.114321232
+T cells CD8+,LDN 193189,15,0.05950267266
+T cells CD8+,Mometasone Furoate,15,0.09529313003
+T cells CD8+,PF-03814735,15,0.04898055486
+T cells CD8+,Tacalcitol,15,0.05811875547
+T cells CD8+,TL_HRAS26,15,0.05115773804
+T cells CD8+,Vandetanib,15,0.1169786589
+T cells CD8+,AVL-292,16,0.03295706679
+T cells CD8+,CC-401,16,0.07453603712
+T cells CD8+,Decitabine,16,0.0556426365
+T cells CD8+,GW843682X,16,0.04186313915
+T cells CD8+,HYDROXYUREA,16,0.04736007329
+T cells CD8+,Idelalisib,16,0.03373791551
+T cells CD8+,IMD-0354,16,0.1146170905
+T cells CD8+,Linagliptin,16,0.03967222998
+T cells CD8+,Oxybenzone,16,0.1306211936
+T cells CD8+,Perhexiline,16,0.05651880732
+T cells CD8+,Quizartinib,16,0.03686071427
+T cells CD8+,Saracatinib,16,0.08197069785
+T cells CD8+,TGX 221,16,0.05098080172
+T cells CD8+,TL_HRAS26,16,0.0339788061
+T cells CD8+,Vorinostat,16,0.1956400737
+T cells CD8+,AZD-8330,17,0.08107433908
+T cells CD8+,CC-401,17,0.09336001001
+T cells CD8+,CEP-37440,17,0.1100578572
+T cells CD8+,CGM-097,17,0.1623828009
+T cells CD8+,Crizotinib,17,0.06416415804
+T cells CD8+,Disulfiram,17,0.0948574421
+T cells CD8+,GLPG0634,17,0.06415106097
+T cells CD8+,I-BET151,17,0.07963438998
+T cells CD8+,MGCD-265,17,0.09126029314
+T cells CD8+,Mometasone Furoate,17,0.0992109932
+T cells CD8+,Navitoclax,17,0.12140301
+T cells CD8+,Palbociclib,17,0.06953110726
+T cells CD8+,SCH-58261,17,0.1437330388
+T cells CD8+,STK219801,17,0.06215376974
+T cells CD8+,Tosedostat,17,0.06730337203
+T cells CD8+,ABT-199 (GDC-0199),18,0.1347817375
+T cells CD8+,Azacitidine,18,0.08685345037
+T cells CD8+,CHIR-99021,18,0.07574238285
+T cells CD8+,Dasatinib,18,0.05943846369
+T cells CD8+,Desloratadine,18,0.05669773594
+T cells CD8+,Flutamide,18,0.07026355883
+T cells CD8+,Foretinib,18,0.04933281643
+T cells CD8+,GLPG0634,18,0.05762731712
+T cells CD8+,IKK Inhibitor VII,18,0.07359168594
+T cells CD8+,Ketoconazole,18,0.1186259787
+T cells CD8+,Nefazodone,18,0.06340130186
+T cells CD8+,O-Demethylated Adapalene,18,0.05084306123
+T cells CD8+,Protriptyline,18,0.05083267579
+T cells CD8+,Sunitinib,18,0.04873338607
+T cells CD8+,Tivantinib,18,0.1320183146
+T cells CD8+,AVL-292,19,0.03232945712
+T cells CD8+,BMS-777607,19,0.03290433775
+T cells CD8+,Flutamide,19,0.05142212246
+T cells CD8+,GSK-1070916,19,0.04408833084
+T cells CD8+,Imatinib,19,0.06881411674
+T cells CD8+,Isoniazid,19,0.0823886972
+T cells CD8+,Lapatinib,19,0.04035595138
+T cells CD8+,Linagliptin,19,0.03629114298
+T cells CD8+,Mometasone Furoate,19,0.08236976231
+T cells CD8+,OSI-930,19,0.04313305313
+T cells CD8+,SB525334,19,0.06769396566
+T cells CD8+,SCH-58261,19,0.1179519621
+T cells CD8+,Tacalcitol,19,0.0419695295
+T cells CD8+,Tosedostat,19,0.06184075953
+T cells CD8+,Vandetanib,19,0.0877558567
+T cells CD8+,Azacitidine,20,0.07218400569
+T cells CD8+,BMS-536924,20,0.0661293084
+T cells CD8+,Buspirone,20,0.05011157553
+T cells CD8+,Canertinib,20,0.03814008886
+T cells CD8+,Colforsin,20,0.09967532813
+T cells CD8+,Doxorubicin,20,0.06852037485
+T cells CD8+,IN1451,20,0.2312478303
+T cells CD8+,MK-5108,20,0.0438080328
+T cells CD8+,Palbociclib,20,0.05981816846
+T cells CD8+,PRT-062607,20,0.04816803163
+T cells CD8+,RG7112,20,0.05447337542
+T cells CD8+,Ricolinostat,20,0.06731767645
+T cells CD8+,TGX 221,20,0.05267922616
+T cells CD8+,TIE2 Kinase Inhibitor,20,0.03967439732
+T cells CD8+,Tosedostat,20,0.06068928669
+T cells CD8+,AZD3514,21,0.05140130101
+T cells CD8+,AZD4547,21,0.05535506152
+T cells CD8+,Bosutinib,21,0.05300722308
+T cells CD8+,Canertinib,21,0.0494435786
+T cells CD8+,Clomipramine,21,0.05655283504
+T cells CD8+,GO-6976,21,0.07259759387
+T cells CD8+,I-BET151,21,0.07154099749
+T cells CD8+,Imatinib,21,0.07175020298
+T cells CD8+,Mometasone Furoate,21,0.08293993512
+T cells CD8+,Phenylbutazone,21,0.04986618145
+T cells CD8+,RG7112,21,0.05555267131
+T cells CD8+,Selumetinib,21,0.05360821522
+T cells CD8+,Tacalcitol,21,0.05406955234
+T cells CD8+,TIE2 Kinase Inhibitor,21,0.04996510377
+T cells CD8+,Topotecan,21,0.042921682
+T cells CD8+,ABT-199 (GDC-0199),22,0.1201747537
+T cells CD8+,Amiodarone,22,0.05483962515
+T cells CD8+,BAY 87-2243,22,0.07976090144
+T cells CD8+,Cabozantinib,22,0.05358126975
+T cells CD8+,Ceritinib,22,0.05091568856
+T cells CD8+,Chlorpheniramine,22,0.04810469279
+T cells CD8+,Colforsin,22,0.1035619042
+T cells CD8+,Crizotinib,22,0.04399851454
+T cells CD8+,K-02288,22,0.0356949885
+T cells CD8+,Midostaurin,22,0.04487602203
+T cells CD8+,Pitavastatin Calcium,22,0.05309944545
+T cells CD8+,Prednisolone,22,0.06997982135
+T cells CD8+,Ricolinostat,22,0.07048247567
+T cells CD8+,Ruxolitinib,22,0.04115411158
+T cells CD8+,Vorinostat,22,0.1931436819
+T cells CD8+,ABT-199 (GDC-0199),23,0.1321078571
+T cells CD8+,AT 7867,23,0.07222073618
+T cells CD8+,BAY 61-3606,23,0.2038071484
+T cells CD8+,Cabozantinib,23,0.06260484802
+T cells CD8+,Clemastine,23,0.08333063083
+T cells CD8+,Clotrimazole,23,0.06698524252
+T cells CD8+,Idelalisib,23,0.04705438832
+T cells CD8+,Nilotinib,23,0.05395134141
+T cells CD8+,Porcn Inhibitor III,23,0.07742626661
+T cells CD8+,Raloxifene,23,0.05584365667
+T cells CD8+,RG7112,23,0.06471965412
+T cells CD8+,RN-486,23,0.04485143009
+T cells CD8+,Tivozanib,23,0.05099460814
+T cells CD8+,Topotecan,23,0.04562942194
+T cells CD8+,Vardenafil,23,0.05233602078
+T cells CD8+,BMS-265246,24,0.0338486627
+T cells CD8+,BMS-387032,24,0.1993912174
+T cells CD8+,CEP-37440,24,0.09040288419
+T cells CD8+,Clotrimazole,24,0.05524281904
+T cells CD8+,Defactinib,24,0.05421579497
+T cells CD8+,GO-6976,24,0.06814776713
+T cells CD8+,GW843682X,24,0.04292253347
+T cells CD8+,LDN 193189,24,0.04036825876
+T cells CD8+,O-Demethylated Adapalene,24,0.03608150385
+T cells CD8+,Pitavastatin Calcium,24,0.05098642884
+T cells CD8+,Protriptyline,24,0.03631105894
+T cells CD8+,SB525334,24,0.06995174393
+T cells CD8+,STK219801,24,0.04068398669
+T cells CD8+,Sunitinib,24,0.03407477164
+T cells CD8+,Tamatinib,24,0.05840978303
+T cells CD8+,AT13387,25,0.1606737706
+T cells CD8+,AVL-292,25,0.05252827318
+T cells CD8+,AZ628,25,0.08390810797
+T cells CD8+,BAY 61-3606,25,0.211536699
+T cells CD8+,BAY 87-2243,25,0.09766289049
+T cells CD8+,Ceritinib,25,0.07269676378
+T cells CD8+,Doxorubicin,25,0.07181554424
+T cells CD8+,GLPG0634,25,0.06320018594
+T cells CD8+,HMN-214,25,0.05006172647
+T cells CD8+,MK-5108,25,0.06597414114
+T cells CD8+,Porcn Inhibitor III,25,0.0853089467
+T cells CD8+,R428,25,0.1543443514
+T cells CD8+,TPCA-1,25,0.07822336655
+T cells CD8+,Vardenafil,25,0.05500643944
+T cells CD8+,YK 4-279,25,0.08733787795
+T cells CD8+,BAY 87-2243,26,0.09346526217
+T cells CD8+,BI-D1870,26,0.06009004041
+T cells CD8+,Clomipramine,26,0.05538284188
+T cells CD8+,Ganetespib (STA-9090),26,0.156518505
+T cells CD8+,GO-6976,26,0.06740132379
+T cells CD8+,GW843682X,26,0.05613066636
+T cells CD8+,IMD-0354,26,0.1281502072
+T cells CD8+,K-02288,26,0.04616108496
+T cells CD8+,Ketoconazole,26,0.1114129532
+T cells CD8+,PRT-062607,26,0.06769930404
+T cells CD8+,Quizartinib,26,0.05036163916
+T cells CD8+,Ruxolitinib,26,0.05181765277
+T cells CD8+,STK219801,26,0.0541811664
+T cells CD8+,TPCA-1,26,0.07481657875
+T cells CD8+,UNII-BXU45ZH6LI,26,0.2003757422
+T cells CD8+,AZD4547,27,0.0547386938
+T cells CD8+,BMS-777607,27,0.03291198456
+T cells CD8+,Buspirone,27,0.0673376669
+T cells CD8+,Cabozantinib,27,0.06484766854
+T cells CD8+,Colforsin,27,0.09935029321
+T cells CD8+,Dovitinib,27,0.0480064089
+T cells CD8+,Ganetespib (STA-9090),27,0.1333535511
+T cells CD8+,IMD-0354,27,0.1153801443
+T cells CD8+,MK-5108,27,0.04258368129
+T cells CD8+,PD-0325901,27,0.03377563309
+T cells CD8+,Quizartinib,27,0.05011659244
+T cells CD8+,RN-486,27,0.03071778536
+T cells CD8+,Sgc-cbp30,27,0.05182976896
+T cells CD8+,Sunitinib,27,0.03496207261
+T cells CD8+,Tivozanib,27,0.03706605598
+T cells CD8+,CEP-18770 (Delanzomib),28,0.2051911461
+T cells CD8+,Crizotinib,28,0.04468403488
+T cells CD8+,Dasatinib,28,0.05451523912
+T cells CD8+,Defactinib,28,0.05328356856
+T cells CD8+,GO-6976,28,0.06991741357
+T cells CD8+,IKK Inhibitor VII,28,0.05965377041
+T cells CD8+,Ketoconazole,28,0.1023443158
+T cells CD8+,Lamivudine,28,0.03949529207
+T cells CD8+,Lapatinib,28,0.03941025523
+T cells CD8+,LDN 193189,28,0.04202615205
+T cells CD8+,MGCD-265,28,0.07675937692
+T cells CD8+,Phenylbutazone,28,0.036314018
+T cells CD8+,Protriptyline,28,0.0375061414
+T cells CD8+,Raloxifene,28,0.04617532499
+T cells CD8+,Riociguat,28,0.06901345026
+T cells CD8+,AVL-292,29,0.0297360801
+T cells CD8+,BI-D1870,29,0.04237111425
+T cells CD8+,BMS-387032,29,0.1909142503
+T cells CD8+,Canertinib,29,0.03596095406
+T cells CD8+,Dactolisib,29,0.07013610005
+T cells CD8+,Dasatinib,29,0.05040959874
+T cells CD8+,Ganetespib (STA-9090),29,0.1247741286
+T cells CD8+,GSK256066,29,0.07172164359
+T cells CD8+,OSI-930,29,0.04520134442
+T cells CD8+,Oxybenzone,29,0.1325477501
+T cells CD8+,Penfluridol,29,0.03230064149
+T cells CD8+,Pomalidomide,29,0.03745538813
+T cells CD8+,Porcn Inhibitor III,29,0.05805548935
+T cells CD8+,SLx-2119,29,0.05216423407
+T cells CD8+,Tosedostat,29,0.0566798756
+T cells CD8+,AMD-070 (hydrochloride),30,0.05969476022
+T cells CD8+,AZD3514,30,0.04929201619
+T cells CD8+,Clemastine,30,0.08059808045
+T cells CD8+,Crizotinib,30,0.05193276489
+T cells CD8+,Doxorubicin,30,0.06308117239
+T cells CD8+,HMN-214,30,0.0449639
+T cells CD8+,LDN 193189,30,0.05009864041
+T cells CD8+,MK-5108,30,0.05554102222
+T cells CD8+,O-Demethylated Adapalene,30,0.04386196759
+T cells CD8+,Penfluridol,30,0.0415726755
+T cells CD8+,Sunitinib,30,0.04279793398
+T cells CD8+,Tacalcitol,30,0.05027074512
+T cells CD8+,Tipifarnib,30,0.05478440899
+T cells CD8+,TR-14035,30,0.08218301026
+T cells CD8+,Trametinib,30,0.06122284421
+T regulatory cells,Alvocidib,0,0.1910810543
+T regulatory cells,CHIR-99021,0,0.07322402368
+T regulatory cells,Crizotinib,0,0.1029313008
+T regulatory cells,Dactolisib,0,0.1237964905
+T regulatory cells,Foretinib,0,0.106565592
+T regulatory cells,Idelalisib,0,0.09975396741
+T regulatory cells,LDN 193189,0,0.0762071752
+T regulatory cells,Linagliptin,0,0.05141745547
+T regulatory cells,MLN 2238,0,0.2956241368
+T regulatory cells,O-Demethylated Adapalene,0,0.06667109889
+T regulatory cells,Oprozomib (ONX 0912),0,0.2422671983
+T regulatory cells,Palbociclib,0,0.04981092743
+T regulatory cells,Penfluridol,0,0.05301514989
+T regulatory cells,Porcn Inhibitor III,0,0.07150732364
+T regulatory cells,R428,0,0.08029530908
+T regulatory cells,Azacitidine,1,0.07274462976
+T regulatory cells,AZD3514,1,0.08595976071
+T regulatory cells,BMS-387032,1,0.3526380322
+T regulatory cells,Dactolisib,1,0.2269244381
+T regulatory cells,Disulfiram,1,0.08938801134
+T regulatory cells,GLPG0634,1,0.2774112863
+T regulatory cells,Lapatinib,1,0.1934840659
+T regulatory cells,Mubritinib (TAK 165),1,0.2246574863
+T regulatory cells,PF-04691502,1,0.3965718334
+T regulatory cells,Proscillaridin A;Proscillaridin-A,1,0.4693614462
+T regulatory cells,Protriptyline,1,0.07022519733
+T regulatory cells,Raloxifene,1,0.241730464
+T regulatory cells,TGX 221,1,0.07479485321
+T regulatory cells,Tipifarnib,1,0.1174794901
+T regulatory cells,Vanoxerine,1,0.09576696021
+T regulatory cells,Alogliptin,2,0.09982496591
+T regulatory cells,BAY 61-3606,2,0.3201117526
+T regulatory cells,Ceritinib,2,0.0766637856
+T regulatory cells,Disulfiram,2,0.08666110874
+T regulatory cells,LDN 193189,2,0.1267690912
+T regulatory cells,LY2090314,2,0.08598889551
+T regulatory cells,Masitinib,2,0.1798906958
+T regulatory cells,MGCD-265,2,0.09762437074
+T regulatory cells,Nilotinib,2,0.3024985815
+T regulatory cells,OSI-930,2,0.07541306982
+T regulatory cells,R428,2,0.1387678526
+T regulatory cells,SB525334,2,0.07848564214
+T regulatory cells,TIE2 Kinase Inhibitor,2,0.09335668574
+T regulatory cells,Vorinostat,2,0.4458072014
+T regulatory cells,YK 4-279,2,0.06507975172
+T regulatory cells,ABT737,3,0.06795818561
+T regulatory cells,AT 7867,3,0.1407470769
+T regulatory cells,Atorvastatin,3,0.1532252511
+T regulatory cells,CC-401,3,0.1028013818
+T regulatory cells,Chlorpheniramine,3,0.05793994201
+T regulatory cells,Crizotinib,3,0.1988991082
+T regulatory cells,Disulfiram,3,0.07797276631
+T regulatory cells,Lapatinib,3,0.1837514461
+T regulatory cells,Linagliptin,3,0.06964572187
+T regulatory cells,MK-5108,3,0.1860036999
+T regulatory cells,Phenylbutazone,3,0.10599705
+T regulatory cells,Quizartinib,3,0.2286693686
+T regulatory cells,RG7112,3,0.1196828424
+T regulatory cells,Ruxolitinib,3,0.3099606759
+T regulatory cells,Vandetanib,3,0.1648386946
+T regulatory cells,BMS-536924,4,0.3413777528
+T regulatory cells,CC-401,4,0.1170931731
+T regulatory cells,CHIR-99021,4,0.1023089272
+T regulatory cells,Doxorubicin,4,0.1663352665
+T regulatory cells,Lapatinib,4,0.2028123191
+T regulatory cells,Methotrexate,4,0.1894985345
+T regulatory cells,MGCD-265,4,0.1173285205
+T regulatory cells,Navitoclax,4,0.1009393226
+T regulatory cells,OSI-930,4,0.08250565688
+T regulatory cells,PD-0325901,4,0.09620569738
+T regulatory cells,PF-04691502,4,0.4096901195
+T regulatory cells,Pitavastatin Calcium,4,0.2836623888
+T regulatory cells,PRT-062607,4,0.3539395801
+T regulatory cells,TPCA-1,4,0.3749534973
+T regulatory cells,Vandetanib,4,0.1682881864
+T regulatory cells,ABT-199 (GDC-0199),5,0.1501313181
+T regulatory cells,AZD4547,5,0.07973455918
+T regulatory cells,BMS-265246,5,0.07517369235
+T regulatory cells,BMS-536924,5,0.2897514592
+T regulatory cells,Clemastine,5,0.08653231211
+T regulatory cells,Colchicine,5,0.2105381318
+T regulatory cells,Colforsin,5,0.06936105508
+T regulatory cells,Crizotinib,5,0.2181162756
+T regulatory cells,GLPG0634,5,0.2905238659
+T regulatory cells,HMN-214,5,0.1748445972
+T regulatory cells,Imatinib,5,0.07327313608
+T regulatory cells,Mometasone Furoate,5,0.2222618009
+T regulatory cells,Scriptaid,5,0.4160582556
+T regulatory cells,STK219801,5,0.1188830302
+T regulatory cells,Tipifarnib,5,0.108157403
+T regulatory cells,Alvocidib,6,0.2512033545
+T regulatory cells,AZD3514,6,0.0776144163
+T regulatory cells,BMS-536924,6,0.2750114061
+T regulatory cells,Colchicine,6,0.2087129081
+T regulatory cells,Flutamide,6,0.1205166646
+T regulatory cells,GO-6976,6,0.2844479671
+T regulatory cells,GSK256066,6,0.06627647166
+T regulatory cells,Isoniazid,6,0.06869074113
+T regulatory cells,Nefazodone,6,0.0793742477
+T regulatory cells,PD-0325901,6,0.07259712497
+T regulatory cells,Protriptyline,6,0.06353503252
+T regulatory cells,SCH-58261,6,0.09455996204
+T regulatory cells,Tamatinib,6,0.2018549216
+T regulatory cells,Vandetanib,6,0.1603367629
+T regulatory cells,YK 4-279,6,0.05650844531
+T regulatory cells,AMD-070 (hydrochloride),7,0.1134871023
+T regulatory cells,Azacitidine,7,0.06971079513
+T regulatory cells,BAY 61-3606,7,0.348275731
+T regulatory cells,Colforsin,7,0.0791045814
+T regulatory cells,HMN-214,7,0.1947219121
+T regulatory cells,Idelalisib,7,0.2051423783
+T regulatory cells,Ixabepilone,7,0.09849213309
+T regulatory cells,Ketoconazole,7,0.1000121895
+T regulatory cells,Lamivudine,7,0.0772863072
+T regulatory cells,Linagliptin,7,0.07398748803
+T regulatory cells,MLN 2238,7,0.5304009045
+T regulatory cells,Raloxifene,7,0.2945805212
+T regulatory cells,STK219801,7,0.1168722823
+T regulatory cells,Tacalcitol,7,0.1940336674
+T regulatory cells,TR-14035,7,0.2694191469
+T regulatory cells,BMS-777607,8,0.06820221571
+T regulatory cells,CC-401,8,0.1041457352
+T regulatory cells,Colforsin,8,0.06931497864
+T regulatory cells,Disulfiram,8,0.09019440648
+T regulatory cells,Foretinib,8,0.2004352412
+T regulatory cells,GO-6976,8,0.3170983062
+T regulatory cells,GSK-1070916,8,0.06834747272
+T regulatory cells,IKK Inhibitor VII,8,0.3006777998
+T regulatory cells,MK-5108,8,0.2015723583
+T regulatory cells,Mometasone Furoate,8,0.2246823624
+T regulatory cells,Mubritinib (TAK 165),8,0.1972039314
+T regulatory cells,PD-0325901,8,0.07620597125
+T regulatory cells,PF-03814735,8,0.2459967159
+T regulatory cells,RVX-208,8,0.07911562049
+T regulatory cells,TPCA-1,8,0.3393433938
+T regulatory cells,BMS-777607,9,0.06972239137
+T regulatory cells,Bosutinib,9,0.1298124537
+T regulatory cells,BX 912,9,0.2147405684
+T regulatory cells,Ceritinib,9,0.06007698746
+T regulatory cells,Dactolisib,9,0.1498514864
+T regulatory cells,Decitabine,9,0.1428055421
+T regulatory cells,Idelalisib,9,0.1182416719
+T regulatory cells,Lapatinib,9,0.1081684126
+T regulatory cells,Methotrexate,9,0.1002460553
+T regulatory cells,MK-5108,9,0.1102305652
+T regulatory cells,Oprozomib (ONX 0912),9,0.2329454612
+T regulatory cells,PRT-062607,9,0.1987829694
+T regulatory cells,Quizartinib,9,0.174333579
+T regulatory cells,Ruxolitinib,9,0.2152093791
+T regulatory cells,TL_HRAS26,9,0.06406488636
+T regulatory cells,ABT737,10,0.07415285585
+T regulatory cells,Alvocidib,10,0.2716783113
+T regulatory cells,AT 7867,10,0.1666255664
+T regulatory cells,Azacitidine,10,0.06520696241
+T regulatory cells,AZD-8330,10,0.1297380785
+T regulatory cells,BMS-536924,10,0.3052262761
+T regulatory cells,Ceritinib,10,0.07053445743
+T regulatory cells,IMD-0354,10,0.177402831
+T regulatory cells,MGCD-265,10,0.08696190571
+T regulatory cells,MLN 2238,10,0.4678289298
+T regulatory cells,Pomalidomide,10,0.2560955055
+T regulatory cells,Porcn Inhibitor III,10,0.1410200102
+T regulatory cells,Protriptyline,10,0.06500128697
+T regulatory cells,Tamatinib,10,0.2354280763
+T regulatory cells,TIE2 Kinase Inhibitor,10,0.1015270109
+T regulatory cells,Clomipramine,11,0.1549741841
+T regulatory cells,Imatinib,11,0.1011336308
+T regulatory cells,Ixabepilone,11,0.08472444759
+T regulatory cells,Ketoconazole,11,0.1156242363
+T regulatory cells,Lamivudine,11,0.08522169604
+T regulatory cells,Lapatinib,11,0.1732523457
+T regulatory cells,MGCD-265,11,0.11223134
+T regulatory cells,Midostaurin,11,0.191033458
+T regulatory cells,Perhexiline,11,0.1070138431
+T regulatory cells,Pitavastatin Calcium,11,0.2311032454
+T regulatory cells,Protriptyline,11,0.07402295863
+T regulatory cells,Resminostat,11,0.2757780385
+T regulatory cells,Topotecan,11,0.1575335097
+T regulatory cells,Vandetanib,11,0.1589380674
+T regulatory cells,YK 4-279,11,0.07893330579
+T regulatory cells,Amiodarone,12,0.1888906763
+T regulatory cells,AVL-292,12,0.08709199419
+T regulatory cells,CGM-097,12,0.1446375705
+T regulatory cells,Colforsin,12,0.087467919
+T regulatory cells,Flutamide,12,0.1393588538
+T regulatory cells,HMN-214,12,0.1839637698
+T regulatory cells,Imatinib,12,0.1015843499
+T regulatory cells,Nilotinib,12,0.3162893686
+T regulatory cells,O-Demethylated Adapalene,12,0.1247232849
+T regulatory cells,Perhexiline,12,0.1071340858
+T regulatory cells,PF-03814735,12,0.2761218963
+T regulatory cells,Resminostat,12,0.3183620645
+T regulatory cells,Scriptaid,12,0.4746817206
+T regulatory cells,TL_HRAS26,12,0.07926620303
+T regulatory cells,Topotecan,12,0.1937303984
+T regulatory cells,AZD-8330,13,0.1507168828
+T regulatory cells,CGM-097,13,0.1616086377
+T regulatory cells,Desloratadine,13,0.08660931689
+T regulatory cells,FK 866,13,0.08797616553
+T regulatory cells,HYDROXYUREA,13,0.08365608162
+T regulatory cells,IMD-0354,13,0.1847624143
+T regulatory cells,IN1451,13,0.2929714989
+T regulatory cells,K-02288,13,0.0988429165
+T regulatory cells,MLN 2238,13,0.573459174
+T regulatory cells,PD-0325901,13,0.08998854632
+T regulatory cells,Perhexiline,13,0.1049059987
+T regulatory cells,Proscillaridin A;Proscillaridin-A,13,0.4852455151
+T regulatory cells,Tamatinib,13,0.2947170854
+T regulatory cells,Topotecan,13,0.1935355938
+T regulatory cells,Trametinib,13,0.1889174676
+T regulatory cells,5-(9-Isopropyl-8-methyl-2-morpholino-9H-purin-6-yl)pyrimidin-2-amine,14,0.2721026744
+T regulatory cells,AT13387,14,0.4356351546
+T regulatory cells,Azacitidine,14,0.07782835842
+T regulatory cells,BAY 61-3606,14,0.349669
+T regulatory cells,CC-401,14,0.1124569233
+T regulatory cells,CGM-097,14,0.1477852525
+T regulatory cells,Clomipramine,14,0.179786352
+T regulatory cells,Desloratadine,14,0.08717376931
+T regulatory cells,I-BET151,14,0.1884229917
+T regulatory cells,K-02288,14,0.09588209268
+T regulatory cells,O-Demethylated Adapalene,14,0.1102348245
+T regulatory cells,Porcn Inhibitor III,14,0.1390904186
+T regulatory cells,Quizartinib,14,0.2902297863
+T regulatory cells,RN-486,14,0.08141774398
+T regulatory cells,Sgc-cbp30,14,0.08228466186
+T regulatory cells,Azacitidine,15,0.08306510145
+T regulatory cells,AZD-8330,15,0.1458864843
+T regulatory cells,BAY 61-3606,15,0.3712511922
+T regulatory cells,BI-D1870,15,0.1563330002
+T regulatory cells,Cabozantinib,15,0.139015183
+T regulatory cells,CGM-097,15,0.1491767646
+T regulatory cells,CGP 60474,15,0.23449611
+T regulatory cells,Dovitinib,15,0.08667732245
+T regulatory cells,IN1451,15,0.2891249957
+T regulatory cells,LDN 193189,15,0.1432388514
+T regulatory cells,Linagliptin,15,0.08352371257
+T regulatory cells,Nilotinib,15,0.3502544068
+T regulatory cells,Tamatinib,15,0.2948314058
+T regulatory cells,TGX 221,15,0.08569056055
+T regulatory cells,Vanoxerine,15,0.1038296703
+T regulatory cells,AVL-292,16,0.08595379635
+T regulatory cells,CEP-37440,16,0.1028234965
+T regulatory cells,Clotrimazole,16,0.1722875571
+T regulatory cells,Doxorubicin,16,0.1812985974
+T regulatory cells,LY2090314,16,0.1045866774
+T regulatory cells,Penfluridol,16,0.07842541411
+T regulatory cells,Pomalidomide,16,0.2686095241
+T regulatory cells,Protriptyline,16,0.08038298637
+T regulatory cells,Quizartinib,16,0.3108251448
+T regulatory cells,Raloxifene,16,0.3331757704
+T regulatory cells,RG7112,16,0.1515444825
+T regulatory cells,Ruxolitinib,16,0.4110846413
+T regulatory cells,TL_HRAS26,16,0.07974948845
+T regulatory cells,Topotecan,16,0.2010917775
+T regulatory cells,Trametinib,16,0.2246286297
+T regulatory cells,ABT737,17,0.09001747692
+T regulatory cells,Alvocidib,17,0.3021404947
+T regulatory cells,Atorvastatin,17,0.1523662833
+T regulatory cells,BMS-387032,17,0.3304598405
+T regulatory cells,Dovitinib,17,0.08060165095
+T regulatory cells,Doxorubicin,17,0.1615801598
+T regulatory cells,LY2090314,17,0.09776038098
+T regulatory cells,Masitinib,17,0.1998202055
+T regulatory cells,Nilotinib,17,0.3147040967
+T regulatory cells,Palbociclib,17,0.0793108075
+T regulatory cells,PF-03814735,17,0.2718533544
+T regulatory cells,R428,17,0.1383602003
+T regulatory cells,Tipifarnib,17,0.1430608401
+T regulatory cells,TL_HRAS26,17,0.08056026454
+T regulatory cells,UNII-BXU45ZH6LI,17,0.2950779254
+T regulatory cells,ABT-199 (GDC-0199),18,0.0970286473
+T regulatory cells,Ceritinib,18,0.06406121837
+T regulatory cells,GO-6976,18,0.1765493859
+T regulatory cells,LDN 193189,18,0.08192281365
+T regulatory cells,Linagliptin,18,0.06059640488
+T regulatory cells,Midostaurin,18,0.1142113952
+T regulatory cells,MLN 2238,18,0.310153026
+T regulatory cells,Oprozomib (ONX 0912),18,0.2450935849
+T regulatory cells,Perhexiline,18,0.07248302482
+T regulatory cells,Porcn Inhibitor III,18,0.07306654133
+T regulatory cells,RVX-208,18,0.06797402968
+T regulatory cells,Saracatinib,18,0.0954885519
+T regulatory cells,Selumetinib,18,0.08665369868
+T regulatory cells,Tacalcitol,18,0.1139911687
+T regulatory cells,Topotecan,18,0.1004491874
+T regulatory cells,AMD-070 (hydrochloride),19,0.122476195
+T regulatory cells,AT 7867,19,0.1917101646
+T regulatory cells,AZD4547,19,0.09909822349
+T regulatory cells,Canertinib,19,0.1580827929
+T regulatory cells,Foretinib,19,0.1937711583
+T regulatory cells,IMD-0354,19,0.1889499201
+T regulatory cells,LY2090314,19,0.1118255302
+T regulatory cells,Mometasone Furoate,19,0.2439747335
+T regulatory cells,Mubritinib (TAK 165),19,0.2263859342
+T regulatory cells,Navitoclax,19,0.1320560389
+T regulatory cells,Oxybenzone,19,0.08977752571
+T regulatory cells,Pitavastatin Calcium,19,0.2468297775
+T regulatory cells,Prednisolone,19,0.1473379971
+T regulatory cells,Riociguat,19,0.1984823737
+T regulatory cells,Trametinib,19,0.1775437047
+T regulatory cells,BMS-777607,20,0.06645167761
+T regulatory cells,Dasatinib,20,0.1417848778
+T regulatory cells,Defactinib,20,0.08050132316
+T regulatory cells,Flutamide,20,0.087300661
+T regulatory cells,GSK-1070916,20,0.06639141072
+T regulatory cells,Navitoclax,20,0.07217269048
+T regulatory cells,O-Demethylated Adapalene,20,0.08542185871
+T regulatory cells,Oprozomib (ONX 0912),20,0.2562938771
+T regulatory cells,Palbociclib,20,0.05745552973
+T regulatory cells,PF-04691502,20,0.285857452
+T regulatory cells,RG7112,20,0.09529572068
+T regulatory cells,RVX-208,20,0.07154158553
+T regulatory cells,Selumetinib,20,0.08488473858
+T regulatory cells,Tacalcitol,20,0.1213789088
+T regulatory cells,TPCA-1,20,0.2454687421
+T regulatory cells,AZ628,21,0.08852749802
+T regulatory cells,AZD4547,21,0.08563501497
+T regulatory cells,Canertinib,21,0.1392043726
+T regulatory cells,GSK256066,21,0.07491908231
+T regulatory cells,HYDROXYUREA,21,0.06749690045
+T regulatory cells,Imatinib,21,0.08405998033
+T regulatory cells,IMD-0354,21,0.1992518989
+T regulatory cells,Ketoconazole,21,0.1089438162
+T regulatory cells,LY2090314,21,0.08211180136
+T regulatory cells,Oxybenzone,21,0.07181286242
+T regulatory cells,Proscillaridin A;Proscillaridin-A,21,0.4273328097
+T regulatory cells,RN-486,21,0.07027342961
+T regulatory cells,Scriptaid,21,0.4532575042
+T regulatory cells,TGX 221,21,0.0665343295
+T regulatory cells,Vanoxerine,21,0.09336550904
+T regulatory cells,5-(9-Isopropyl-8-methyl-2-morpholino-9H-purin-6-yl)pyrimidin-2-amine,22,0.2537083559
+T regulatory cells,Alvocidib,22,0.2709715885
+T regulatory cells,Azacitidine,22,0.0659181833
+T regulatory cells,AZD3514,22,0.07852246471
+T regulatory cells,BAY 87-2243,22,0.06967675278
+T regulatory cells,BMS-777607,22,0.07231005358
+T regulatory cells,CC-401,22,0.103728672
+T regulatory cells,Chlorpheniramine,22,0.05898369317
+T regulatory cells,Colchicine,22,0.2208247542
+T regulatory cells,HMN-214,22,0.1691067806
+T regulatory cells,Methotrexate,22,0.1759373786
+T regulatory cells,Mubritinib (TAK 165),22,0.2006731909
+T regulatory cells,Palbociclib,22,0.06574176494
+T regulatory cells,Proscillaridin A;Proscillaridin-A,22,0.4126114464
+T regulatory cells,Vardenafil,22,0.09316198865
+T regulatory cells,ABT737,23,0.07231653373
+T regulatory cells,AZ628,23,0.07869297599
+T regulatory cells,AZD4547,23,0.07990218805
+T regulatory cells,Chlorpheniramine,23,0.06167810982
+T regulatory cells,Clomipramine,23,0.1632374949
+T regulatory cells,Dactolisib,23,0.2336177242
+T regulatory cells,Dasatinib,23,0.1867559216
+T regulatory cells,Imatinib,23,0.08759133453
+T regulatory cells,Isoniazid,23,0.07000269519
+T regulatory cells,Methotrexate,23,0.1775018025
+T regulatory cells,Phenylbutazone,23,0.1035240759
+T regulatory cells,Raloxifene,23,0.268775881
+T regulatory cells,Ricolinostat,23,0.06215394242
+T regulatory cells,Tivozanib,23,0.1582793572
+T regulatory cells,TR-14035,23,0.245989337
+T regulatory cells,Atorvastatin,24,0.1415026511
+T regulatory cells,Cabozantinib,24,0.1119263809
+T regulatory cells,CGP 60474,24,0.244698955
+T regulatory cells,Desloratadine,24,0.08077912108
+T regulatory cells,Dovitinib,24,0.06679900848
+T regulatory cells,GSK256066,24,0.06911568945
+T regulatory cells,IKK Inhibitor VII,24,0.3235713278
+T regulatory cells,Imatinib,24,0.07661507271
+T regulatory cells,Midostaurin,24,0.2217428627
+T regulatory cells,MK-5108,24,0.2060436788
+T regulatory cells,PF-04691502,24,0.3768497046
+T regulatory cells,Pomalidomide,24,0.2778203906
+T regulatory cells,SB525334,24,0.06777843535
+T regulatory cells,Vanoxerine,24,0.08373764934
+T regulatory cells,Vorinostat,24,0.4201500871
+T regulatory cells,AZ628,25,0.08476672658
+T regulatory cells,Azacitidine,25,0.06120025462
+T regulatory cells,CEP-18770 (Delanzomib),25,0.4093018895
+T regulatory cells,Desloratadine,25,0.07817112037
+T regulatory cells,I-BET151,25,0.1624038391
+T regulatory cells,IMD-0354,25,0.178602869
+T regulatory cells,Linagliptin,25,0.06742702329
+T regulatory cells,PD-0325901,25,0.07275093311
+T regulatory cells,PF-03814735,25,0.2279678357
+T regulatory cells,Protriptyline,25,0.06158698173
+T regulatory cells,PRT-062607,25,0.3182911512
+T regulatory cells,Quizartinib,25,0.2564369797
+T regulatory cells,SB525334,25,0.06528059242
+T regulatory cells,Scriptaid,25,0.4110636222
+T regulatory cells,Sgc-cbp30,25,0.07053619373
+T regulatory cells,ABT-199 (GDC-0199),26,0.1449148735
+T regulatory cells,Alvocidib,26,0.2827594714
+T regulatory cells,Cabozantinib,26,0.1209481458
+T regulatory cells,CC-401,26,0.1207916433
+T regulatory cells,Colchicine,26,0.2466234975
+T regulatory cells,Dasatinib,26,0.1872291987
+T regulatory cells,Doxorubicin,26,0.1563704244
+T regulatory cells,Foretinib,26,0.1980982547
+T regulatory cells,Ganetespib (STA-9090),26,0.3945823481
+T regulatory cells,GW843682X,26,0.09712271641
+T regulatory cells,Methotrexate,26,0.1913522171
+T regulatory cells,Navitoclax,26,0.09834873636
+T regulatory cells,Quizartinib,26,0.2553035634
+T regulatory cells,Raloxifene,26,0.2813442337
+T regulatory cells,TGX 221,26,0.06879839988
+T regulatory cells,Alogliptin,27,0.09460748578
+T regulatory cells,AT 7867,27,0.1581971051
+T regulatory cells,AT13387,27,0.3901229991
+T regulatory cells,AZD3514,27,0.0879687101
+T regulatory cells,Colchicine,27,0.2214908397
+T regulatory cells,Ixabepilone,27,0.09595499438
+T regulatory cells,Ketoconazole,27,0.1038996472
+T regulatory cells,OSI-930,27,0.07521624698
+T regulatory cells,Resminostat,27,0.3044202667
+T regulatory cells,RG7090,27,0.1475947208
+T regulatory cells,Riociguat,27,0.2268115106
+T regulatory cells,Sgc-cbp30,27,0.07938859035
+T regulatory cells,TIE2 Kinase Inhibitor,27,0.1188805998
+T regulatory cells,Tivantinib,27,0.06910564019
+T regulatory cells,Vardenafil,27,0.09579400973
+T regulatory cells,ABT737,28,0.09551397366
+T regulatory cells,AZD4547,28,0.09526964301
+T regulatory cells,BMS-777607,28,0.08791832809
+T regulatory cells,Buspirone,28,0.08632982556
+T regulatory cells,CGP 60474,28,0.2678464782
+T regulatory cells,Foretinib,28,0.2020879703
+T regulatory cells,Idelalisib,28,0.2093784784
+T regulatory cells,Linagliptin,28,0.08492821061
+T regulatory cells,LY2090314,28,0.1087975087
+T regulatory cells,RN-486,28,0.084701852
+T regulatory cells,SLx-2119,28,0.1551243073
+T regulatory cells,STK219801,28,0.1376264466
+T regulatory cells,Tivozanib,28,0.1673665312
+T regulatory cells,Trametinib,28,0.2122155585
+T regulatory cells,Vanoxerine,28,0.10420244
+T regulatory cells,AMD-070 (hydrochloride),29,0.09809312408
+T regulatory cells,BMS-387032,29,0.2395621198
+T regulatory cells,Buspirone,29,0.06870929709
+T regulatory cells,CC-401,29,0.100866822
+T regulatory cells,Clemastine,29,0.08182045574
+T regulatory cells,GSK-1070916,29,0.07867110618
+T regulatory cells,IKK Inhibitor VII,29,0.2391025966
+T regulatory cells,Lapatinib,29,0.1492483444
+T regulatory cells,Methotrexate,29,0.1415175882
+T regulatory cells,Nilotinib,29,0.2151774177
+T regulatory cells,Penfluridol,29,0.07032152642
+T regulatory cells,Phenylbutazone,29,0.09487483035
+T regulatory cells,Pitavastatin Calcium,29,0.188153282
+T regulatory cells,Saracatinib,29,0.1269681222
+T regulatory cells,TR-14035,29,0.1855440612
+T regulatory cells,Atorvastatin,30,0.1478110773
+T regulatory cells,AVL-292,30,0.06631631396
+T regulatory cells,BMS-536924,30,0.2993576714
+T regulatory cells,CGP 60474,30,0.2382728436
+T regulatory cells,Chlorpheniramine,30,0.05981947537
+T regulatory cells,Clomipramine,30,0.1653261456
+T regulatory cells,Colchicine,30,0.2278513162
+T regulatory cells,Doxorubicin,30,0.1553921527
+T regulatory cells,GSK-1070916,30,0.07139032017
+T regulatory cells,Nefazodone,30,0.07610731922
+T regulatory cells,PD-0325901,30,0.07372233407
+T regulatory cells,RG7090,30,0.141768301
+T regulatory cells,RVX-208,30,0.07926527027
+T regulatory cells,Tamatinib,30,0.2335507642
+T regulatory cells,Vorinostat,30,0.4051902797
+B cells,Alvocidib,0,0.1587327513
+B cells,CHIR-99021,0,-0.0812596512
+B cells,Crizotinib,0,-0.006417619418
+B cells,Dactolisib,0,0.1805208525
+B cells,Foretinib,0,-0.01544813121
+B cells,Idelalisib,0,-0.01668335575
+B cells,LDN 193189,0,-0.03023911608
+B cells,Linagliptin,0,-0.003943448107
+B cells,MLN 2238,0,0.1424386682
+B cells,O-Demethylated Adapalene,0,-0.02392118737
+B cells,Oprozomib (ONX 0912),0,0.2058235768
+B cells,Palbociclib,0,-0.02676302249
+B cells,Penfluridol,0,-0.0237075422
+B cells,Porcn Inhibitor III,0,-0.02418890681
+B cells,R428,0,-0.01132032171
+Myeloid cells,Alvocidib,0,0.1226729888
+Myeloid cells,CHIR-99021,0,-0.06758827538
+Myeloid cells,Crizotinib,0,-0.06899673595
+Myeloid cells,Dactolisib,0,0.07653040739
+Myeloid cells,Foretinib,0,-0.06878775128
+Myeloid cells,Idelalisib,0,-0.05988596098
+Myeloid cells,LDN 193189,0,-0.07940192609
+Myeloid cells,Linagliptin,0,-0.07035933015
+Myeloid cells,MLN 2238,0,0.1969658462
+Myeloid cells,O-Demethylated Adapalene,0,-0.04310687035
+Myeloid cells,Oprozomib (ONX 0912),0,0.107681869
+Myeloid cells,Palbociclib,0,-0.07119119506
+Myeloid cells,Penfluridol,0,-0.07287975707
+Myeloid cells,Porcn Inhibitor III,0,-0.07536441442
+Myeloid cells,R428,0,-0.0065321769

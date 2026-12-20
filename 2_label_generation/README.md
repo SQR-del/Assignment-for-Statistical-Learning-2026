@@ -3,6 +3,8 @@
 本文件夹的全部代码都使用主办方的标签生成流程，并且已验证与官方训练标签逐数值一致。
 旧目录 `results/label_generation_study/`、`results/pseudobulk_train/` 用了不同的协变量和计数，已删除，其中的数字作废。
 
+**期末新增**　[固定锚点校准与复现](../reports/row_se_20261216/)包含最新的标准误外推、逐基因幅度误差和配对重抽样。在 58 个已测组合上，同时调整自由度和标准误后，组合幅度变化率 MAE 从 12.83 降至 6.85 个百分点，逐基因幅度 MAE 从 0.1716 降至 0.1378。第 10 节另行检验只调整自由度对未测组合预测的影响。
+
 ## 1. 官方流程
 
 来源：主办方比赛时期的脚本 <https://github.com/openproblems-bio/neurips-2023-scripts>（`compute_de.ipynb`、`limma_fit.r`、`limma_contrast.r`）。
@@ -36,7 +38,7 @@ python3 03_analyze_sim.py
 python3 05_checks.py
 ```
 
-需要 `data/adata_train.parquet`、`data/adata_obs_meta.csv`、`data/de_train.parquet`，以及本文件夹里的 `adata_excluded_ids.csv.zip`。模拟约占 80 个核、20 分钟。
+从[竞赛数据页](https://www.kaggle.com/competitions/open-problems-single-cell-perturbations/data)取得 `adata_train.parquet`、`adata_obs_meta.csv`、`de_train.parquet` 和 `adata_excluded_ids.csv`，放在项目根目录的 `data/` 下。排除清单也可以保留为本目录中的 `adata_excluded_ids.csv.zip`。`run_all.sh` 并行运行四组，默认每组 20 核，可用 `NWORK=1 bash run_all.sh 30` 降低并行度。仅复算固定锚点时按[期末分析说明](../reports/row_se_20261216/)运行。
 
 ## 3. 已确定的事实
 
@@ -91,7 +93,7 @@ NK 和 CD4 的结果方向相反（强行 1.19 对 0.94），所以对 B/髓系�
 
 - **B/髓系上的实际偏移无法测量**，只能类比。设计因子之比似乎随每个样本的细胞数变化（CD4 约 213 个细胞，比值 0.92；NK 99，1.00；CD8 24，1.12；Treg 14，1.04–1.08）。B 和髓系每个样本约 80–86 个细胞，最接近 NK。据此推断它们的强行放大约 1.1–1.2 倍，以自由度的贡献为主。这是推断，不是测量。
 - voom 权重为什么随模型大小变化，没有推导。
-- 校准预测幅度是否有用，需要用新的换算重做，旧实验已作废。
+- 固定锚点的幅度误差已有改善。联合校准对未测组合预测的收益仍需验证。
 
 ## 7. 自由度以外的差别从哪里来（`07`–`09` 号脚本）
 

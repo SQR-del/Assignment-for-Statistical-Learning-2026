@@ -12,7 +12,9 @@ import numpy as np, pandas as pd, pyarrow.parquet as pq
 from scipy import sparse
 
 t0 = time.time()
-P = "/home/sqr/NIPS 2023 Single-Cell Perturbation Prediction"; D = P + "/data"; Q2 = P + "/2_label_generation"; OUT = Q2 + "/cache_official"
+Q2 = os.path.dirname(os.path.abspath(__file__))
+D = os.path.join(os.path.dirname(Q2), "data")
+OUT = os.path.join(Q2, "cache_official")
 os.makedirs(OUT, exist_ok=True)
 meta = pd.read_csv(D + "/adata_obs_meta.csv")
 tab = pq.read_table(D + "/adata_train.parquet", columns=["obs_id", "gene", "count"], read_dictionary=["obs_id", "gene"]).unify_dictionaries().combine_chunks()
@@ -54,4 +56,8 @@ for ct, S in samples.groupby("cell_type"):
 b = samples[samples.cell_type == "B cells"].sm_name.unique()
 open(OUT + "/anchors.txt", "w").write("\n".join(sorted(set(b) - {"Dimethyl Sulfoxide", "Belinostat", "Dabrafenib"})) + "\n")
 de_genes = [c for c in pq.read_schema(D + "/de_train.parquet").names if c not in ("cell_type", "sm_name", "sm_lincs_id", "SMILES", "control")]
+if set(de_genes) != set(genes):
+    raise ValueError("Feature names do not match de_train.parquet")
+with open(os.path.join(OUT, "genes_de_train_order.txt"), "w", encoding="utf-8") as f:
+    f.write("\n".join(de_genes) + "\n")
 print("genes equal to de_train genes (as sets):", set(de_genes) == set(genes), "| same order:", de_genes == list(genes), "| DONE [%.0fs]" % (time.time() - t0))

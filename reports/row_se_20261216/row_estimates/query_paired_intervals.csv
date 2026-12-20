@@ -1,0 +1,7 @@
+﻿contrast,metric,mean,lo,hi
+pred-old,log_se_mae,-0.0234883,-0.0260135,-0.0205233
+pred-old,GM_MAPE_pp,-3.7126138,-4.0868582,-3.2851446
+pred-center,log_se_mae,-0.0001016,-0.0010512,0.0006814
+pred-center,GM_MAPE_pp,-0.0632965,-0.1798530,0.0438193
+pred-common,log_se_mae,-0.0000862,-0.0005928,0.0003775
+pred-common,GM_MAPE_pp,-0.0177636,-0.0804089,0.0454646

@@ -1,8 +1,8 @@
 # fitlib.R  limma 拟合的公共函数。每次拟合针对一种细胞类型。
 .libPaths(c(Sys.getenv("R_LIBS_USER"), .libPaths()))
 suppressMessages({library(limma); library(edgeR)})
-P <- "/home/sqr/NIPS 2023 Single-Cell Perturbation Prediction"
-Q2 <- file.path(P, "2_label_generation")
+Q2 <- dirname(normalizePath(sys.frame(1)$ofile))
+P <- dirname(Q2)
 DMSO <- "Dimethyl Sulfoxide"; PC <- c("Belinostat", "Dabrafenib")
 tag <- function(x) gsub("[^[:alnum:]]", "_", x)
 # 数据来自 00_prepare_official.py（按主办方步骤重建的伪 bulk）

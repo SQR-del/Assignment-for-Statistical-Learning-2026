@@ -1,0 +1,21 @@
+﻿cell_type,source,weight,attenuation
+NK cells,T cells CD4+,0.4382311473,0.209014984
+NK cells,T cells CD8+,0,0.209014984
+NK cells,T regulatory cells,0.5617688527,0.209014984
+T cells CD4+,NK cells,0.4093511259,0.2638408407
+T cells CD4+,T cells CD8+,0.2238253115,0.2638408407
+T cells CD4+,T regulatory cells,0.3668235626,0.2638408407
+T cells CD8+,NK cells,0.001151400312,0.3623424142
+T cells CD8+,T cells CD4+,0.4443280738,0.3623424142
+T cells CD8+,T regulatory cells,0.5545205259,0.3623424142
+T regulatory cells,NK cells,0.3448386579,0.3439827828
+T regulatory cells,T cells CD4+,0.2688960088,0.3439827828
+T regulatory cells,T cells CD8+,0.3862653332,0.3439827828
+B cells,NK cells,0.5867604568,0.3566216825
+B cells,T cells CD4+,0.1950179602,0.3566216825
+B cells,T cells CD8+,0.03403047444,0.3566216825
+B cells,T regulatory cells,0.1841911086,0.3566216825
+Myeloid cells,NK cells,0.4906712842,0.3566216825
+Myeloid cells,T cells CD4+,0.3192323426,0.3566216825
+Myeloid cells,T cells CD8+,0,0.3566216825
+Myeloid cells,T regulatory cells,0.1900963732,0.3566216825

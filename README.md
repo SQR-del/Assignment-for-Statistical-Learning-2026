@@ -2,6 +2,17 @@
 
 任务：已知药物在 NK 和三类 T 细胞中的差异表达标签（signed −log10 p，18,211 个基因），以及 B 细胞和髓系细胞中 15 个锚点药的标签，预测 B 细胞和髓系细胞其余 255 个"细胞类型 × 药物"组合。评价指标为 MRRMSE（逐行 RMSE 的均值）。
 
+## 四个研究问题
+
+| 研究问题 | 主要结果与材料 |
+|---|---|
+| 一、怎样预测未测组合？ | [验证设计](3_validation/) · [模型比较](4_models/) · [赛后评分](5_official_scores/)。最终融合模型为 15 号。 |
+| 二、样本范围变化如何影响标签，能否校准？ | [标签重建](2_label_generation/) · [固定锚点校准与复现](reports/row_se_20261216/)。58 个已测组合的幅度变化率 MAE 从 12.83 降至 6.85 个百分点。 |
+| 三、预测误差离实验噪声有多远？ | [噪声分析](6_noise_floor/)。在可重抽样的 451 个组合上，融合模型误差为 0.769，对照噪声估计为 0.641。另有 63 个组合未纳入噪声估计。 |
+| 四、靶点相对表达与作用方式能否解释响应差异？ | [关联与迁移分析](7_target_expression/)。在 120 种药的四组比较中，表达与特异性的秩相关接近零，作用方式相同的药对更相似。 |
+
+在项目根目录执行 `python -X utf8 reports/row_se_20261216/reproduce/verify.py` 即可核对问题二的主表和配对分析，只需 NumPy 和 pandas。
+
 ## 当前结果
 
 最终模型是**融合模型**（`4_models/anchor_transfer/15_blend_v2`）：
@@ -26,7 +37,7 @@
 | `6_noise_floor/` | 问题三：实验噪声让预测最多能准到什么程度。通俗版结论在 `README.md`，方法与全部数字在 `技术细节.md` |
 | `7_target_expression/` | 问题四：细胞对药的特殊反应，能不能用药物靶点来解释。通俗版结论在 `README.md`，方法与全部数字在 `技术细节.md` |
 | `src/` | 各方法共用的模型代码 |
-| `reports/` | 开题报告（`proposal/`）、中期报告（`midterm/`，含画图脚本） |
+| `reports/` | 开题报告（`proposal/`）、中期报告（`midterm/`，含画图脚本）、[问题二期末分析](reports/row_se_20261216/) |
 | `archive/` | 已移除的方法和重组前的历次实验记录 |
 | `tools/` | 目录重组用的脚本（2026-11-16；2026-12-04 用 `restructure_q3.py`、`restructure_q4.py` 把问题三、四移入 `6_noise_floor/`、`7_target_expression/`） |
 
@@ -38,7 +49,7 @@
 /home/sqr/NIPS 2023 Single-Cell Perturbation Prediction/
 ```
 
-代码需要服务器上的数据和 GPU。在项目根目录运行，例如：
+重新训练最终融合模型需要竞赛数据和 GPU。在项目根目录运行，例如：
 
 ```bash
 python 4_models/anchor_transfer/15_blend_v2/run.py            # 内部验证

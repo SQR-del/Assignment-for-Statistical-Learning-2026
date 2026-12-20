@@ -8,7 +8,8 @@
 #     small_noPC_r  DMSO + A_r              （样本少，但没有阳性对照）
 #     mid_r         DMSO + 阳性对照 + B_r   （中等规模；只保存 A_r 的行）
 #   r = 0 用真实的 15 种锚点药
-source("/home/sqr/NIPS 2023 Single-Cell Perturbation Prediction/2_label_generation/fitlib.R")
+script <- sub("^--file=", "", grep("^--file=", commandArgs(), value = TRUE)[1])
+source(file.path(dirname(normalizePath(script)), "fitlib.R"))
 suppressMessages(library(parallel))
 a <- commandArgs(trailingOnly = TRUE); ct <- a[1]; R <- as.integer(a[2]); nc <- as.integer(a[3])
 dat <- load_ct(ct); out <- file.path(Q2, "sim", tag(ct))

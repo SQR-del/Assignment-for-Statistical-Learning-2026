@@ -3,8 +3,8 @@ import os
 import numpy as np, pandas as pd
 from scipy import stats, special
 
-P = "/home/sqr/NIPS 2023 Single-Cell Perturbation Prediction"
-Q2 = P + "/2_label_generation"
+Q2 = os.path.dirname(os.path.abspath(__file__))
+P = os.path.dirname(Q2)
 LN10 = np.log(10.0)
 DMSO = "Dimethyl Sulfoxide"; PC = ("Belinostat", "Dabrafenib")
 TNK = ["NK cells", "T cells CD4+", "T cells CD8+", "T regulatory cells"]
