@@ -52,4 +52,4 @@ for nm, ks in (("T/NK", tnk), ("B+髓系", [k for k in rec if k[0] not in TNK]))
         for _ in range(2000):
             pick = rng.choice(u, len(u)); bs.append(np.mean(np.concatenate([d[names == x] for x in pick])))
         out("   %-8s %-6s 平均差 %+.4f  95%% 区间 [%+.4f, %+.4f]  更好的行占 %.0f%%" % (nm, m, d.mean(), np.quantile(bs, .025), np.quantile(bs, .975), 100 * (d < 0).mean()))
-open(Q2 + "/../补充_校准后的预测检验/results/effect_space_probe.txt", "w").write("\n".join(lines) + "\n")
+open(os.path.join(os.path.dirname(__file__), "results", "effect_space_probe.txt"), "w", encoding="utf-8").write("\n".join(lines) + "\n")

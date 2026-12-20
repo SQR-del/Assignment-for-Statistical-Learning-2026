@@ -21,3 +21,12 @@
 - [validate.py](validate.py) 与 [原始消融结果](results/rows.csv)保留第一版融合的分析，供第三问交叉核对。
 
 补充表按 `proto, name, row` 对齐原版数据，保留逐行误差的原始精度。复现实验时可查看[当时的训练代码与结果](https://github.com/SQR-del/Assignment-for-Statistical-Learning-2026/tree/c5fb27e9048b17f227cb8e9815d2e019c6f19568/Q1_跨细胞预测模型/模型/)。[当前复算程序](../../Q1_跨细胞预测模型/report.py)直接使用仓库中的表格。
+
+## 协议 A 下的锚点尺度对齐检验
+
+用同一个局部核岭回归模型预测 514 个留出组合，分别给它小样本锚点标签、只校正自由度后的标签和全样本锚点标签。期末报告表 4 检验已测锚点的幅度校准，这里考察未测组合的预测误差。只调整自由度时，四组误差变化的配对 95% 区间都包含零。
+
+- [整体检验](12_krr_aligned.py) · [逐行误差](results/krr_aligned_rows.csv) · [分组 MRRMSE](results/krr_aligned_summary.txt)
+- [强元素检验](12b_krr_aligned_strong.py) · [误差与配对区间](results/krr_aligned_strong.txt)
+
+重跑时先按[问题二的说明](../../Q2_锚点药的标签幅度变化与校准/4.3-4.4_锚点药校准与效果检验/)生成固定划分的拟合缓存，再在本目录运行 `python 12_krr_aligned.py` 和 `python 12b_krr_aligned_strong.py`。

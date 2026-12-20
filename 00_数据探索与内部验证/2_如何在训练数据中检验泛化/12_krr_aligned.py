@@ -3,24 +3,24 @@
 协议 A 中，被当作新细胞的 T/NK 细胞的可见行（15 个锚点 + 2 个阳性对照；KRR 不用阳性对照）换成：
   small  小模型标签（只用这 17 种药 + DMSO 拟合，sim/<细胞>/small_r00，官方流程），不校正 —— 真实任务中的处境
   calib  小模型标签先按自由度换算到大模型尺度（标签 -> t -> 标签），即只校正因素一
-  full   官方标签（大模型）—— 完美校正，给出任何尺度校正所能达到的上限
+  full   全样本锚点标签，作为尺度对齐的参照
 被预测的行始终是官方标签。协议 V 不受影响，不计算。
-用法: python3 12_krr_aligned.py      输出: results/krr_aligned_rows.csv  out/krr_aligned_summary.txt
+用法: python3 12_krr_aligned.py      输出: results/krr_aligned_rows.csv  results/krr_aligned_summary.txt
 """
 import os, sys
 import numpy as np, pandas as pd
 from scipy import stats
 HERE = os.path.dirname(os.path.abspath(__file__)); PROJ = os.path.dirname(os.path.dirname(HERE))
-sys.path[:0] = [os.path.join(PROJ, "Q1_跨细胞预测模型/src"), os.path.join(PROJ, "00_数据探索与内部验证/2_如何在训练数据中检验泛化"), os.path.join(HERE, "../4.1_标签的计算与复现")]
+sys.path[:0] = [os.path.join(PROJ, "Q1_跨细胞预测模型/src"), HERE, os.path.join(PROJ, "Q2_锚点药的标签幅度变化与校准/4.1_标签的计算与复现")]
 import harness
 from common import Table, rms
-from q2lib import slp_from_t, tag, NG
+from q2lib import Q2, slp_from_t, tag, NG
 
 OUT = os.path.join(HERE, "results")
 
 
 def small_labels(ct):
-    d = os.path.join(HERE, "../4.1_标签的计算与复现/sim", tag(ct)); comp = pd.read_csv(d + "/small_r00/compounds.csv")
+    d = os.path.join(Q2, "sim", tag(ct)); comp = pd.read_csv(d + "/small_r00/compounds.csv")
     A = np.fromfile(d + "/small_r00/slp.f64", dtype="<f8").reshape(len(comp), NG)
     return dict(zip(comp.sm_name, A)), float(pd.read_csv(d + "/small_r00/scalars.csv").df_total[0]), float(pd.read_csv(d + "/full/scalars.csv").df_total[0])
 
@@ -58,4 +58,4 @@ for ct, g in W.groupby("cell"):
         d = (g[m] - g.small).to_numpy(); B = np.array([d[rng.integers(0, len(d), len(d))].mean() for _ in range(10000)])
         lo, hi = np.quantile(B, [.025, .975]); row += " | %s-small %+.4f [%+.4f, %+.4f]" % (m, d.mean(), lo, hi)
     out(row)
-open(OUT + "/krr_aligned_summary.txt", "w").write("\n".join(lines) + "\n")
+open(OUT + "/krr_aligned_summary.txt", "w", encoding="utf-8").write("\n".join(lines) + "\n")

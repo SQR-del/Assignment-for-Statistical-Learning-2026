@@ -11,7 +11,7 @@
 import os, sys
 import numpy as np, pandas as pd
 HERE = os.path.dirname(os.path.abspath(__file__)); PROJ = os.path.dirname(os.path.dirname(HERE))
-sys.path[:0] = [os.path.join(PROJ, "Q1_跨细胞预测模型/src"), os.path.join(PROJ, "00_数据探索与内部验证/2_如何在训练数据中检验泛化"), os.path.join(HERE, "../4.1_标签的计算与复现")]
+sys.path[:0] = [os.path.join(PROJ, "Q1_跨细胞预测模型/src"), HERE, os.path.join(PROJ, "Q2_锚点药的标签幅度变化与校准/4.1_标签的计算与复现")]
 import harness
 from common import Table
 src = open(os.path.join(HERE, "12_krr_aligned.py"), encoding="utf-8").read()
