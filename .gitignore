@@ -6,7 +6,7 @@ submissions/methods/upload_7z/
 __pycache__/
 *.pyc
 
-# nn_v2 的 Kaggle 提交压缩包（约 125 MB），可在服务器上用 methods/nn_v2_lab/run_export.py 重新生成
+# nn_v2 的 Kaggle 提交压缩包（约 125 MB），可在服务器上用 methods/调参与消融/run_export.py 重新生成
 submissions/nn_v2/
 
 # 生成的输出，只在服务器上（2026-11-16 重组后）
@@ -14,32 +14,32 @@ submissions/nn_v2/
 /submissions/
 
 # LaTeX 编译产物与报告的旧稿、草图
-reports/**/*.aux
-reports/**/*.log
-reports/**/*.out
-reports/**/*.synctex.gz
-reports/midterm/midterm_v1_old.*
-reports/midterm/fig1.*
-reports/midterm/fig_*.png
-reports/midterm/tm_02_coverage.png
-reports/midterm/tm_04_crosscell_corr.png
+报告/**/*.aux
+报告/**/*.log
+报告/**/*.out
+报告/**/*.synctex.gz
+报告/中期报告/midterm_v1_old.*
+报告/中期报告/fig1.*
+报告/中期报告/fig_*.png
+报告/中期报告/tm_02_coverage.png
+报告/中期报告/tm_04_crosscell_corr.png
 
 # 原始文件和按各问题重建的本地缓存
 /data/
-/q2_calibration/01_labels/adata_excluded_ids.csv.zip
-/q2_calibration/01_labels/cache_official/
-/q2_calibration/01_labels/official_fit/
-/q2_calibration/01_labels/sim/
-/q2_calibration/01_labels/weights_exp/
-/q2_calibration/*/logs/
-/q3_noise/cache_cells/
-/q3_noise/fit_store/
-/q3_noise/resample/
-/q3_noise/cal/
-/q3_noise/dbl/
-/q3_noise/tri/
-/q3_noise/split/
-/q3_noise/logs/
-/q4_specificity/01_association/outputs/interaction_resid.npz
-/q4_specificity/03_transfer/out/cache/
+/Q2_锚点药的标签幅度变化与校准/4.1_标签的计算与复现/adata_excluded_ids.csv.zip
+/Q2_锚点药的标签幅度变化与校准/4.1_标签的计算与复现/cache_official/
+/Q2_锚点药的标签幅度变化与校准/4.1_标签的计算与复现/official_fit/
+/Q2_锚点药的标签幅度变化与校准/4.1_标签的计算与复现/sim/
+/Q2_锚点药的标签幅度变化与校准/4.1_标签的计算与复现/weights_exp/
+/Q2_锚点药的标签幅度变化与校准/*/logs/
+/Q3_实验噪声与预测误差/cache_cells/
+/Q3_实验噪声与预测误差/fit_store/
+/Q3_实验噪声与预测误差/resample/
+/Q3_实验噪声与预测误差/cal/
+/Q3_实验噪声与预测误差/dbl/
+/Q3_实验噪声与预测误差/tri/
+/Q3_实验噪声与预测误差/split/
+/Q3_实验噪声与预测误差/logs/
+/Q4_靶点表达、作用方式与细胞特异性响应/6.1_靶点相对表达与响应特异性/outputs/interaction_resid.npz
+/Q4_靶点表达、作用方式与细胞特异性响应/6.3_共享靶点与预测修正/out/cache/
 /reports/row_se_20261216/row_estimates/*.npz
