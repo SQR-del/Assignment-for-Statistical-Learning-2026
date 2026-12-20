@@ -96,7 +96,7 @@ say("sum(预测)/sum(实测) = %.3f（标准 [0.90, 1.10]：%s）；不换算 = 
 
 
 # ---------------- 三、测试行的噪声 ----------------
-pseudo = pd.read_csv(os.path.join(Q3, "补充_噪声来源/results", "stage2_pseudo.csv")); cells_share = pseudo.groupby("cell_type").cells_of_own.mean()
+pseudo = pd.read_csv(os.path.join(Q3, "5.1b_对照孔重分组/results", "stage2_pseudo.csv")); cells_share = pseudo.groupby("cell_type").cells_of_own.mean()
 # 2026-11-30 修正（外部复核指出）：*_kaggle_ids.csv 的 id 是 Kaggle 顺序 = 按 (cell_type, sm_name) 排序，
 # 不是 data/id_map.csv 的 id（B/髓系交替）。原版按 id_map 的 id 取预测，255 行全部错配。
 idm = pd.read_csv(os.path.join(P, "data", "id_map.csv")).sort_values(["cell_type", "sm_name"]).reset_index(drop=True)

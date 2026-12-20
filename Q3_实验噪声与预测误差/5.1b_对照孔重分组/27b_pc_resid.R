@@ -8,7 +8,7 @@
 #   excess = resvar - cellvar = 孔一级技术噪声（细胞抽样以外）。比较对照与 DMSO 的 resvar、excess。
 #   注意：细胞级重抽样会低估 cellvar（阶段 1b：低表达基因只有真值的 0.65-0.8），所以 excess 偏高，对两组的影响方向相同。
 #   只用每孔细胞数 >= 6 的孔；可用孔 < 30 的组跳过。基因按 log-CPM 均值分五档。
-# 用法: Rscript 27b_pc_resid.R "<细胞类型>"   输出: Q3_实验噪声与预测误差/补充_噪声来源/results/stage2_pc_resid_<tag>.csv
+# 用法: Rscript 27b_pc_resid.R "<细胞类型>"   输出: Q3_实验噪声与预测误差/5.1b_对照孔重分组/results/stage2_pc_resid_<tag>.csv
 script <- sub("^--file=", "", grep("^--file=", commandArgs(), value = TRUE)[1])
 source(file.path(dirname(normalizePath(script)), "../5.1a_孔内重抽样/12_fastlib.R"))
 ct <- commandArgs(trailingOnly = TRUE)[1]; B <- 30; set.seed(272727)
@@ -26,5 +26,5 @@ for (gn in names(grp)) {
     out <- rbind(out, data.frame(cell_type = ct, group = gn, wells = length(j), df = df, med_cells = median(S$n_cells[j]), expr_q = q,
                                  resvar = mean(rv[g]), cellvar = mean(mcv[g]), excess = mean(rv[g] - mcv[g]))) }
 }
-write.csv(out, file.path(Q3, "补充_噪声来源/results", paste0("stage2_pc_resid_", tag(ct), ".csv")), row.names = FALSE)
+write.csv(out, file.path(Q3, "5.1b_对照孔重分组/results", paste0("stage2_pc_resid_", tag(ct), ".csv")), row.names = FALSE)
 cat(ct, "done\n")

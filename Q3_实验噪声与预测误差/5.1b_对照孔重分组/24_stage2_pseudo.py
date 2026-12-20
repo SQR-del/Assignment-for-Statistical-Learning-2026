@@ -5,7 +5,7 @@
   k2_bc,g             = 细胞抽样部分（阶段 1b 校正后的 k^2；校正后仍约偏低 8%，见阶段 1b）
   孔一级技术噪声       = 自身部分 - 细胞抽样部分
 对基因取平均（每隔 3 个基因取 1 个，与 23 相同），按表达量五分位也给出。另给标签尺度：bc_shape 下限 / 伪药标签均方。
-这里没有通过/不通过的标准，16 个伪药全部列出（Q3_实验噪声与预测误差/补充_噪声来源/results/stage2_pseudo.csv）。
+这里没有通过/不通过的标准，16 个伪药全部列出（Q3_实验噪声与预测误差/5.1b_对照孔重分组/results/stage2_pseudo.csv）。
 """
 import os, glob, importlib.util
 import numpy as np, pandas as pd
@@ -53,7 +53,7 @@ if __name__ == "__main__":
     with Pool(32) as p: D = pd.DataFrame(p.map(one, runs))
     D["cells_of_own"] = D.cells_bc / D.own; D["cells_of_total"] = D.cells_bc / D.t2; D["tech_of_own"] = 1 - D.cells_of_own
     D["floor_of_label"] = D.floor_bc / D.label_ms
-    D.to_csv(os.path.join(Q3, "补充_噪声来源/results", "stage2_pseudo.csv"), index=False)
+    D.to_csv(os.path.join(Q3, "5.1b_对照孔重分组/results", "stage2_pseudo.csv"), index=False)
     out = []
     def say(x=""): print(x); out.append(x)
     say("DMSO 伪药（t 尺度，基因平均）：总噪声 E t^2、其中自身 3 孔部分、DMSO 参照部分、阳性对照（行/板系数）部分，以及细胞抽样（k^2_bc）")
@@ -67,4 +67,4 @@ if __name__ == "__main__":
     say("按表达量五分位：细胞抽样 / 自身 3 孔部分（16 个伪药的平均）")
     Q = pd.DataFrame({ct: [(d["cells_q%d" % i] / d["own_q%d" % i]).mean() for i in range(1, 6)] for ct, d in g}, index=["q1(低)", "q2", "q3", "q4", "q5(高)"]).T
     say(Q.round(3).to_string())
-    open(os.path.join(Q3, "补充_噪声来源/results", "stage2_pseudo.txt"), "w").write("\n".join(out) + "\n")
+    open(os.path.join(Q3, "5.1b_对照孔重分组/results", "stage2_pseudo.txt"), "w").write("\n".join(out) + "\n")

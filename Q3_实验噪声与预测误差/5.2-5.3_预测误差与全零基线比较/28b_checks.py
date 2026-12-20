@@ -43,7 +43,7 @@ say(R.round(4).to_string(index=False))
 say("E D(y,几何中位数)/E D(y,均值)：%.4f–%.4f；E D(y,均值)/sqrt(E D^2)：%.4f–%.4f；半距离/sqrt(E D^2)：%.4f–%.4f（0.7071 为理论值）" % (
     R["gmed/mean"].min(), R["gmed/mean"].max(), R["mean/root"].min(), R["mean/root"].max(), R["half/root"].min(), R["half/root"].max()))
 
-P2 = pd.read_csv(os.path.join(Q3, "补充_噪声来源/results", "stage2_pseudo.csv"))
+P2 = pd.read_csv(os.path.join(Q3, "5.1b_对照孔重分组/results", "stage2_pseudo.csv"))
 c_mean = P2.groupby("cell_type").cells_of_own.mean(); c_sum = P2.groupby("cell_type").apply(lambda d: d.cells_bc.sum() / d.own.sum())
 say(); say("== (b) 细胞抽样占自身噪声：各伪药比值的平均 vs sum(cells)/sum(own) ==")
 say(pd.DataFrame({"mean_of_ratios": c_mean, "ratio_of_sums": c_sum}).round(3).to_string())

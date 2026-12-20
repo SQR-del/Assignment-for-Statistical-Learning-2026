@@ -52,7 +52,7 @@ for step in ("step_response", "step_assoc", "step_permutation", "step_pairwise",
 F = pd.read_csv(Q3 + "/5.1a_孔内重抽样/results/stage1b_rows.csv")
 RUN = {v: k for k, v in TAGS.items()}; F = F[F.run.isin(["NK_cells", "T_cells_CD4_", "T_cells_CD8_", "T_regulatory_cells"])].copy()
 F["cell_type"] = F.run.map(RUN); F = F[F.in_scope & F.floor_bc_shape.notna()]
-share = pd.read_csv(Q3 + "/补充_噪声来源/results/stage2_pseudo.csv").groupby("cell_type").cells_of_own.mean()
+share = pd.read_csv(Q3 + "/5.1b_对照孔重分组/results/stage2_pseudo.csv").groupby("cell_type").cells_of_own.mean()
 F["noise_strict"] = F.floor_bc_shape; F["noise_ext"] = F.floor_bc_shape / F.cell_type.map(share)
 SP = pd.read_csv(OUT + "/specificity.csv").merge(F[["cell_type", "sm_name", "noise_strict", "noise_ext"]], on=["cell_type", "sm_name"], how="left")
 SP["noise_share_strict"] = 0.745 * SP.noise_strict / SP.spec ** 2; SP["noise_share_ext"] = 0.745 * SP.noise_ext / SP.spec ** 2

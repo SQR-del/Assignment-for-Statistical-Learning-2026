@@ -32,7 +32,7 @@ E = E.merge(F[["tag", "sm_name", "ci", "in_scope", "label_ms", "floor_bc_shape",
             on=["tag", "sm_name"], how="left")
 h = E.label_ms.notna(); assert np.allclose(E.zero[h] ** 2, E.label_ms[h], rtol=1e-4), "label_ms 与 de_train 不一致"
 print("协议 A 查询行 %d，其中没有下限（某孔只有 1 个细胞）%d 行" % (len(E), (~h).sum()))
-cells_of_own = pd.read_csv(Q3 + "/补充_噪声来源/results/stage2_pseudo.csv").groupby("cell_type").cells_of_own.mean()
+cells_of_own = pd.read_csv(Q3 + "/5.1b_对照孔重分组/results/stage2_pseudo.csv").groupby("cell_type").cells_of_own.mean()
 
 
 def kappa(tag, ci):

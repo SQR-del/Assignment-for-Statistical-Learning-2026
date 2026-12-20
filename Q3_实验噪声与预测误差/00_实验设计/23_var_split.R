@@ -2,7 +2,7 @@
 # lmFit 的加权系数 b = (X'WX)^-1 X'W y，对比 c'b = sum_i a_i y_i，a_i = w_i x_i' (X'WX)^-1 c。
 # 若各孔噪声独立、方差 sigma^2 / w_i（voom 的模型），则 Var(c'b) = sigma^2 sum_i a_i^2 / w_i = sigma^2 c'(X'WX)^-1 c。
 # 拆成：own（这种药自己的 3 孔）、dmso（DMSO 参照孔）、pc（阳性对照孔）、other（其他药的孔，通过供体/板/行系数进入）。
-# 同时给出同方差（w = 1）时的拆分，作为核对：普通药对 48 孔 DMSO 时，own 份额 = 48/59（README 第 4 节）。
+# 同时给出同方差（w = 1）时的拆分，作为核对：普通药对 48 孔 DMSO 时，own 份额 = 48/59（等权设计下的参照值）。
 # 用法: Rscript 23_var_split.R <fit_store 名> <核数>     输出: Q3_实验噪声与预测误差/split/<名>.csv（每隔 3 个基因取 1 个）
 script <- sub("^--file=", "", grep("^--file=", commandArgs(), value = TRUE)[1])
 source(file.path(dirname(normalizePath(script)), "../5.1a_孔内重抽样/12_fastlib.R"))

@@ -86,7 +86,7 @@ B = S[S.scope == "in_scope 451"].pivot(index="model", columns="noise", values="b
 B.to_csv(OUTD + "/below_floor.csv"); say("== 低于 floor 的行（%），451 个 in_scope 行，全部模型 =="); say(B.to_string()); say()
 
 # ---- 共享噪声份额（替换原版的 6.25%）----
-P2 = pd.read_csv(Q3 + "/补充_噪声来源/results/stage2_pseudo.csv"); own = P2.groupby("cell_type").own_share.mean()
+P2 = pd.read_csv(Q3 + "/5.1b_对照孔重分组/results/stage2_pseudo.csv"); own = P2.groupby("cell_type").own_share.mean()
 say("== 共享噪声（DMSO 参照 + 行 + 板）占对比方差的份额 ==")
 say("设计推算（等方差、真实药结构）：共享 = 1 - 48/59 = %.1f%%；原版只算 DMSO 参照：(1/45)/(1/3+1/45) = %.2f%%" % (100 * (1 - 48 / 59), 100 * (1 / 45) / (1 / 3 + 1 / 45)))
 say("加权拟合、伪药（阶段 2）：" + "；".join("%s %.1f%%" % (c, 100 * (1 - v)) for c, v in own.items()))

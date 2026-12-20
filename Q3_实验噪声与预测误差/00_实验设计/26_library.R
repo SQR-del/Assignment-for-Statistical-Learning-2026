@@ -5,7 +5,7 @@
 #   （50 个表达量分档的档内均值；阶段 2 发现零信号 t 含有随孔深度变化的表达量趋势，会污染跨基因相关）。
 # 四类位置关系：other / same_set（同组板不同行）/ same_row（同一行另一组板）/ same_row_set（同一行同组板）。
 # lambda 取使四类平均相关的残差平方和最小的值（格点 0-1，步长 0.005）；同时给出 lambda = 0 的推算以便比较。
-# 用法: Rscript 26_library.R     输出: Q3_实验噪声与预测误差/补充_噪声来源/results/stage2_library.txt, Q3_实验噪声与预测误差/补充_噪声来源/results/stage2_library_pairs.csv
+# 用法: Rscript 26_library.R     输出: Q3_实验噪声与预测误差/00_实验设计/results/stage2_library.txt, Q3_实验噪声与预测误差/00_实验设计/results/stage2_library_pairs.csv
 script <- sub("^--file=", "", grep("^--file=", commandArgs(), value = TRUE)[1])
 source(file.path(dirname(normalizePath(script)), "../5.1a_孔内重抽样/12_fastlib.R"))
 R1 <- read.csv(file.path(Q3, "5.1a_孔内重抽样/results", "stage1_rows.csv"))
@@ -34,5 +34,5 @@ for (tg in c("NK_cells", "T_cells_CD4_", "T_cells_CD8_", "T_regulatory_cells")) 
   lines <- c(lines, capture.output(print(round(tab, 3)))); print(round(tab, 3))
   allp <- rbind(allp, data.frame(tag = tg, d1 = comps[pr[, 1]], d2 = comps[pr[, 2]], cls = cls, r = O[pr]))
 }
-writeLines(lines, file.path(Q3, "补充_噪声来源/results", "stage2_library.txt"))
-write.csv(allp, file.path(Q3, "补充_噪声来源/results", "stage2_library_pairs.csv"), row.names = FALSE)
+writeLines(lines, file.path(Q3, "00_实验设计/results", "stage2_library.txt"))
+write.csv(allp, file.path(Q3, "00_实验设计/results", "stage2_library_pairs.csv"), row.names = FALSE)
