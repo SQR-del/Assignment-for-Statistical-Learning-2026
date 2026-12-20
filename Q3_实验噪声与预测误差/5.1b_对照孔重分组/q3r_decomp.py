@@ -1,6 +1,6 @@
 """q3r_decomp.py  修订版 E3.3 / E3.4：误差分解与"低于 floor"的比较（审计第三节第 1、2、5 条）。
 三种噪声定义并列：
-  D1 原版        每种细胞类型一个常数 = 原 null floor（原 outputs/dmso_null/null_floor_by_cell.csv，T/NK 10 次）
+  D1 原版        每种细胞类型一个常数 = 原 null floor（results/null_floor_by_cell.csv，T/NK 10 次）
   D2 修订零信号  逐行 = q3r_floor.py 的 floor_revised（官方流程 null 100 次 + 反卷积的信号放大）。情景估计，不是下界。
   D3 严格下限    逐行 = Q3_实验噪声与预测误差 阶段 1b 的细胞抽样下限（bc_shape；只有 451 个 in_scope 行）。是下界（偏保守）。
 行：协议 A（原报告的 P1）514 行；三种定义都在 451 个 in_scope 行上比较，D1/D2 另报全部 514 行。
@@ -9,7 +9,7 @@
   队友的 13 个方法（methods/*/rows.csv）只有逐行误差：只报 MRRMSE、excess 与低于 floor 的比例。
 分解与原版相同：a = <y, ŷ>/||ŷ||^2，方向 = ||y - aŷ||^2/G，幅度 = (a-1)^2 ||ŷ||^2/G，噪声 = min(噪声方差, 方向)。
 另：共享噪声的正确份额（替换原版只算 DMSO 参照的 6.25%）。
-输出: outputs/dmso_null_revised/decomp_summary.csv, decomp_rows.csv, below_floor.csv, decomp_report.txt
+输出: results/decomp_summary.csv, decomp_rows.csv, below_floor.csv, decomp_report.txt
 """
 import os, sys, glob, json
 import numpy as np, pandas as pd
@@ -25,7 +25,7 @@ def say(s=""): print(s, flush=True); OUT.append(s)
 A1 = pd.read_csv(Q3 + "/5.2-5.3_预测误差与全零基线比较/results/stage4_protoA_preds.csv"); A2 = pd.read_csv(Q3 + "/5.2-5.3_预测误差与全零基线比较/results/stage4_protoA_preds_v2.csv")
 base = A1[A1.variant == "blend"][["name", "row", "ms_y"]].copy(); base["sm_name"] = [tab.comps[tab.d_row[i]] for i in base.row]
 assert len(base) == 514
-D1 = pd.read_csv(Q3 + "/历史记录/teammate/outputs/dmso_null/null_floor_by_cell.csv").set_index("cell_type").null_floor
+D1 = pd.read_csv(OUTD + "/null_floor_by_cell.csv").set_index("cell_type").null_floor
 base["noise_D1"] = base.name.map(D1) ** 2
 FR = pd.read_csv(OUTD + "/floor_by_row.csv"); FR = FR[FR.group == "P1"][["cell_type", "sm_name", "floor_revised", "floor_plugin"]]
 base = base.merge(FR, left_on=["name", "sm_name"], right_on=["cell_type", "sm_name"], how="left").drop(columns="cell_type")
