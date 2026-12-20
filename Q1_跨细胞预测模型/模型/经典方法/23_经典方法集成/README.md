@@ -1,6 +1,6 @@
 # 23 经典方法集成
 
-来自组员分支 `singlecell-perturbation-project` 的第一轮提交（分支 REPORT.md §12）。模型代码原样保留在 `Q1_跨细胞预测模型/src/models_emb.py`、`Q1_跨细胞预测模型/src/nn_emb.py`，特征由 `Q1_跨细胞预测模型/src/common_emb.py` 的 `build_views` 构造，通过 `Q1_跨细胞预测模型/src/classic_adapter.py` 接入本仓库的验证框架。
+模型代码原样保留在 `Q1_跨细胞预测模型/src/models_emb.py`、`Q1_跨细胞预测模型/src/nn_emb.py`，特征由 `Q1_跨细胞预测模型/src/common_emb.py` 的 `build_views` 构造，通过 `Q1_跨细胞预测模型/src/classic_adapter.py` 接入本仓库的验证框架。
 
 **做法**：pca_ridge(α=10) + ridge(α=10) + PLS(20) + 核岭 RBF（dsig, csig，α=1） + KNN(k=5，距离加权) 的等权平均。组成按分支 REPORT.md §5 的表推断（分支现有代码里的 `ensemble` 已是 §13 调参后的另一版本）。
 
