@@ -50,7 +50,7 @@ def one(run):
 
 if __name__ == "__main__":
     runs = sorted(os.path.basename(d) for d in glob.glob(os.path.join(Q3, "resample", "*__pseudo_*")))
-    with Pool(32) as p: D = pd.DataFrame(p.map(one, runs))
+    with Pool(int(os.environ.get("NWORK", "32"))) as p: D = pd.DataFrame(p.map(one, runs))
     D["cells_of_own"] = D.cells_bc / D.own; D["cells_of_total"] = D.cells_bc / D.t2; D["tech_of_own"] = 1 - D.cells_of_own
     D["floor_of_label"] = D.floor_bc / D.label_ms
     D.to_csv(os.path.join(Q3, "5.1b_对照孔重分组/results", "stage2_pseudo.csv"), index=False)

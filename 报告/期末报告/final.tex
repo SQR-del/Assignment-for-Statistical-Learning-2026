@@ -366,24 +366,26 @@ B 细胞和髓系细胞的全样本标签未公开。我们在四类 T/NK 细胞
  \hat y'_{cj}=\hat y_{cj}
  +w\min(1,s_j/s_k)\bigl(y_{ck}-\hat y_{ck}^{(-j,-k)}\bigr).
 \]
-预测 $k$ 时同时隐藏 $j$ 和 $k$ 在细胞 $c$ 中的标签。$s_j$ 和 $s_k$ 分别为两种药物按第 2.1 节计算的响应强度。若 $j$ 的响应弱于 $k$，就按两者的强度比缩小修正量。我们先用局部核岭回归在 T/NK 细胞的 53 个组合上选定 $w=0.3$，再用融合模型在两类目标细胞的 16 个组合上检验修正效果。
+预测 $k$ 时同时隐藏 $j$ 和 $k$ 在细胞 $c$ 中的标签。按第 2.1 节计算响应强度 $s_j$ 和 $s_k$。选权时若留出的是三类来源细胞之一，计算两种药物的强度时都剔除该类细胞。
 
-\fig{1}{transfer}{字母相同的两种药物共享靶点。误差降幅为修正前的预测误差减去修正后的预测误差（$w=0.3$）。}
+原登记程序在选权时未作这一剔除，53 个组合中有 42 个的强度计算用到了留出标签。修正后，在这 53 个 T/NK 组合上，局部核岭回归在 $w=0.2$ 和 $0.3$ 时的平均误差分别为 1.2004975 和 1.2005468。按未舍入的误差选定 $w=0.2$，再在两个目标组的 16 个组合上检验。
+
+\fig{1}{transfer}{字母相同的两种药物共享靶点。误差降幅为原融合模型误差减去修正后误差（$w=0.2$）。}
 
 \begin{table}[H]\centering\small
-\caption{协议 V 中修正前后的平均预测误差。主分析取 $w=0.3$，另取 $w=0.5$ 作比较。}\label{tab:transfer}
-\begin{tabular*}{.94\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\caption{协议 V 的平均预测误差。主分析取 $w=0.2$，保留原选权结果 $0.3$ 和敏感性分析 $0.5$。}\label{tab:transfer}
+\begin{tabular*}{.94\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
 \toprule
-细胞类型 & 修正前 & $w=0.3$ & $w=0.5$ & $w=0.3$ 时误差下降的组合数\\\midrule
-B 细胞 & 1.714 & 1.378 & 1.272 & 6/8\\
-髓系细胞 & 2.761 & 2.997 & 3.223 & 3/8\\
-全部 & 2.237 & 2.188 & 2.247 & 9/16\\
+细胞类型 & 修正前 & $w=0.2$ & $w=0.3$ & $w=0.5$ & $w=0.2$ 时误差下降的组合数\\\midrule
+B 细胞 & 1.714 & 1.475 & 1.378 & 1.272 & 6/8\\
+髓系细胞 & 2.761 & 2.902 & 2.997 & 3.223 & 3/8\\
+全部 & 2.237 & 2.189 & 2.188 & 2.247 & 9/16\\
 \bottomrule
 \end{tabular*}
 \end{table}
-修正后，16 个组合中有 9 个的预测误差下降，平均预测误差从 2.237 降至 2.188。对共享靶点但作用方式不同的 A、B、C 三对药物，12 个组合的平均预测误差反而从 1.609 升至 1.645。
+取 $w=0.2$ 时，16 个组合中有 9 个的预测误差下降，平均误差从 2.237 降至 2.189。对共享靶点但作用方式不同的 A、B、C 三对药物，12 个组合的平均误差从 1.609 升至 1.626。
 
-改进主要来自 D1 和 D2 在 B 细胞中的两个组合。去掉这两个组合，剩下 14 个组合的平均预测误差从 2.065 升至 2.195。D1 和 D2 恰好是唯一一对作用方式相同的锚点药，但修正效果也随细胞类型而变。以 D2 为例，修正后预测误差在 B 细胞中下降了 1.359，在髓系细胞中却上升了 1.383。
+改进主要来自唯一一对作用方式相同的药物 D1、D2 在 B 细胞中的两个组合。去掉这两个组合，剩下 14 个组合的平均误差从 2.065 升至 2.140。以 D2 为例，修正后预测误差在 B 细胞中下降了 0.965，在髓系细胞中却上升了 0.869。
 
 \textbf{借用同靶点药物的预测残差，难以在不同细胞类型中稳定提高预测精度。}
 
@@ -416,7 +418,7 @@ B 细胞 & 1.714 & 1.378 & 1.272 & 6/8\\
 \end{table}
 
 \subsection*{代码与数据可用性声明（Code and Data Availability Statement）}
-原始数据来自 Kaggle 竞赛页面\cite{competition}，获取须遵守平台的访问与使用条款。\href{https://github.com/SQR-del/Assignment-for-Statistical-Learning-2026/tree/main}{本组代码仓库}提供模型训练与验证、赛后评分、标签重建、噪声估计和靶点分析的代码与结果。源文件包附有图表数据和复算脚本。主要程序和复现范围见附录。
+原始数据来自 Kaggle 竞赛页面\cite{competition}，获取须遵守平台的访问与使用条款。\href{https://github.com/SQR-del/Assignment-for-Statistical-Learning-2026/tree/main}{本组代码仓库}提供模型训练与验证、赛后评分、标签重建、噪声估计和靶点分析的代码与结果。仓库和随稿源文件包均附图表数据与复算脚本。\href{https://github.com/SQR-del/Assignment-for-Statistical-Learning-2026/blob/main/REPRODUCE.md}{复现说明}与附录列出运行步骤。
 
 \subsection*{AI 辅助使用声明（AI Assistance Statement）}
 本组使用 ChatGPT、Claude 和 DeepSeek 辅助检索公开方案、讨论统计方法、编写及调试部分分析和作图代码，并辅助起草正文和整理 LaTeX 排版。结果核查包括逐项比对重建标签与公开标签、根据各组合的误差重算综合指标、复核校准明细、噪声估计、药物配对和置换检验结果。方法依据以竞赛说明、原始文献和实际运行代码为准。研究判断和报告内容由小组负责。
@@ -444,7 +446,7 @@ Smyth GK. Linear models and empirical Bayes methods for assessing differential e
 \end{thebibliography}
 
 \section*{附录\quad 结果核对与复现入口}
-\noindent 仓库首页按四个研究问题列出复算命令。下表的 Q1 至 Q4 指根目录下以相应编号开头的文件夹。
+\noindent 仓库首页及 \texttt{REPRODUCE.md} 列出复算命令。Q1 至 Q4 对应根目录下的四个问题。
 \begin{table}[H]\centering\small
 \begin{tabularx}{\linewidth}{@{}p{2.9cm}>{\raggedright\arraybackslash}X@{}}
 \toprule

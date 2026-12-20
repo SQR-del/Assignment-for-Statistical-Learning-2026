@@ -1,0 +1,11 @@
+cell,quintile,median_se,count_genes,count_drugs
+B cells,1,0.631312757,11867,12
+B cells,2,0.562501705,11867,12
+B cells,3,0.406138297,11867,12
+B cells,4,0.28834029,11867,12
+B cells,5,0.186165011,11867,12
+Myeloid cells,1,0.614809095,14390,13
+Myeloid cells,2,0.4924979,14390,13
+Myeloid cells,3,0.278700638,14390,13
+Myeloid cells,4,0.18003249,14390,13
+Myeloid cells,5,0.129386625,14390,13

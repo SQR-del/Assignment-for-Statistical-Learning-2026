@@ -1,3 +1,4 @@
+selected w = 0.2
 == mechanism annotation of the four pairs ==
   Alvocidib              CDK inhibitor                       | Palbociclib            CDK4/6 inhibitor
   Dactolisib             PI3K/mTOR inhibitor                 | Idelalisib             PI3Kdelta inhibitor
@@ -5,45 +6,45 @@
   MLN 2238               proteasome inhibitor                | Oprozomib (ONX 0912)   proteasome inhibitor
 
 == model: blend ==
-   cell         drug      partner  err_with_p  err_without_p  cos_miss  borrow_opt  borrow_used  size_ratio_target  size_ratio_TNK  cos_TNK_resp  cos_TNK_inter  noise_share_rp  consistent_w03  used_w03
-      B    Alvocidib  Palbociclib       2.519          2.450    -0.114      -0.465        0.300             14.863          25.305        -0.240            NaN           0.679           2.477     2.547
-      B  Palbociclib    Alvocidib       0.615          0.619    -0.096      -0.024        0.012              0.067           0.040        -0.240            NaN             NaN           0.623     0.619
-      B   Dactolisib   Idelalisib       1.207          1.203     0.234       0.332        0.300              2.052           2.896         0.346          0.144           0.455           1.166     1.174
-      B   Idelalisib   Dactolisib       0.845          0.851     0.234       0.164        0.104              0.487           0.345         0.346          0.144           0.271           0.829     0.825
-      B    Foretinib         R428       0.832          0.840     0.262       0.263        0.291              1.105           0.971         0.549         -0.031           0.451           0.805     0.803
-      B         R428    Foretinib       0.803          0.831     0.242       0.231        0.300              0.905           1.030         0.549         -0.031           0.450           0.797     0.781
-      B     MLN 2238 Oprozomib (O       3.633          5.856     0.886       0.618        0.296              1.149           0.986         0.954            NaN             NaN           4.410     2.378
-      B Oprozomib (O     MLN 2238       3.256          5.209     0.882       0.490        0.300              0.870           1.014         0.954            NaN             NaN           3.571     1.897
-Myeloid    Alvocidib  Palbociclib       3.161          2.975     0.032       0.159        0.300             10.712          25.305        -0.240            NaN           0.571           2.976     3.160
-Myeloid  Palbociclib    Alvocidib       0.652          0.646     0.089       0.019        0.012              0.093           0.040        -0.240            NaN             NaN           0.646     0.650
-Myeloid   Dactolisib   Idelalisib       2.953          2.855    -0.102      -0.337        0.300              3.626           2.896         0.346          0.144           0.416           2.884     2.992
-Myeloid   Idelalisib   Dactolisib       0.903          0.897    -0.198      -0.063        0.104              0.276           0.345         0.346          0.144           0.097           0.962     1.004
-Myeloid    Foretinib         R428       1.833          1.836    -0.106      -0.065        0.291              0.892           0.971         0.549         -0.031           0.058           2.057     2.107
-Myeloid         R428    Foretinib       2.980          2.966    -0.091      -0.148        0.300              1.121           1.030         0.549         -0.031           0.141           3.036     3.079
-Myeloid     MLN 2238 Oprozomib (O       6.561          6.486     0.079       0.155        0.296              2.009           0.986         0.954            NaN             NaN           6.223     6.557
-Myeloid Oprozomib (O     MLN 2238       3.044          3.343    -0.553      -0.259        0.300              0.498           1.014         0.954            NaN             NaN           3.254     4.427
-  mean err: with p visible 2.237 | p hidden 2.491 | used rule 2.188 | consistent variant 2.295
+   cell         drug      partner err_with_p err_without_p cos_miss borrow_opt borrow_used size_ratio_target size_ratio_TNK cos_TNK_resp cos_TNK_inter noise_share_rp consistent_selected used_selected
+      B    Alvocidib  Palbociclib      2.519         2.450   -0.114     -0.465       0.200            14.863         25.305       -0.240           NaN          0.679               2.467         2.536
+      B  Palbociclib    Alvocidib      0.615         0.619   -0.096     -0.024       0.008             0.067          0.040       -0.240           NaN            NaN               0.621         0.617
+      B   Dactolisib   Idelalisib      1.207         1.203    0.234      0.332       0.200             2.052          2.896        0.346         0.144          0.455               1.173         1.179
+      B   Idelalisib   Dactolisib      0.845         0.851    0.234      0.164       0.069             0.487          0.345        0.346         0.144          0.271               0.834         0.830
+      B    Foretinib         R428      0.832         0.840    0.262      0.263       0.194             1.105          0.971        0.549        -0.031          0.451               0.809         0.805
+      B         R428    Foretinib      0.803         0.831    0.242      0.231       0.200             0.905          1.030        0.549        -0.031          0.450               0.799         0.779
+      B     MLN 2238 Oprozomib (O      3.633         5.856    0.886      0.618       0.197             1.149          0.986        0.954           NaN            NaN               4.885         2.764
+      B Oprozomib (O     MLN 2238      3.256         5.209    0.882      0.490       0.200             0.870          1.014        0.954           NaN            NaN               4.106         2.290
+Myeloid    Alvocidib  Palbociclib      3.161         2.975    0.032      0.159       0.200            10.712         25.305       -0.240           NaN          0.571               2.974         3.159
+Myeloid  Palbociclib    Alvocidib      0.652         0.646    0.089      0.019       0.008             0.093          0.040       -0.240           NaN            NaN               0.645         0.650
+Myeloid   Dactolisib   Idelalisib      2.953         2.855   -0.102     -0.337       0.200             3.626          2.896        0.346         0.144          0.416               2.872         2.976
+Myeloid   Idelalisib   Dactolisib      0.903         0.897   -0.198     -0.063       0.069             0.276          0.345        0.346         0.144          0.097               0.931         0.962
+Myeloid    Foretinib         R428      1.833         1.836   -0.106     -0.065       0.194             0.892          0.971        0.549        -0.031          0.058               1.943         1.978
+Myeloid         R428    Foretinib      2.980         2.966   -0.091     -0.148       0.200             1.121          1.030        0.549        -0.031          0.141               3.002         3.036
+Myeloid     MLN 2238 Oprozomib (O      6.561         6.486    0.079      0.155       0.197             2.009          0.986        0.954           NaN            NaN               6.295         6.542
+Myeloid Oprozomib (O     MLN 2238      3.044         3.343   -0.553     -0.259       0.200             0.498          1.014        0.954           NaN            NaN               3.153         3.913
+  mean err: with p visible 2.237 | p hidden 2.491 | used rule 2.189 | consistent variant 2.344
   corr(cos_TNK_resp, cos_miss) = 0.33 ; corr(cos_TNK_inter, cos_miss) = -0.09
 
 == model: krr ==
-   cell         drug      partner  err_with_p  err_without_p  cos_miss  borrow_opt  borrow_used  size_ratio_target  size_ratio_TNK  cos_TNK_resp  cos_TNK_inter  noise_share_rp  consistent_w03  used_w03
-      B    Alvocidib  Palbociclib       2.725          2.662    -0.190      -0.773        0.300             14.863          25.305        -0.240            NaN           0.579           2.707     2.770
-      B  Palbociclib    Alvocidib       0.655          0.670    -0.097      -0.024        0.012              0.067           0.040        -0.240            NaN             NaN           0.677     0.658
-      B   Dactolisib   Idelalisib       1.505          1.523     0.298       0.516        0.300              2.052           2.896         0.346          0.144           0.435           1.458     1.449
-      B   Idelalisib   Dactolisib       0.851          0.870     0.287       0.160        0.104              0.487           0.345         0.346          0.144           0.169           0.831     0.820
-      B    Foretinib         R428       0.846          0.862     0.262       0.249        0.291              1.105           0.971         0.549         -0.031           0.393           0.817     0.817
-      B         R428    Foretinib       0.878          0.891     0.269       0.274        0.300              0.905           1.030         0.549         -0.031           0.427           0.844     0.846
-      B     MLN 2238 Oprozomib (O       5.134          7.541     0.935       0.768        0.296              1.149           0.986         0.954            NaN             NaN           5.761     3.465
-      B Oprozomib (O     MLN 2238       3.685          6.252     0.914       0.447        0.300              0.870           1.014         0.954            NaN             NaN           4.091     1.861
-Myeloid    Alvocidib  Palbociclib       3.294          3.242     0.111       0.522        0.300             10.712          25.305        -0.240            NaN           0.482           3.227     3.278
-Myeloid  Palbociclib    Alvocidib       0.767          0.703     0.371       0.088        0.012              0.093           0.040        -0.240            NaN             NaN           0.700     0.753
-Myeloid   Dactolisib   Idelalisib       3.505          3.541     0.227       0.857        0.300              3.626           2.896         0.346          0.144           0.388           3.481     3.452
-Myeloid   Idelalisib   Dactolisib       0.893          0.929     0.153       0.039        0.104              0.276           0.345         0.346          0.144           0.063           0.909     0.912
-Myeloid    Foretinib         R428       2.195          2.183    -0.054      -0.040        0.291              0.892           0.971         0.549         -0.031           0.058           2.370     2.401
-Myeloid         R428    Foretinib       2.975          2.959    -0.099      -0.135        0.300              1.121           1.030         0.549         -0.031           0.100           3.048     3.109
-Myeloid     MLN 2238 Oprozomib (O       8.367          9.646     0.871       2.035        0.296              2.009           0.986         0.954            NaN             NaN           8.697     7.461
-Myeloid Oprozomib (O     MLN 2238       1.549          3.583    -0.185      -0.030        0.300              0.498           1.014         0.954            NaN             NaN           1.559     3.526
-  mean err: with p visible 2.489 | p hidden 3.003 | used rule 2.349 | consistent variant 2.574
+   cell         drug      partner err_with_p err_without_p cos_miss borrow_opt borrow_used size_ratio_target size_ratio_TNK cos_TNK_resp cos_TNK_inter noise_share_rp consistent_selected used_selected
+      B    Alvocidib  Palbociclib      2.725         2.662   -0.190     -0.773       0.200            14.863         25.305       -0.240           NaN          0.579               2.690         2.753
+      B  Palbociclib    Alvocidib      0.655         0.670   -0.097     -0.024       0.008             0.067          0.040       -0.240           NaN            NaN               0.675         0.657
+      B   Dactolisib   Idelalisib      1.505         1.523    0.298      0.516       0.200             2.052          2.896        0.346         0.144          0.435               1.475         1.462
+      B   Idelalisib   Dactolisib      0.851         0.870    0.287      0.160       0.069             0.487          0.345        0.346         0.144          0.169               0.841         0.827
+      B    Foretinib         R428      0.846         0.862    0.262      0.249       0.194             1.105          0.971        0.549        -0.031          0.393               0.823         0.818
+      B         R428    Foretinib      0.878         0.891    0.269      0.274       0.200             0.905          1.030        0.549        -0.031          0.427               0.851         0.848
+      B     MLN 2238 Oprozomib (O      5.134         7.541    0.935      0.768       0.197             1.149          0.986        0.954           NaN            NaN               6.350         4.004
+      B Oprozomib (O     MLN 2238      3.685         6.252    0.914      0.447       0.200             0.870          1.014        0.954           NaN            NaN               4.801         2.387
+Myeloid    Alvocidib  Palbociclib      3.294         3.242    0.111      0.522       0.200            10.712         25.305       -0.240           NaN          0.482               3.230         3.282
+Myeloid  Palbociclib    Alvocidib      0.767         0.703    0.371      0.088       0.008             0.093          0.040       -0.240           NaN            NaN               0.700         0.758
+Myeloid   Dactolisib   Idelalisib      3.505         3.541    0.227      0.857       0.200             3.626          2.896        0.346         0.144          0.388               3.499         3.468
+Myeloid   Idelalisib   Dactolisib      0.893         0.929    0.153      0.039       0.069             0.276          0.345        0.346         0.144          0.063               0.899         0.889
+Myeloid    Foretinib         R428      2.195         2.183   -0.054     -0.040       0.194             0.892          0.971        0.549        -0.031          0.058               2.274         2.299
+Myeloid         R428    Foretinib      2.975         2.959   -0.099     -0.135       0.200             1.121          1.030        0.549        -0.031          0.100               3.003         3.049
+Myeloid     MLN 2238 Oprozomib (O      8.367         9.646    0.871      2.035       0.197             2.009          0.986        0.954           NaN            NaN               9.011         7.759
+Myeloid Oprozomib (O     MLN 2238      1.549         3.583   -0.185     -0.030       0.200             0.498          1.014        0.954           NaN            NaN               2.009         2.689
+  mean err: with p visible 2.489 | p hidden 3.003 | used rule 2.372 | consistent variant 2.696
   corr(cos_TNK_resp, cos_miss) = 0.52 ; corr(cos_TNK_inter, cos_miss) = 0.50
 
 == (a) size ratio d/p in the target cell: truth vs what the final model predicts (each from its own single fold) ==

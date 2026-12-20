@@ -43,3 +43,7 @@ submissions/nn_v2/
 /Q4_靶点表达、作用方式与细胞特异性响应/6.1_靶点相对表达与响应特异性/outputs/interaction_resid.npz
 /Q4_靶点表达、作用方式与细胞特异性响应/6.3_共享靶点与预测修正/out/cache/
 /reports/row_se_20261216/row_estimates/*.npz
+
+# 报告的十张 PDF 图参与编译，重画时生成的其他格式留在本地
+/报告/期末报告/fig/*.png
+/报告/期末报告/fig/*.svg

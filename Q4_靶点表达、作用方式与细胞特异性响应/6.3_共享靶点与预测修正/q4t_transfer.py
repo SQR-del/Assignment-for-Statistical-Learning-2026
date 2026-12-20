@@ -1,7 +1,7 @@
-"""q4t_transfer.py  问题四第 2 步：靶点相同的药，能不能帮助预测。规则与判定标准见registered/PLAN.md（运行前写定）。
+"""q4t_transfer.py  问题四第 2 步：靶点相同的药，能不能帮助预测。原登记见 registered/PLAN.md。当前版在每折计算两项强度时都排除留出组。
 
 用法（服务器，使用当前目录结构，登记原版见 registered/）：
-    CUDA_VISIBLE_DEVICES=1 python3 q4t_transfer.py
+    python3 q4t_transfer.py
 顺序：E2（T/NK，局部 KRR，选 w）→ E1（B/髓系同靶点锚点对，局部 KRR 与最终模型）→ E3（官方测试药，只描述）→ 汇总。
 每一折的预测缓存在 out/cache/，中断后重跑会跳过已完成的折。
 输出：out/e2_rows.csv、out/e1_rows.csv、out/e3_rows.csv、out/summary.txt
@@ -36,8 +36,6 @@ for r in ann.itertuples():
     g = [] if pd.isna(r.matched_symbols) else [x for x in str(r.matched_symbols).split(";") if x]
     if g and r.sm_name in tab.DI:
         TARG[tab.DI[r.sm_name]] = set(g)
-STR = {d: float(rms(Y[[tab.row_of[(c, d)] for c in tab.SRC]].mean(0)))
-       for d in range(len(NAME)) if all((c, d) in tab.row_of for c in tab.SRC)}
 ANC = list(tab.ANC)
 
 
@@ -45,8 +43,18 @@ def partners(d, pool):
     return [p for p in pool if p != d and d in TARG and p in TARG and TARG[d] & TARG[p]]
 
 
-def kfac(d, p):
-    return min(1.0, STR[d] / STR[p])
+def source_strengths(table, held_out):
+    """Use the same visible sources for the query and its partner in this fold."""
+    sources = [c for c in table.SRC if c != held_out]
+    return {
+        d: float(rms(table.Y[[table.row_of[c, d] for c in sources]].mean(axis=0)))
+        for d in range(len(table.comps))
+        if all((c, d) in table.row_of for c in sources)
+    }
+
+
+def kfac(d, p, strength):
+    return min(1.0, strength[d] / strength[p])
 
 
 BLEND = None
@@ -76,6 +84,7 @@ def e2():
     say("== E2  T/NK（协议 A 的结构），基础模型：局部 KRR ==")
     rows = []
     for o in tab.TNK:
+        strength = source_strengths(tab, o)
         hid = np.flatnonzero((tab.c_row == o) & ~tab.ctrl & ~np.isin(tab.d_row, ANC))
         qry = [int(i) for i in hid if tab.d_row[i] in tab.QOFF]
         vis = [a for a in ANC if (o, a) in tab.row_of]
@@ -89,17 +98,17 @@ def e2():
             res[p] = Y[ip] - run("krr", np.append(hid, ip), [ip], "A_o%d_p%d" % (o, p))[0]
         for j, i in enumerate(qs):
             d = tab.d_row[i]; ps = partners(d, vis)
-            x = np.mean([kfac(d, p) * res[p] for p in ps], 0)
+            x = np.mean([kfac(d, p, strength) * res[p] for p in ps], 0)
             row = dict(cell=tab.cells[o], drug=NAME[d], partners=";".join(NAME[p] for p in ps),
-                       k=";".join("%.2f" % kfac(d, p) for p in ps), strength=STR[d], zero=float(rms(Y[i])))
+                       k=";".join("%.2f" % kfac(d, p, strength) for p in ps), strength=strength[d], zero=float(rms(Y[i])))
             row.update({"w%.1f" % w: float(rms(Y[i] - (base[j] + w * x))) for w in WGRID})
             rows.append(row)
     E = pd.DataFrame(rows); E.to_csv(os.path.join(OUT, "e2_rows.csv"), index=False)
     cols = ["w%.1f" % w for w in WGRID]; m = E[cols].mean()
     wstar = WGRID[int(np.argmin(m.values))]
     say("行数 %d（%d 种药，4 种 T/NK 细胞）" % (len(E), E.drug.nunique()))
-    say("各 w 的平均行误差：" + "  ".join("%.1f:%.4f" % (w, v) for w, v in zip(WGRID, m.values)))
-    say("选定 w* = %.1f（事先规则：平均行误差最小）" % wstar)
+    say("各 w 的平均行误差：" + "  ".join("%.1f:%.7f" % (w, v) for w, v in zip(WGRID, m.values)))
+    say("折内重算强度后选定 w* = %.1f（按未舍入的平均行误差最小化）" % wstar)
     loco = []
     for c in sorted(E.cell.unique()):
         tr, te = E[E.cell != c], E[E.cell == c]
@@ -119,6 +128,7 @@ def e1(model, wstar):
     say("== E1  B/髓系锚点里的同靶点药对，基础模型：%s ==" % ("最终模型 15_融合模型" if model == "blend" else "局部 KRR"))
     rows = []
     for t in tab.SPARSE:
+        strength = source_strengths(tab, t)
         for d in ANC:
             ps = partners(d, ANC)
             if not ps:
@@ -129,10 +139,11 @@ def e1(model, wstar):
             for p in ps:
                 a, b = sorted((d, p)); ia, ib = tab.row_of[(t, a)], tab.row_of[(t, b)]
                 pp = run(model, [ia, ib], [ia, ib], "V1pair_t%d_d%d_d%d" % (t, a, b))
-                xs.append(kfac(d, p) * (Y[tab.row_of[(t, p)]] - pp[0 if p == a else 1]))
+                xs.append(kfac(d, p, strength) * (Y[tab.row_of[(t, p)]] - pp[0 if p == a else 1]))
             x = np.mean(xs, 0)
             rows.append(dict(model=model, cell=tab.cells[t], drug=NAME[d], partners=";".join(NAME[p] for p in ps),
-                             k=";".join("%.2f" % kfac(d, p) for p in ps), zero=float(rms(Y[i])),
+                             k=";".join("%.2f" % kfac(d, p, strength) for p in ps), zero=float(rms(Y[i])),
+                             selected_w=wstar, corrected_w03=float(rms(Y[i] - (base + 0.3 * x))),
                              base=float(rms(Y[i] - base)), corrected=float(rms(Y[i] - (base + wstar * x))),
                              corrected_w05=float(rms(Y[i] - (base + W_SENS * x))), row=int(i)))
     E = pd.DataFrame(rows)
@@ -159,16 +170,18 @@ def e3(wstar):
         say("找不到 %s，跳过 E3" % path); return None
     sub = pd.read_csv(path).set_index("id")
     rows = []
+    strengths = {t: source_strengths(tab, t) for t in tab.SPARSE}
     for idx, r in tab.kaggle.iterrows():
         t = tab.CI[r.cell_type]; d = tab.DI[r.sm_name]; ps = partners(d, ANC)
         if not ps:
             continue
+        strength = strengths[t]
         pred = sub.loc[idx, tab.genes].to_numpy(float)
-        x = np.mean([kfac(d, p) * (Y[tab.row_of[(t, p)]] - run("blend", [tab.row_of[(t, p)]], [tab.row_of[(t, p)]],
+        x = np.mean([kfac(d, p, strength) * (Y[tab.row_of[(t, p)]] - run("blend", [tab.row_of[(t, p)]], [tab.row_of[(t, p)]],
                                                                 "V1_t%d_d%d" % (t, p))[0]) for p in ps], 0)
         rows.append(dict(cell=r.cell_type, drug=r.sm_name, partners=";".join(NAME[p] for p in ps),
-                         k=";".join("%.2f" % kfac(d, p) for p in ps), pred_rms=float(rms(pred)),
-                         change_rms_wstar=float(rms(wstar * x)), change_rms_w05=float(rms(W_SENS * x)),
+                         k=";".join("%.2f" % kfac(d, p, strength) for p in ps), pred_rms=float(rms(pred)),
+                         selected_w=wstar, change_rms_wstar=float(rms(wstar * x)), change_rms_w05=float(rms(W_SENS * x)),
                          cos_change_pred=float(np.dot(pred, x) / (np.linalg.norm(pred) * np.linalg.norm(x) + 1e-12))))
     E = pd.DataFrame(rows).sort_values("change_rms_w05", ascending=False)
     E.to_csv(os.path.join(OUT, "e3_rows.csv"), index=False)
@@ -184,13 +197,14 @@ if __name__ == "__main__":
     say("锚点里的同靶点药对：" + "；".join("%s–%s（%s）" % (NAME[a], NAME[b], ",".join(sorted(TARG[a] & TARG[b])))
                                    for a, b in pairs))
     say()
+    say("选权强度只使用当折可见来源，0.3 仅作旧版对照。")
     wstar = e2()
     Ek = e1("krr", wstar)
     load_blend()
     Eb = e1("blend", wstar)
     pd.concat([Ek, Eb]).to_csv(os.path.join(OUT, "e1_rows.csv"), index=False)
     ok = Eb.corrected.mean() < Eb.base.mean() and (Eb.corrected < Eb.base).sum() > len(Eb) / 2
-    say("== 判定（事先定的标准，最终模型、w*）：%s ==" % ("有效" if ok else "无效（阴性结果）"))
+    say("== 修正后按原判据复核（最终模型、w*）：%s ==" % ("有效" if ok else "无效（阴性结果）"))
     say()
     e3(wstar)
     say("结束于 %s" % time.strftime("%Y-%m-%d %H:%M"))

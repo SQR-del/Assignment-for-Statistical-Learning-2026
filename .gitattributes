@@ -1,0 +1,4 @@
+*.sh text eol=lf
+**/registered/PLAN.md text eol=lf
+**/registered/q4t_transfer.py text eol=lf
+**/registered/plan_registered.txt text eol=lf

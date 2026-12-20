@@ -70,7 +70,7 @@ def one(job):
                 inc_plugin=float(inc_plug), inc_revised=float(inc_dec))
 
 
-with Pool(32) as p: R = pd.DataFrame(p.map(one, jobs, chunksize=1))
+with Pool(int(os.environ.get("NWORK", "32"))) as p: R = pd.DataFrame(p.map(one, jobs, chunksize=1))
 for c in ("B cells", "Myeloid cells"):
     m = (R.cell_type == c) & (R.group == "anchor_or_pc"); a = m & ~R.sm_name.isin(PC); med = R.loc[a, "mean_abs_label"].median()
     R.loc[m & R.sm_name.isin(PC), "group"] = "positive_control"

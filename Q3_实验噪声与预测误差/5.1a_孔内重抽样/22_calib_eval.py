@@ -127,6 +127,17 @@ def one_real(args):
                 floor_bc_shape=deconv(t_obs, np.sqrt(k2bc), df, am, Tb).mean())
 
 
+def save_stage1b(corrected):
+    # Only actual observed combinations enter the downstream Q3/Q4 row table.
+    out = Path(__file__).resolve().parent / "results"
+    rows = pd.read_csv(out / "stage1_rows.csv")
+    cols = ["run", "ci", "floor_bc_shape", "floor_bc_gauss", "rho_mean"]
+    merged = rows.merge(corrected[cols], on=["run", "ci"], how="left", validate="one_to_one")
+    if merged[cols[2:]].isna().any().any():
+        raise ValueError("Missing calibration results. Check resample/ and cal_jobs.txt.")
+    merged.to_csv(out / "stage1b_rows.csv", index=False)
+
+
 def real(nc):
     import glob
     jobs = []
@@ -140,6 +151,7 @@ def real(nc):
     for run, d in R.groupby("run"):
         fl = pd.read_csv(os.path.join(Q3, "resample", run, "floors.csv")).merge(d.drop(columns="run"), on="ci")
         fl.to_csv(os.path.join(Q3, "resample", run, "floors_bc.csv"), index=False)
+    save_stage1b(R)
     print("rows", len(R))
 
 
