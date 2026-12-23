@@ -140,12 +140,14 @@ SMILES 用字符串表示分子结构。我们在编号嵌入网络上增加一�
 
 \pg
 \begingroup
-\linespread{1.03}\selectfont
-\setlength{\parskip}{0.1em}
-\setlength{\intextsep}{4pt}
+\linespread{0.99}\selectfont
+\setlength{\parskip}{0pt}
+\setlength{\intextsep}{3pt}
 \captionsetup{skip=5pt}
 \renewcommand{\arraystretch}{1.02}
 \subsection{Mag-MLP 分开预测响应方向和幅度}
+我们借鉴了竞赛第四名方案\cite{paralyzed}中的截断 SVD 和留一目标编码。原方案采用卷积网络和 ResNet18，我们采用双分支多层感知机，并在第 3.4 节考察类比编码的作用。
+
 我们先用截断 SVD 将可见标签降至 32 维，再用留一目标编码分别计算目标细胞对其他药物的平均响应，以及其他细胞对该药物的平均响应。Mag-MLP 将两组均值拼接，经两个共享隐藏层后，分别预测单位方向 $u$ 和幅度 $m$。两者相乘得到 32 维坐标，再映回各基因。
 
 \fig{1}{mag_mlp}{Mag-MLP 的双分支结构。两组均值均排除待测组合，虚线表示幅度分支额外使用的响应强度。}
@@ -327,6 +329,8 @@ B 细胞和髓系细胞的全样本标签未公开。我们在四类 T/NK 细胞
 
 \pg
 \section{靶点表达、作用方式与细胞特异性响应}
+\begingroup
+\linespread{1.07}\selectfont
 \subsection{靶点相对表达越高，响应特异性不一定越强}
 一种药物在四类细胞中都引起相似的强响应时，整体响应幅度很大，响应特异性却很弱。我们想知道，对同一种药物，靶点表达最高的细胞是否也具有最强的响应特异性。
 
@@ -336,12 +340,13 @@ B 细胞和髓系细胞的全样本标签未公开。我们在四类 T/NK 细胞
  \qquad H_{cj}=\frac{\|r_{cj}\|_2}{\sqrt G}.
 \]
 
-\textbf{靶点相对表达。} 根据本组整理的注释，140 种药物中有 120 种能匹配到至少一个靶点基因。我们在溶剂对照中按供体计算 $\log_2(\mathrm{CPM}+1)$，再对三位供体取平均，得到基因的基础表达量。CPM 为每百万读数中该基因的计数。若有多个靶点，就取每类细胞中最高的靶点表达量。对每种药物，将四类细胞中的靶点表达量标准化，得到靶点相对表达 $Z_{cj}$。
+\textbf{靶点相对表达。} 本组人工整理药物的主要靶点和作用方式，并用 ChEMBL\cite{chembl} 交叉核对。注释表仅提供药物层面的信息，不含验证或测试组合的响应标签。140 种药物中有 120 种能匹配到至少一个靶点基因。我们在溶剂对照中按供体计算 $\log_2(\mathrm{CPM}+1)$，再对三位供体取平均，得到基因的基础表达量。CPM 为每百万读数中该基因的计数。若有多个靶点，就取每类细胞中最高的靶点表达量。对每种药物，将四类细胞中的靶点表达量标准化，得到靶点相对表达 $Z_{cj}$。
 
 120 种药物中，有 29 种的 $Z$ 和 $H$ 在同一类细胞中达到最大值，命中率为 24.2\%，与四选一随机猜测的 25\% 接近。全部 480 个组合中，$Z$ 与 $H$ 的 Spearman 秩相关为 0.001（图~\ref{fig:specificity}a）。以药物为单位重抽样 2,000 次，得到的 95\% 区间为 $[-0.052,0.056]$。将药物与靶点注释的对应关系打乱 5,000 次，双侧置换检验的 $p$ 值为 0.38。
 
 \textbf{仅凭靶点相对表达，很难判断同一种药物在哪类细胞中的响应特异性最强。}
 
+\par\endgroup
 \subsection{作用方式相同的药物，跨细胞响应模式更相似}
 靶点是药物作用的对象，作用方式描述药物如何影响这一对象。两种药物可以共享靶点，作用方式却不同。我们将 120 种药物两两配对，按是否共享靶点和作用方式是否相同分为三组（图~\ref{fig:specificity}b）。
 
@@ -443,6 +448,12 @@ Law CW, Chen Y, Shi W, Smyth GK. voom: precision weights unlock linear model ana
 Ritchie ME, Phipson B, Wu D, et al. limma powers differential expression analyses for RNA-sequencing and microarray studies. \emph{Nucleic Acids Research}, 2015, 43(7):e47. \href{https://doi.org/10.1093/nar/gkv007}{doi:10.1093/nar/gkv007}.
 \bibitem{smyth}
 Smyth GK. Linear models and empirical Bayes methods for assessing differential expression in microarray experiments. \emph{Statistical Applications in Genetics and Molecular Biology}, 2004, 3(1), Article 3. \href{https://doi.org/10.2202/1544-6115.1027}{doi:10.2202/1544-6115.1027}.
+\bibitem{paralyzed}
+paranoid, Dave Wuyuqing, Chaogenius, et al.
+\href{https://www.kaggle.com/competitions/open-problems-single-cell-perturbations/writeups/paralyzed-4rd-place-solution-for-the-open-problems}{Open Problems -- Single-Cell Perturbations}.
+Kaggle, 2023. 第四名团队 paralyzed 的方案，第 3.4 节。
+\bibitem{chembl}
+EMBL-EBI. \href{https://www.ebi.ac.uk/chembl/}{ChEMBL} 数据库。本组使用的\href{https://github.com/SQR-del/Assignment-for-Statistical-Learning-2026/blob/ff3dfb09343abc5c2fd6d0f97a755f9aa7755f97/7_target_expression/outputs/target_annotation.csv}{靶点与作用方式注释表}见项目仓库版本 \texttt{ff3dfb0}。
 \end{thebibliography}
 
 \section*{附录\quad 结果核对与复现入口}
